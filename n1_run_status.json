@@ -1,9 +1,9 @@
 {
-  "attempted_at": "2026-11-29T15:01:15.587934+00:00",
+  "attempted_at": "2026-11-29T22:36:00.695316+00:00",
   "status": "VALIDATED",
   "data_missing": false,
   "signal_date": "2026-11-27",
   "execution_target": "XLV",
-  "signal_sha256": "faa8ddc0f36159202759e40aef1e8580ed90bf60985704a9ab4f1e1cede553f3",
+  "signal_sha256": "352ad2ab97f3b096beff76df12d912182799bca204ae3125e96f14ab91e4c7d4",
   "state_sha256": "ca27689d25ff913063d72c99a9e95ff61f48887fc3593b940f1c8e82f150d87d"
 }

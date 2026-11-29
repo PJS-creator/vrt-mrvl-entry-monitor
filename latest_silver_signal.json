@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-11-29T15:01:02Z",
+  "generated_at_utc": "2026-11-29T22:35:46Z",
   "as_of": {
     "price_date": "2026-11-27",
-    "run_time_utc": "2026-11-29 15:01:02"
+    "run_time_utc": "2026-11-29 22:35:46"
   },
   "data_warning": false,
   "warnings": [],
@@ -180,8 +180,8 @@
         "ma50_slope20": -7.50108,
         "ma200_slope20": -4.356425,
         "rsi14": 37.742786,
-        "atr14": 1.886849,
-        "atr14_pct": 0.043175,
+        "atr14": 1.888635,
+        "atr14_pct": 0.043216,
         "vol_ratio": 13.299191,
         "ret1d": 0.091132,
         "gap_open": 0.041271

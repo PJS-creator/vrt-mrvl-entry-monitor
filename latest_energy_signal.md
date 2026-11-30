@@ -1,18 +1,18 @@
 # Energy Daily Signal Monitor
 
-- 실행시간(UTC): **2026-11-30 03:41:09**
+- 실행시간(UTC): **2026-11-30 15:01:06**
 
 ## Commodity Regime
 
-- WTI ref (CL=F): 83.90 / 5D -0.10%
-- Brent ref (BZ=F): 91.61 / 5D -1.04%
-- Brent Tier: **>=90**
-- Brent-WTI spread: 7.71
-- Gas ref (NG=F): 3.45 / 5D 1.17%
+- WTI ref (CL=F): 83.95 / 5D -0.04%
+- Brent ref (BZ=F): 88.94 / 5D -3.92%
+- Brent Tier: **80-90**
+- Brent-WTI spread: 4.99
+- Gas ref (NG=F): 3.41 / 5D 0.09%
 
 ## Gates
 
-- **RISK_OK_STRICT**: **False**
+- **RISK_OK_STRICT**: **True**
 - **RISK_OK_SOFT**: **True**
 - **OVX_OK**: **True**
 - **WTI_TREND_UP**: **False**
@@ -26,28 +26,28 @@
 
 ### Trend
 
-- close: 54.17
-- MA20 / MA60 / MA200: 56.59 / 58.95 / 56.84
-- gap20 / gap60: -4.28% / -8.11%
-- 5D return: 0.67%
-- 20D high/low: 64.00 / 52.70
+- close: 55.15
+- MA20 / MA60 / MA200: 56.15 / 58.86 / 56.89
+- gap20 / gap60: -1.79% / -6.32%
+- 5D return: 2.31%
+- 20D high/low: 60.72 / 52.70
 
 ### Relative Strength
 
-- ratio: 0.878385
-- ratio_MA60: 0.915457
-- ratio_gap: -4.05%
-- ratio_slope_proxy(20d): -0.018232
+- ratio: 0.883168
+- ratio_MA60: 0.914522
+- ratio_gap: -3.43%
+- ratio_slope_proxy(20d): -0.018319
 
 ### Volume (if available)
 
-- volume: 4154800.00
-- volume_MA20: 11239100.00
-- volume_ratio: 0.37
+- volume: 750532.00
+- volume_MA20: 10821001.60
+- volume_ratio: 0.07
 
 ### Checks
 
-- RISK_OK_STRICT: **False**
+- RISK_OK_STRICT: **True**
 - WTI_TREND_UP: **False**
 - OXY_TREND_UP: **False**
 - OXY_PULLBACK_OK: **True**
@@ -59,24 +59,24 @@
 
 ### Trend
 
-- close: 16.84
-- MA20 / MA60 / MA200: 18.01 / 21.11 / 19.01
-- gap20 / gap60: -6.50% / -20.24%
-- 5D return: 3.38%
-- 20D high/low: 22.05 / 15.67
+- close: 16.83
+- MA20 / MA60 / MA200: 17.75 / 21.05 / 19.02
+- gap20 / gap60: -5.16% / -20.03%
+- 5D return: 5.15%
+- 20D high/low: 21.16 / 15.67
 
 ### Relative Strength
 
-- ratio: 0.508454
-- ratio_MA60: 0.578308
-- ratio_gap: -12.08%
-- ratio_slope_proxy(20d): 0.018860
+- ratio: 0.505176
+- ratio_MA60: 0.577762
+- ratio_gap: -12.56%
+- ratio_slope_proxy(20d): 0.015367
 
 ### Volume (if available)
 
-- volume: 23728700.00
-- volume_MA20: 23455535.00
-- volume_ratio: 1.01
+- volume: 2664625.00
+- volume_MA20: 22377586.25
+- volume_ratio: 0.12
 
 ### Checks
 
@@ -93,32 +93,32 @@
 
 ### Trend
 
-- close: 5.18
-- MA20 / MA60 / MA200: 5.29 / 5.57 / 5.88
-- gap20 / gap60: -2.09% / -6.98%
-- 5D return: 8.60%
-- 20D high/low: 6.94 / 4.64
+- close: 5.21
+- MA20 / MA60 / MA200: 5.20 / 5.56 / 5.88
+- gap20 / gap60: 0.11% / -6.22%
+- 5D return: 12.28%
+- 20D high/low: 6.23 / 4.64
 
 ### Relative Strength
 
-- ratio: 0.014540
-- ratio_MA60: 0.014466
-- ratio_gap: 0.51%
-- ratio_slope_proxy(20d): 0.000253
+- ratio: 0.014419
+- ratio_MA60: 0.014473
+- ratio_gap: -0.37%
+- ratio_slope_proxy(20d): 0.000198
 
 ### Volume (if available)
 
-- volume: 68496900.00
-- volume_MA20: 44830835.00
-- volume_ratio: 1.53
+- volume: 7321522.00
+- volume_MA20: 42810421.10
+- volume_ratio: 0.17
 
 ### Checks
 
-- RISK_OK_STRICT: **False**
+- RISK_OK_STRICT: **True**
 - OIL_TREND_UP: **False**
 - OIH_TREND_UP: **False**
 - RIG_BREAKOUT: **False**
-- RIG_VOLUME_CONFIRM: **True**
+- RIG_VOLUME_CONFIRM: **False**
 - RIG_RELATIVE_OK: **True**
 
 ## VG
@@ -127,28 +127,28 @@
 
 ### Trend
 
-- close: 12.07
-- MA20 / MA60 / MA200: 12.36 / 13.24 / 12.94
-- gap20 / gap60: -2.35% / -8.81%
-- 5D return: -0.49%
-- 20D high/low: 14.79 / 11.52
+- close: 11.99
+- MA20 / MA60 / MA200: 12.22 / 13.20 / 12.95
+- gap20 / gap60: -1.85% / -9.10%
+- 5D return: 0.38%
+- 20D high/low: 13.26 / 11.52
 
 ### Relative Strength
 
-- ratio: 0.039569
-- ratio_MA60: 0.046382
-- ratio_gap: -14.69%
-- ratio_slope_proxy(20d): -0.003270
+- ratio: 0.039262
+- ratio_MA60: 0.046207
+- ratio_gap: -15.03%
+- ratio_slope_proxy(20d): -0.003340
 
 ### Volume (if available)
 
-- volume: 4596200.00
-- volume_MA20: 13686980.00
-- volume_ratio: 0.34
+- volume: 662856.00
+- volume_MA20: 12545872.80
+- volume_ratio: 0.05
 
 ### Checks
 
-- RISK_OK_STRICT: **False**
+- RISK_OK_STRICT: **True**
 - LNG_PEER_TREND_UP: **True**
 - VG_TREND_UP: **False**
 - VG_RELATIVE_TURN_UP: **False**

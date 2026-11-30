@@ -1,32 +1,32 @@
 {
-  "verdict": "⏸ QLD/TIGER 레버리지 대기",
-  "regime": "E: 급락 진행/공포, QLD 대기",
-  "run_utc": "2026-11-30T03:41:26.375147+00:00",
+  "verdict": "🟡 QLD/TIGER 레버리지 소액만 허용",
+  "regime": "D: 급락 후 반등 확인, QLD 소액만",
+  "run_utc": "2026-11-30T15:01:25.610498+00:00",
   "metrics": {
-    "data_date_daily": "2026-11-27",
-    "data_date_weekly": "2026-11-23",
-    "qqq_close_daily": 650.989990234375,
-    "qqq_close_weekly": 650.989990234375,
-    "daily_rsi14": 44.01896815116164,
-    "daily_ma20": 663.5130004882812,
-    "daily_ma50": 705.7159826660156,
-    "daily_ma200": 682.7437347412109,
-    "daily_gap20_pct": -1.8873797867849706,
-    "daily_gap50_pct": -7.754676637037427,
-    "daily_gap200_pct": -4.650902365127074,
-    "daily_macd_hist": -0.9301259946677263,
-    "daily_macd_hist_chg": 1.577651136620915,
-    "daily_atr14_pct": 3.263593875183736,
-    "daily_drawdown20_pct": -5.919505925292334,
-    "weekly_rsi14": 43.46366602440397,
-    "weekly_ma52": 667.5055553729718,
-    "weekly_ma104": 601.9606871971718,
-    "weekly_gap52_pct": -2.474221376235386,
-    "weekly_gap104_pct": 8.144934391893898,
-    "weekly_ma52_slope_13w_pct": 3.917202873134573,
-    "vxn": 38.53,
-    "vxn_date": "2026-11-25",
-    "vxn_change_5d": 5.410000000000004,
+    "data_date_daily": "2026-11-30",
+    "data_date_weekly": "2026-11-30",
+    "qqq_close_daily": 655.8499755859375,
+    "qqq_close_weekly": 655.8499755859375,
+    "daily_rsi14": 45.497556127942474,
+    "daily_ma20": 661.7809997558594,
+    "daily_ma50": 704.4190014648437,
+    "daily_ma200": 683.0299780273438,
+    "daily_gap20_pct": -0.8962215857073463,
+    "daily_gap50_pct": -6.8949056992935525,
+    "daily_gap200_pct": -3.9793278942023447,
+    "daily_macd_hist": 0.580514292947985,
+    "daily_macd_hist_chg": 1.5106402876156224,
+    "daily_atr14_pct": 3.087636665108169,
+    "daily_drawdown20_pct": -5.2171451671703455,
+    "weekly_rsi14": 44.42488079967703,
+    "weekly_ma52": 668.1458446796124,
+    "weekly_ma104": 603.2553520202637,
+    "weekly_gap52_pct": -1.8402971733770257,
+    "weekly_gap104_pct": 8.718467791381833,
+    "weekly_ma52_slope_13w_pct": 3.565716380757311,
+    "vxn": 33.34,
+    "vxn_date": "2026-11-27",
+    "vxn_change_5d": -3.1399999999999935,
     "vxn_source": "FRED: VXNCLS"
   },
   "checks": {
@@ -37,29 +37,28 @@
     "daily_a": false,
     "daily_b": false,
     "daily_overheated": false,
-    "rebound_after_panic": false
+    "rebound_after_panic": true
   },
   "reasons": [
-    "공포/급락 구간은 QLD 몰빵보다 반등 확인이 우선",
     "VXN이 24 초과라 레버리지 비중 확대에는 불리"
   ],
   "allocation": {
     "monthly_budget_krw": 2000000,
-    "qqq_pct": 0.5,
-    "qld_pct": 0.0,
-    "cash_pct": 0.5,
-    "qqq_amount_krw": 1000000,
-    "qld_amount_krw": 0,
-    "cash_amount_krw": 1000000,
+    "qqq_pct": 0.6,
+    "qld_pct": 0.1,
+    "cash_pct": 0.30000000000000004,
+    "qqq_amount_krw": 1200000,
+    "qld_amount_krw": 200000,
+    "cash_amount_krw": 600000,
     "korea_qqq_etf": {
       "name": "TIGER 미국나스닥100",
       "code": "133690",
-      "amount_krw": 1000000
+      "amount_krw": 1200000
     },
     "korea_qld_etf": {
       "name": "TIGER 미국나스닥100레버리지(합성)",
       "code": "418660",
-      "amount_krw": 0
+      "amount_krw": 200000
     }
   }
 }

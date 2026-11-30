@@ -1,7 +1,7 @@
 # NatWest Daily Entry Monitor
 
 - 데이터 기준일(주가): **2026-11-30**
-- 실행시간(UTC): **2026-11-30 15:00:58**
+- 실행시간(UTC): **2026-11-30 22:35:37**
 
 ## Verdict
 ⏸ No entry today
@@ -25,8 +25,8 @@
 - MA200: 629.5897 / gap200: -5.21%
 
 ## Relative Strength
-- RS vs FTSE gap: -7.36% / slope_proxy: -0.00294
-- RS vs Peers gap: 1.66% / slope_proxy: 0.003292
+- RS vs FTSE gap: -7.10% / slope_proxy: -0.002937
+- RS vs Peers gap: 1.87% / slope_proxy: 0.003328
 
 ## Why not today?
 - CurveGreen=FALSE

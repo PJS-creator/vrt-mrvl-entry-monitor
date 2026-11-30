@@ -1,7 +1,7 @@
 # NatWest Daily Entry Monitor
 
 - 데이터 기준일(주가): **2026-11-27**
-- 실행시간(UTC): **2026-11-29 22:35:35**
+- 실행시간(UTC): **2026-11-30 03:00:51**
 
 ## Verdict
 ⏸ No entry today

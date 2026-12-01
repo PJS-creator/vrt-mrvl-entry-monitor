@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-01T11:10:05Z",
+  "generated_at_utc": "2026-12-01T15:01:04Z",
   "as_of": {
-    "run_time_utc": "2026-12-01 11:10:05"
+    "run_time_utc": "2026-12-01 15:01:04"
   },
   "data_warning": false,
   "warnings": [],
@@ -25,16 +25,16 @@
       "latest_date": "2026-11-24"
     },
     "OVXCLS": {
-      "latest": 45.86,
-      "change_5d_pct": -0.094928,
+      "latest": 43.45,
+      "change_5d_pct": -0.197154,
       "change_4w_bp": null,
-      "latest_date": "2026-11-27"
+      "latest_date": "2026-11-30"
     },
     "VIXCLS": {
-      "latest": 23.81,
-      "change_5d_pct": -0.336584,
+      "latest": 21.96,
+      "change_5d_pct": -0.175056,
       "change_4w_bp": null,
-      "latest_date": "2026-11-27"
+      "latest_date": "2026-11-30"
     },
     "BAMLH0A0HYM2": {
       "latest": 3.68,
@@ -61,30 +61,30 @@
       "latest_date": "2026-11-20"
     },
     "VXEWZCLS": {
-      "latest": 37.76,
-      "change_5d_pct": 0.041943,
+      "latest": 35.59,
+      "change_5d_pct": -0.078934,
       "change_4w_bp": null,
-      "latest_date": "2026-11-27"
+      "latest_date": "2026-11-30"
     }
   },
   "commodity_refs": {
     "WTI": {
       "source": "CL=F",
-      "close": 83.38,
-      "ret5d": 0.04004
+      "close": 86.1,
+      "ret5d": 0.073968
     },
     "Brent": {
       "source": "BZ=F",
-      "close": 89.34,
-      "ret5d": -0.000336,
-      "tier": "80-90"
+      "close": 91.72,
+      "ret5d": 0.026295,
+      "tier": ">=90"
     },
     "HenryHub_or_NG": {
       "source": "NG=F",
-      "close": 3.43,
-      "ret5d": 0.077261
+      "close": 3.556,
+      "ret5d": 0.116834
     },
-    "Brent_WTI_spread": 5.96
+    "Brent_WTI_spread": 5.62
   },
   "gates": {
     "RISK_OK_STRICT": true,
@@ -97,94 +97,94 @@
   },
   "prices": {
     "PBR": {
-      "close": 16.77,
-      "latest_date": "2026-11-30",
-      "volume": 19564300.0
+      "close": 17.025,
+      "latest_date": "2026-12-01",
+      "volume": 3379597.0
     },
     "OXY": {
-      "close": 55.13,
-      "latest_date": "2026-11-30",
-      "volume": 10683300.0
+      "close": 56.235,
+      "latest_date": "2026-12-01",
+      "volume": 1128680.0
     },
     "VG": {
-      "close": 12.28,
-      "latest_date": "2026-11-30",
-      "volume": 10763800.0
+      "close": 12.64,
+      "latest_date": "2026-12-01",
+      "volume": 1357302.0
     },
     "RIG": {
-      "close": 5.08,
-      "latest_date": "2026-11-30",
-      "volume": 271090600.0
+      "close": 5.2723,
+      "latest_date": "2026-12-01",
+      "volume": 5946664.0
     },
     "XLE": {
-      "close": 62.22,
-      "latest_date": "2026-11-30",
-      "volume": 26293100.0
+      "close": 63.14,
+      "latest_date": "2026-12-01",
+      "volume": 7046656.0
     },
     "OIH": {
-      "close": 359.17,
-      "latest_date": "2026-11-30",
-      "volume": 268000.0
+      "close": 368.32,
+      "latest_date": "2026-12-01",
+      "volume": 16469.0
     },
     "EWZ": {
-      "close": 33.27,
-      "latest_date": "2026-11-30",
-      "volume": 47319800.0
+      "close": 33.08,
+      "latest_date": "2026-12-01",
+      "volume": 5615995.0
     },
     "LNG": {
-      "close": 311.16,
-      "latest_date": "2026-11-30",
-      "volume": 3276400.0
+      "close": 317.24,
+      "latest_date": "2026-12-01",
+      "volume": 186918.0
     },
     "SPY": {
-      "close": 732.92,
-      "latest_date": "2026-11-30",
-      "volume": 59838400.0
+      "close": 736.985,
+      "latest_date": "2026-12-01",
+      "volume": 6065365.0
     },
     "BRL=X": {
-      "close": 5.5593,
+      "close": 5.5547,
       "latest_date": "2026-12-01",
       "volume": 0.0
     },
     "CL=F": {
-      "close": 83.38,
+      "close": 86.1,
       "latest_date": "2026-12-01",
-      "volume": 46989.0
+      "volume": 107996.0
     },
     "BZ=F": {
-      "close": 89.34,
+      "close": 91.72,
       "latest_date": "2026-12-01",
-      "volume": 9034.0
+      "volume": 17370.0
     },
     "NG=F": {
-      "close": 3.43,
+      "close": 3.556,
       "latest_date": "2026-12-01",
-      "volume": 15664.0
+      "volume": 77400.0
     }
   },
   "signals": {
     "OXY": {
       "trend": {
-        "close": 55.130001,
-        "ma20": 56.147501,
-        "ma60": 58.863146,
-        "ma200": 56.894484,
-        "gap20": -0.018122,
-        "gap60": -0.063421,
-        "ret5d": 0.02282,
-        "high20": 60.720001,
+        "close": 56.235001,
+        "ma20": 55.923251,
+        "ma60": 58.8043,
+        "ma200": 56.948494,
+        "gap20": 0.005575,
+        "gap60": -0.043692,
+        "ret5d": 0.067078,
+        "high20": 60.43,
         "low20": 52.700001
       },
       "ratio": {
-        "ratio": 0.88605,
-        "ma60": 0.914571,
-        "gap": -0.031185,
-        "slope_proxy": -0.018271
+        "ratio": 0.89064,
+        "ma60": 0.913773,
+        "gap": -0.025316,
+        "slope_proxy": -0.017889
       },
       "volume": {
-        "vol": 10683300.0,
-        "ma20": 11317640.0,
-        "ratio": 0.943951
+        "vol": 1128680.0,
+        "ma20": 10740214.0,
+        "ratio": 0.105089
       },
       "checks": {
         "RISK_OK_STRICT": true,
@@ -197,26 +197,26 @@
     },
     "PBR": {
       "trend": {
-        "close": 16.77,
-        "ma20": 17.7475,
-        "ma60": 21.051333,
-        "ma200": 19.020712,
-        "gap20": -0.055078,
-        "gap60": -0.203376,
-        "ret5d": 0.04747,
-        "high20": 21.16,
+        "close": 17.025,
+        "ma20": 17.54075,
+        "ma60": 20.99975,
+        "ma200": 19.033042,
+        "gap20": -0.029403,
+        "gap60": -0.189276,
+        "ret5d": 0.07685,
+        "high20": 21.08,
         "low20": 15.67
       },
       "ratio": {
-        "ratio": 0.504058,
-        "ma60": 0.577744,
-        "gap": -0.127541,
-        "slope_proxy": 0.015348
+        "ratio": 0.514661,
+        "ma60": 0.577464,
+        "gap": -0.108756,
+        "slope_proxy": 0.012331
       },
       "volume": {
-        "vol": 19564300.0,
-        "ma20": 23222570.0,
-        "ratio": 0.842469
+        "vol": 3379597.0,
+        "ma20": 22084614.85,
+        "ratio": 0.153029
       },
       "checks": {
         "RISK_OK_SOFT": true,
@@ -230,59 +230,59 @@
     },
     "RIG": {
       "trend": {
-        "close": 5.08,
-        "ma20": 5.1975,
-        "ma60": 5.553,
-        "ma200": 5.8776,
-        "gap20": -0.022607,
-        "gap60": -0.085179,
-        "ret5d": 0.094828,
-        "high20": 6.23,
+        "close": 5.2723,
+        "ma20": 5.149615,
+        "ma60": 5.543372,
+        "ma200": 5.871261,
+        "gap20": 0.023824,
+        "gap60": -0.0489,
+        "ret5d": 0.124158,
+        "high20": 5.9,
         "low20": 4.64
       },
       "ratio": {
-        "ratio": 0.014144,
-        "ma60": 0.014468,
-        "gap": -0.022443,
-        "slope_proxy": 0.000194
+        "ratio": 0.014314,
+        "ma60": 0.014479,
+        "gap": -0.011362,
+        "slope_proxy": 0.000163
       },
       "volume": {
-        "vol": 271090600.0,
-        "ma20": 55998875.0,
-        "ratio": 4.841001
+        "vol": 5946664.0,
+        "ma20": 54011958.2,
+        "ratio": 0.110099
       },
       "checks": {
         "RISK_OK_STRICT": true,
         "OIL_TREND_UP": false,
         "OIH_TREND_UP": false,
         "RIG_BREAKOUT": false,
-        "RIG_VOLUME_CONFIRM": true,
+        "RIG_VOLUME_CONFIRM": false,
         "RIG_RELATIVE_OK": true
       },
       "entry": false
     },
     "VG": {
       "trend": {
-        "close": 12.28,
-        "ma20": 12.2355,
-        "ma60": 13.200027,
-        "ma200": 12.952501,
-        "gap20": 0.003637,
-        "gap60": -0.069699,
-        "ret5d": 0.027615,
+        "close": 12.64,
+        "ma20": 12.224,
+        "ma60": 13.17099,
+        "ma200": 12.969152,
+        "gap20": 0.034031,
+        "gap60": -0.040315,
+        "ret5d": 0.063973,
         "high20": 13.26,
         "low20": 11.52
       },
       "ratio": {
-        "ratio": 0.039465,
-        "ma60": 0.04621,
-        "gap": -0.145962,
-        "slope_proxy": -0.003337
+        "ratio": 0.039844,
+        "ma60": 0.046051,
+        "gap": -0.134801,
+        "slope_proxy": -0.003321
       },
       "volume": {
-        "vol": 10763800.0,
-        "ma20": 13050920.0,
-        "ratio": 0.824754
+        "vol": 1357302.0,
+        "ma20": 11383750.1,
+        "ratio": 0.119232
       },
       "checks": {
         "RISK_OK_STRICT": true,

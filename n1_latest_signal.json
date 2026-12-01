@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-01T15:01:20.408862+00:00",
-  "validation_class": "B_WARN_NO_NEW_SESSION",
-  "signal_date": "2026-11-30",
-  "execution_date": "2026-12-01",
-  "new_completed_us_session": false,
+  "generated_at": "2026-12-01T22:35:56.453013+00:00",
+  "validation_class": "B_WARN",
+  "signal_date": "2026-12-01",
+  "execution_date": "2026-12-02",
+  "new_completed_us_session": true,
   "price_source_id": "tiingo",
-  "qqq_adjusted_close": 658.15,
-  "sma20": 661.896,
-  "sma50": 704.465,
-  "sma200": 683.056087323351,
-  "wilder_rsi14": 46.17026158693009,
+  "qqq_adjusted_close": 670.01,
+  "sma20": 661.342,
+  "sma50": 703.0358,
+  "sma200": 683.4066331905946,
+  "wilder_rsi14": 49.62385953342972,
   "trend200_state": "DOWN",
   "recovery_state": false,
   "liquidity_p_raw_source_week": "2026-11-20",
@@ -17,7 +17,7 @@
   "liquidity_p_applied": 53.46153846153846,
   "liquidity_state": "MIXED",
   "comparison1_raw_state": "RED",
-  "comparison1_raw_streak": 11,
+  "comparison1_raw_streak": 12,
   "comparison1_confirmed_state": "RED",
   "comparison1_confirmed_target": "QQQ",
   "comparison3_target": "TQQQ",
@@ -32,16 +32,18 @@
   "post_n1_execution_target": "XLV",
   "execution_target": "XLV",
   "entry_filter": "NA_NO_NEW_CASH_EVENT",
-  "action": "HOLD_PREVIOUS_VALIDATED_TARGET",
+  "action": "SHADOW_TARGET_UPDATE",
   "reason_codes": [
-    "NO_NEW_COMPLETED_US_SESSION"
+    "NEW_COMPLETED_US_SESSION"
   ],
   "data_missing": false,
   "warnings": [
-    "CBOE_FALLBACK:^VIX:STALE_OR_SHORT_PRICES:^VIX:2026-11-30",
+    "TIINGO_FALLBACK:GLD:STALE_OR_SHORT_PRICES:GLD:2026-12-01",
+    "TIINGO_FALLBACK:XLV:STALE_OR_SHORT_PRICES:XLV:2026-12-01",
+    "CBOE_FALLBACK:^VIX:STALE_OR_SHORT_PRICES:^VIX:2026-12-01",
     "TIINGO_FALLBACK:^VIX:HTTPError"
   ],
   "rules_sha256": "9d014221412879e2c0c54ef2b8adb6c69d1da61e440fbc867e95055c70c35a0f",
-  "input_sha256": "46147aad2de385c3a4c47e18b33c16d2f005b9c5d8e649ccd4a5602645f9bbfa",
-  "state_sha256": "f804dbc92c62ab0eeeb78b6bbe8c333465b72676d9c98d164c088ad9fc162e19"
+  "input_sha256": "b4cc7f440837b33ad1401478fb4a5f39cf31f3b4edab2185d08810feff590db8",
+  "state_sha256": "8fb552ecc2044cf8ce773185ddfba2546b14ff27353c0ac80e66d9dc43ccca4b"
 }

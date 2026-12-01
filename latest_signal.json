@@ -1,26 +1,26 @@
 {
-  "generated_at_utc": "2026-12-01T15:00:55Z",
+  "generated_at_utc": "2026-12-01T22:35:29Z",
   "as_of": {
     "price_date": "2026-12-01",
-    "run_time_utc": "2026-12-01 15:00:55"
+    "run_time_utc": "2026-12-01 22:35:29"
   },
   "data_warning": false,
   "warnings": [],
   "macro": {
     "BAMLH0A0HYM2": {
-      "latest": 3.68,
-      "change_4w_bp": 24.0,
-      "latest_date": "2026-11-27"
+      "latest": 3.6,
+      "change_4w_bp": 17.0,
+      "latest_date": "2026-11-30"
     },
     "BAMLC0A0CM": {
-      "latest": 0.97,
-      "change_4w_bp": 3.0,
-      "latest_date": "2026-11-27"
+      "latest": 0.96,
+      "change_4w_bp": 2.0,
+      "latest_date": "2026-11-30"
     },
     "DFII10": {
-      "latest": 2.79,
-      "change_4w_bp": 19.0,
-      "latest_date": "2026-11-27"
+      "latest": 2.78,
+      "change_4w_bp": 16.0,
+      "latest_date": "2026-11-30"
     },
     "VIXCLS": {
       "latest": 21.96,
@@ -43,42 +43,42 @@
   },
   "prices": {
     "VRT": {
-      "close": 197.15,
+      "close": 202.65,
       "latest_date": "2026-12-01"
     },
     "MRVL": {
-      "close": 151.88,
+      "close": 153.67,
       "latest_date": "2026-12-01"
     },
     "SRVR": {
-      "close": 26.6,
+      "close": 26.84,
       "latest_date": "2026-12-01"
     },
     "SMH": {
-      "close": 460.69,
+      "close": 467.13,
       "latest_date": "2026-12-01"
     },
     "NVDA": {
-      "close": 158.95,
+      "close": 156.67,
       "latest_date": "2026-12-01"
     },
     "AVGO": {
-      "close": 335.83,
+      "close": 341.86,
       "latest_date": "2026-12-01"
     }
   },
   "signals": {
     "VRT": {
-      "ratio": 7.411654,
-      "ma60": 7.80414,
-      "gap": -0.050292,
+      "ratio": 7.550298,
+      "ma60": 7.80645,
+      "gap": -0.032813,
       "entry": true
     },
     "MRVL": {
-      "ratio": 0.329679,
-      "ma60": 0.389913,
-      "gap": -0.15448,
-      "ma60_slope_proxy": -0.02669,
+      "ratio": 0.328966,
+      "ma60": 0.389901,
+      "gap": -0.156283,
+      "ma60_slope_proxy": -0.026702,
       "entry": false
     }
   },

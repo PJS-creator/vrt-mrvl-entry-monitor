@@ -1,7 +1,7 @@
 # Silver Miners Daily Entry Monitor (VZLA / SCZM / HYMC)
 
 - 데이터 기준일(주가): **2026-12-01**
-- 실행시간(UTC): **2026-12-01 22:35:45**
+- 실행시간(UTC): **2026-12-02 03:01:10**
 
 ## Verdict
 ⏸ No entry today
@@ -27,7 +27,7 @@
 ## VZLA (Vizsla Silver)
 - close: 3.15 | RSI14: 52.097204 | ATR14%: 6.91%
 - MA20 gap: 3.60% | MA50 gap: -4.56% | MA200 gap: -10.11%
-- vol_ratio(Volume/Vol20): 0.599184 | gap_open: 1.30%
+- vol_ratio(Volume/Vol20): 0.639621 | gap_open: 1.30%
 - RS vs SILJ gap: 7.94% / slope_proxy: 0.003815
 - Checks:
   - trend_ok: **False**
@@ -44,8 +44,8 @@
 ## SCZM (Santacruz Silver)
 - close: 8.61 | RSI14: 60.289174 | ATR14%: 7.31%
 - MA20 gap: 17.59% | MA50 gap: 8.87% | MA200 gap: 4.32%
-- vol_ratio(Volume/Vol20): 0.899733 | gap_open: 1.97%
-- SilverMarginGate: SI=43.380001 / watch>=32.0:True / entry>=35.0:True
+- vol_ratio(Volume/Vol20): 0.910555 | gap_open: 2.43%
+- SilverMarginGate: SI=42.73 / watch>=32.0:True / entry>=35.0:True
 - RS vs SILJ gap: 23.33% / slope_proxy: 0.009883
 - Checks:
   - trend_ok: **False**
@@ -63,7 +63,7 @@
 ## HYMC (Hycroft Mining)
 - close: 16.940001 | RSI14: 53.334853 | ATR14%: 9.25%
 - MA20 gap: 4.96% | MA50 gap: -2.27% | MA200 gap: -38.35%
-- vol_ratio(Volume/Vol20): 0.714813 | gap_open: 2.82%
+- vol_ratio(Volume/Vol20): 0.715187 | gap_open: 2.82%
 - RS vs SILJ gap: 10.22% / slope_proxy: -0.031362
 - RS vs GDXJ gap: 8.15% / slope_proxy: -0.011809
 - Checks:

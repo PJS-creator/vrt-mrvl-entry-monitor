@@ -1,6 +1,6 @@
 # Precious Miners Daily Entry Monitor (Gold / Silver)
 
-- 실행시간(UTC): **2026-12-01 22:35:54**
+- 실행시간(UTC): **2026-12-02 03:01:18**
 - 데이터 기준일(주가): **2026-12-01**
 
 ## Verdict
@@ -39,9 +39,9 @@
 
 ### MAKO (Mako Mining)
 - Style: **생산+성장 핵심 알파** | Static rank: 1 | Risk: Medium-High | Max signal: ENTRY
-- close: 7.14 | RSI14: 36.97 | ATR14%: 5.70%
+- close: 7.14 | RSI14: 36.97 | ATR14%: 5.77%
 - MA20/50/200 gap: -1.00% / -13.15% / -11.72%
-- 5D return: 10.87% | 20D drawdown: -15.00% | vol_ratio: 0.78
+- 5D return: 10.87% | 20D drawdown: -15.00% | vol_ratio: 0.80
 - RS vs GDXJ: gap -3.93% / slope_proxy -0.24%
 - FundamentalScore: 88 | TechnicalScore: 15 | RegimeScore: 55 | OverallScore: **55.9**
 - Checks:
@@ -133,9 +133,9 @@
 - Style: **품질형 은광 코어** | Static rank: 1 | Risk: Medium | Max signal: ENTRY
 - close: 22.44 | RSI14: 40.95 | ATR14%: 7.19%
 - MA20/50/200 gap: 0.89% / -8.91% / 5.24%
-- 5D return: 19.68% | 20D drawdown: -16.17% | vol_ratio: 0.95
+- 5D return: 19.68% | 20D drawdown: -16.17% | vol_ratio: 1.04
 - RS vs SILJ: gap 3.91% / slope_proxy 0.26%
-- FundamentalScore: 86 | TechnicalScore: 40 | RegimeScore: 55 | OverallScore: **63.7**
+- FundamentalScore: 86 | TechnicalScore: 55 | RegimeScore: 55 | OverallScore: **69.0**
 - Checks:
   - sector_ok: **False**
   - breadth_ok: **False**
@@ -155,7 +155,7 @@
 - Style: **공격형 은 가격 레버리지** | Static rank: 3 | Risk: High | Max signal: ENTRY
 - close: 8.61 | RSI14: 58.78 | ATR14%: 7.64%
 - MA20/50/200 gap: 17.59% / 8.87% / 4.32%
-- 5D return: 25.51% | 20D drawdown: -0.35% | vol_ratio: 0.90
+- 5D return: 25.51% | 20D drawdown: -0.35% | vol_ratio: 0.91
 - RS vs SILJ: gap 23.33% / slope_proxy 30.86%
 - FundamentalScore: 74 | TechnicalScore: 50 | RegimeScore: 55 | OverallScore: **61.8**
 - Checks:
@@ -177,7 +177,7 @@
 - Style: **최고 명목 업사이드 / 보안 리스크** | Static rank: 7 | Risk: Very High | Max signal: WATCH
 - close: 3.15 | RSI14: 45.41 | ATR14%: 6.97%
 - MA20/50/200 gap: 3.60% / -4.56% / -10.11%
-- 5D return: 14.96% | 20D drawdown: -10.00% | vol_ratio: 0.60
+- 5D return: 14.96% | 20D drawdown: -10.00% | vol_ratio: 0.64
 - RS vs SILJ: gap 7.94% / slope_proxy 6.97%
 - FundamentalScore: 72 | TechnicalScore: 40 | RegimeScore: 55 | OverallScore: **57.4**
 - Checks:
@@ -199,7 +199,7 @@
 - Style: **밸류/베타 균형형 은광** | Static rank: 2 | Risk: Medium | Max signal: ENTRY
 - close: 6.89 | RSI14: 36.95 | ATR14%: 7.07%
 - MA20/50/200 gap: -2.64% / -12.25% / -25.25%
-- 5D return: 12.40% | 20D drawdown: -17.39% | vol_ratio: 0.69
+- 5D return: 12.40% | 20D drawdown: -17.39% | vol_ratio: 0.71
 - RS vs SILJ: gap -1.97% / slope_proxy 0.84%
 - FundamentalScore: 82 | TechnicalScore: 15 | RegimeScore: 55 | OverallScore: **53.1**
 - Checks:
@@ -243,7 +243,7 @@
 - Style: **고품위 북미/antimony 옵션** | Static rank: 5 | Risk: Medium-High | Max signal: ENTRY
 - close: 2.22 | RSI14: 26.19 | ATR14%: 9.23%
 - MA20/50/200 gap: -10.45% / -33.96% / -56.83%
-- 5D return: 9.36% | 20D drawdown: -32.52% | vol_ratio: 0.71
+- 5D return: 9.36% | 20D drawdown: -32.52% | vol_ratio: 0.73
 - RS vs SILJ: gap -26.99% / slope_proxy -15.71%
 - FundamentalScore: 68 | TechnicalScore: 15 | RegimeScore: 55 | OverallScore: **46.9**
 - Checks:
@@ -265,7 +265,7 @@
 - Style: **네바다 대형 자원 옵션** | Static rank: 8 | Risk: Very High | Max signal: WATCH
 - close: 16.94 | RSI14: 41.86 | ATR14%: 8.97%
 - MA20/50/200 gap: 4.96% / -2.27% / -38.35%
-- 5D return: 29.21% | 20D drawdown: -20.36% | vol_ratio: 0.71
+- 5D return: 29.21% | 20D drawdown: -20.36% | vol_ratio: 0.72
 - RS vs SILJ: gap 10.22% / slope_proxy 8.33%
 - FundamentalScore: 42 | TechnicalScore: 40 | RegimeScore: 55 | OverallScore: **43.9**
 - Checks:
@@ -287,7 +287,7 @@
 - Style: **재무 안정형 소형 은광** | Static rank: 6 | Risk: Medium | Max signal: ENTRY
 - close: 3.99 | RSI14: 37.05 | ATR14%: 6.98%
 - MA20/50/200 gap: -3.97% / -17.35% / -37.01%
-- 5D return: 8.72% | 20D drawdown: -18.74% | vol_ratio: 0.67
+- 5D return: 8.72% | 20D drawdown: -18.74% | vol_ratio: 0.68
 - RS vs SILJ: gap -8.06% / slope_proxy -3.85%
 - FundamentalScore: 60 | TechnicalScore: 15 | RegimeScore: 55 | OverallScore: **43.2**
 - Checks:

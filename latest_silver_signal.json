@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-03T03:01:07Z",
+  "generated_at_utc": "2026-12-03T15:01:11Z",
   "as_of": {
-    "price_date": "2026-12-02",
-    "run_time_utc": "2026-12-03 03:01:07"
+    "price_date": "2026-12-03",
+    "run_time_utc": "2026-12-03 15:01:11"
   },
   "data_warning": false,
   "warnings": [],
@@ -94,9 +94,9 @@
       "latest_date": "2026-12-01"
     },
     "VIXCLS": {
-      "latest": 19.26,
-      "change_4w": -1.57,
-      "latest_date": "2026-12-01"
+      "latest": 18.38,
+      "change_4w": 1.77,
+      "latest_date": "2026-12-02"
     },
     "NFCI": {
       "latest": -0.407,
@@ -113,40 +113,40 @@
   },
   "prices": {
     "VZLA": {
-      "close": 3.2,
-      "latest_date": "2026-12-02"
+      "close": 3.21,
+      "latest_date": "2026-12-03"
     },
     "SCZM": {
-      "close": 8.46,
-      "latest_date": "2026-12-02"
+      "close": 8.3,
+      "latest_date": "2026-12-03"
     },
     "HYMC": {
-      "close": 16.99,
-      "latest_date": "2026-12-02"
+      "close": 17.68,
+      "latest_date": "2026-12-03"
     },
     "SI=F": {
-      "close": 46.009998,
-      "latest_date": "2026-12-02"
+      "close": 46.415001,
+      "latest_date": "2026-12-03"
     },
     "GC=F": {
-      "close": 3697.100098,
-      "latest_date": "2026-12-02"
+      "close": 3789.800049,
+      "latest_date": "2026-12-03"
     },
     "SILJ": {
-      "close": 21.91,
-      "latest_date": "2026-12-02"
+      "close": 22.52,
+      "latest_date": "2026-12-03"
     },
     "SLV": {
-      "close": 40.25,
-      "latest_date": "2026-12-02"
+      "close": 41.779999,
+      "latest_date": "2026-12-03"
     },
     "GDXJ": {
-      "close": 95.809998,
-      "latest_date": "2026-12-02"
+      "close": 98.769997,
+      "latest_date": "2026-12-03"
     },
     "GLD": {
-      "close": 335.410004,
-      "latest_date": "2026-12-02"
+      "close": 344.799988,
+      "latest_date": "2026-12-03"
     }
   },
   "regime": {
@@ -156,53 +156,53 @@
     "miners_leadership": true,
     "junior_gold_leadership": false,
     "SILJ_over_SLV": {
-      "ratio": 0.544348,
-      "ma60": 0.507983,
-      "gap": 0.071587,
-      "ma60_slope_proxy": 0.001877
+      "ratio": 0.539014,
+      "ma60": 0.508199,
+      "gap": 0.060635,
+      "ma60_slope_proxy": 0.002024
     },
     "GDXJ_over_GLD": {
-      "ratio": 0.28565,
-      "ma60": 0.287719,
-      "gap": -0.00719,
-      "ma60_slope_proxy": -0.010921
+      "ratio": 0.286456,
+      "ma60": 0.287153,
+      "gap": -0.002427,
+      "ma60_slope_proxy": -0.011221
     },
     "metals": {
       "SI": {
-        "close": 46.009998,
-        "ma20": 46.6991,
-        "ma50": 53.26276,
-        "ma120": 58.9125,
-        "ma200": 66.25602,
-        "gap20": -0.014756,
-        "gap50": -0.136169,
-        "gap200": -0.305573,
-        "ma50_slope20": -7.71094,
-        "ma200_slope20": -4.22753,
-        "rsi14": 45.444279,
-        "atr14": 1.9295,
-        "atr14_pct": 0.041937,
-        "vol_ratio": 3.163162,
-        "ret1d": 0.07505,
-        "gap_open": 0.045025
+        "close": 46.415001,
+        "ma20": 46.3252,
+        "ma50": 52.86796,
+        "ma120": 58.719025,
+        "ma200": 66.091685,
+        "gap20": 0.001938,
+        "gap50": -0.122058,
+        "gap200": -0.297718,
+        "ma50_slope20": -7.77542,
+        "ma200_slope20": -4.181435,
+        "rsi14": 46.898664,
+        "atr14": 1.920944,
+        "atr14_pct": 0.041386,
+        "vol_ratio": 9.355615,
+        "ret1d": 0.049235,
+        "gap_open": 0.011031
       },
       "GC": {
-        "close": 3697.100098,
-        "ma20": 3810.874988,
-        "ma50": 4005.305991,
-        "ma120": 4168.321655,
-        "ma200": 4396.130498,
-        "gap20": -0.029855,
-        "gap50": -0.076949,
-        "gap200": -0.15901,
-        "ma50_slope20": -260.123989,
-        "ma200_slope20": -116.641498,
-        "rsi14": 42.080965,
-        "atr14": 109.05947,
-        "atr14_pct": 0.029499,
-        "vol_ratio": 0.113146,
-        "ret1d": 0.019131,
-        "gap_open": 0.016374
+        "close": 3789.800049,
+        "ma20": 3795.834985,
+        "ma50": 3994.381992,
+        "ma120": 4164.433323,
+        "ma200": 4389.943998,
+        "gap20": -0.00159,
+        "gap50": -0.051217,
+        "gap200": -0.136709,
+        "ma50_slope20": -258.617988,
+        "ma200_slope20": -119.363999,
+        "rsi14": 48.051548,
+        "atr14": 113.858794,
+        "atr14_pct": 0.030043,
+        "vol_ratio": 0.836059,
+        "ret1d": 0.029977,
+        "gap_open": 0.002066
       }
     }
   },
@@ -210,28 +210,28 @@
     "VZLA": {
       "name": "Vizsla Silver",
       "ta": {
-        "close": 3.2,
-        "ma20": 3.049,
-        "ma50": 3.2784,
-        "ma120": 3.45675,
-        "ma200": 3.5019,
-        "gap20": 0.049524,
-        "gap50": -0.023914,
-        "gap200": -0.08621,
-        "ma50_slope20": -0.3862,
-        "ma200_slope20": -0.2146,
-        "rsi14": 53.500218,
-        "atr14": 0.213515,
-        "atr14_pct": 0.066723,
-        "vol_ratio": 0.722865,
-        "ret1d": 0.015873,
-        "gap_open": 0.028571
+        "close": 3.21,
+        "ma20": 3.045,
+        "ma50": 3.2618,
+        "ma120": 3.453583,
+        "ma200": 3.4992,
+        "gap20": 0.054187,
+        "gap50": -0.015881,
+        "gap200": -0.082647,
+        "ma50_slope20": -0.3878,
+        "ma200_slope20": -0.201,
+        "rsi14": 53.791716,
+        "atr14": 0.206121,
+        "atr14_pct": 0.064212,
+        "vol_ratio": 0.178623,
+        "ret1d": 0.003125,
+        "gap_open": 0.025
       },
       "rs_vs_SILJ": {
-        "ratio": 0.146052,
-        "ma60": 0.134333,
-        "gap": 0.087238,
-        "ma60_slope_proxy": 0.004004
+        "ratio": 0.14254,
+        "ma60": 0.134575,
+        "gap": 0.05919,
+        "ma60_slope_proxy": 0.004123
       },
       "checks": {
         "trend_ok": false,
@@ -239,49 +239,50 @@
         "risk_ok": true,
         "shock_down": false,
         "shock_up": false,
-        "pullback": true,
+        "pullback": false,
         "breakout": false
       },
       "entry_candidate": false,
       "entry_confirmed": false,
       "fails": [
         "SilverUptrend=FALSE",
-        "Trend(MA200/MA50)=FALSE"
+        "Trend(MA200/MA50)=FALSE",
+        "Trigger(Pullback/Breakout)=FALSE"
       ]
     },
     "SCZM": {
       "name": "Santacruz Silver",
       "ta": {
-        "close": 8.46,
-        "ma20": 7.40675,
-        "ma50": 7.8866,
-        "ma120": 7.899208,
-        "ma200": 8.250775,
-        "gap20": 0.142201,
-        "gap50": 0.072706,
-        "gap200": 0.025358,
-        "ma50_slope20": -0.8519,
-        "ma200_slope20": -0.507507,
-        "rsi14": 58.580041,
-        "atr14": 0.629075,
-        "atr14_pct": 0.074359,
-        "vol_ratio": 1.056999,
-        "ret1d": -0.017422,
-        "gap_open": 0.038328
+        "close": 8.3,
+        "ma20": 7.43725,
+        "ma50": 7.875,
+        "ma120": 7.910208,
+        "ma200": 8.244425,
+        "gap20": 0.116004,
+        "gap50": 0.053968,
+        "gap200": 0.006741,
+        "ma50_slope20": -0.8219,
+        "ma200_slope20": -0.489875,
+        "rsi14": 56.732547,
+        "atr14": 0.631284,
+        "atr14_pct": 0.076058,
+        "vol_ratio": 0.293471,
+        "ret1d": -0.018913,
+        "gap_open": 0.034279
       },
       "ma_long": 200,
       "silver_margin": {
-        "SI_close": 46.009998,
+        "SI_close": 46.415001,
         "watch_ge": 32.0,
         "entry_ge": 35.0,
         "watch": true,
         "entry": true
       },
       "rs_vs_SILJ": {
-        "ratio": 0.386125,
-        "ma60": 0.321843,
-        "gap": 0.199731,
-        "ma60_slope_proxy": 0.011025
+        "ratio": 0.368561,
+        "ma60": 0.322543,
+        "gap": 0.142672,
+        "ma60_slope_proxy": 0.011498
       },
       "checks": {
         "trend_ok": false,
@@ -302,34 +303,34 @@
     "HYMC": {
       "name": "Hycroft Mining",
       "ta": {
-        "close": 16.99,
-        "ma20": 16.1845,
-        "ma50": 17.2197,
-        "ma120": 20.626458,
-        "ma200": 27.396375,
-        "gap20": 0.04977,
-        "gap50": -0.013339,
-        "gap200": -0.379845,
-        "ma50_slope20": -2.5533,
-        "ma200_slope20": -2.46845,
-        "rsi14": 53.536891,
-        "atr14": 1.51858,
-        "atr14_pct": 0.089381,
-        "vol_ratio": 0.619992,
-        "ret1d": 0.002952,
-        "gap_open": 0.019481
+        "close": 17.68,
+        "ma20": 16.195,
+        "ma50": 17.1481,
+        "ma120": 20.559125,
+        "ma200": 27.281375,
+        "gap20": 0.091695,
+        "gap50": 0.031018,
+        "gap200": -0.351939,
+        "ma50_slope20": -2.4527,
+        "ma200_slope20": -2.45695,
+        "rsi14": 56.345789,
+        "atr14": 1.481538,
+        "atr14_pct": 0.083797,
+        "vol_ratio": 0.119878,
+        "ret1d": 0.040612,
+        "gap_open": 0.052089
       },
       "rs_vs_SILJ": {
-        "ratio": 0.775445,
-        "ma60": 0.706787,
-        "gap": 0.097141,
-        "ma60_slope_proxy": -0.027312
+        "ratio": 0.78508,
+        "ma60": 0.707969,
+        "gap": 0.108919,
+        "ma60_slope_proxy": -0.022794
       },
       "rs_vs_GDXJ": {
-        "ratio": 0.17733,
-        "ma60": 0.166815,
-        "gap": 0.063035,
-        "ma60_slope_proxy": -0.010845
+        "ratio": 0.179002,
+        "ma60": 0.166857,
+        "gap": 0.072786,
+        "ma60_slope_proxy": -0.009727
       },
       "checks": {
         "metals_ok": false,

@@ -1,6 +1,6 @@
 # Precious Miners Daily Entry Monitor (Gold / Silver)
 
-- 실행시간(UTC): **2026-12-02 22:35:57**
+- 실행시간(UTC): **2026-12-03 03:01:17**
 - 데이터 기준일(주가): **2026-12-02**
 
 ## Verdict
@@ -41,7 +41,7 @@
 - Style: **생산+성장 핵심 알파** | Static rank: 1 | Risk: Medium-High | Max signal: ENTRY
 - close: 7.23 | RSI14: 40.56 | ATR14%: 5.64%
 - MA20/50/200 gap: 0.26% / -11.38% / -10.61%
-- 5D return: 8.23% | 20D drawdown: -13.93% | vol_ratio: 0.75
+- 5D return: 8.23% | 20D drawdown: -13.93% | vol_ratio: 0.76
 - RS vs GDXJ: gap -4.61% / slope_proxy -0.30%
 - FundamentalScore: 88 | TechnicalScore: 15 | RegimeScore: 55 | OverallScore: **55.9**
 - Checks:
@@ -63,7 +63,7 @@
 - Style: **저평가 FCF/램프업 후보** | Static rank: 2 | Risk: Medium | Max signal: ENTRY
 - close: 4.02 | RSI14: 33.74 | ATR14%: 8.92%
 - MA20/50/200 gap: -6.21% / -27.75% / -38.24%
-- 5D return: 15.52% | 20D drawdown: -31.75% | vol_ratio: 0.59
+- 5D return: 15.52% | 20D drawdown: -31.75% | vol_ratio: 0.60
 - RS vs GDXJ: gap -24.03% / slope_proxy -18.40%
 - FundamentalScore: 82 | TechnicalScore: 15 | RegimeScore: 55 | OverallScore: **53.1**
 - Checks:
@@ -105,7 +105,7 @@
 
 ### ORV.TO (Orvana Minerals)
 - Style: **고위험 턴어라운드** | Static rank: 4 | Risk: High | Max signal: WATCH
-- close: 1.23 | RSI14: 32.29 | ATR14%: 10.57%
+- close: 1.23 | RSI14: 32.29 | ATR14%: 10.63%
 - MA20/50/200 gap: -12.46% / -30.95% / -35.89%
 - 5D return: -7.52% | 20D drawdown: -31.67% | vol_ratio: 0.79
 - RS vs GDXJ: gap -28.02% / slope_proxy -23.09%
@@ -133,7 +133,7 @@
 - Style: **공격형 은 가격 레버리지** | Static rank: 3 | Risk: High | Max signal: ENTRY
 - close: 8.46 | RSI14: 59.39 | ATR14%: 8.02%
 - MA20/50/200 gap: 14.22% / 7.27% / 2.54%
-- 5D return: 23.50% | 20D drawdown: -2.08% | vol_ratio: 1.05
+- 5D return: 23.50% | 20D drawdown: -2.08% | vol_ratio: 1.06
 - RS vs SILJ: gap 19.97% / slope_proxy 22.57%
 - FundamentalScore: 74 | TechnicalScore: 65 | RegimeScore: 55 | OverallScore: **67.1**
 - Checks:
@@ -155,7 +155,7 @@
 - Style: **최고 명목 업사이드 / 보안 리스크** | Static rank: 7 | Risk: Very High | Max signal: WATCH
 - close: 3.20 | RSI14: 48.90 | ATR14%: 6.93%
 - MA20/50/200 gap: 4.95% / -2.39% / -8.62%
-- 5D return: 18.96% | 20D drawdown: -8.57% | vol_ratio: 0.66
+- 5D return: 18.96% | 20D drawdown: -8.57% | vol_ratio: 0.72
 - RS vs SILJ: gap 8.72% / slope_proxy 8.36%
 - FundamentalScore: 72 | TechnicalScore: 40 | RegimeScore: 55 | OverallScore: **57.4**
 - Checks:
@@ -199,7 +199,7 @@
 - Style: **품질형 은광 코어** | Static rank: 1 | Risk: Medium | Max signal: ENTRY
 - close: 22.67 | RSI14: 43.78 | ATR14%: 6.98%
 - MA20/50/200 gap: 2.00% / -7.40% / 6.15%
-- 5D return: 20.65% | 20D drawdown: -15.32% | vol_ratio: 0.67
+- 5D return: 20.65% | 20D drawdown: -15.32% | vol_ratio: 0.71
 - RS vs SILJ: gap 4.11% / slope_proxy -1.49%
 - FundamentalScore: 86 | TechnicalScore: 15 | RegimeScore: 55 | OverallScore: **55.0**
 - Checks:
@@ -221,7 +221,7 @@
 - Style: **밸류/베타 균형형 은광** | Static rank: 2 | Risk: Medium | Max signal: ENTRY
 - close: 6.90 | RSI14: 36.38 | ATR14%: 7.10%
 - MA20/50/200 gap: -2.40% / -11.31% / -24.96%
-- 5D return: 19.38% | 20D drawdown: -17.27% | vol_ratio: 0.57
+- 5D return: 19.38% | 20D drawdown: -17.27% | vol_ratio: 0.58
 - RS vs SILJ: gap -2.27% / slope_proxy -1.82%
 - FundamentalScore: 82 | TechnicalScore: 15 | RegimeScore: 55 | OverallScore: **53.1**
 - Checks:
@@ -243,7 +243,7 @@
 - Style: **고품위 북미/antimony 옵션** | Static rank: 5 | Risk: Medium-High | Max signal: ENTRY
 - close: 2.23 | RSI14: 27.61 | ATR14%: 9.22%
 - MA20/50/200 gap: -9.16% / -32.44% / -56.42%
-- 5D return: 17.37% | 20D drawdown: -32.22% | vol_ratio: 1.01
+- 5D return: 17.37% | 20D drawdown: -32.22% | vol_ratio: 1.04
 - RS vs SILJ: gap -26.57% / slope_proxy -19.34%
 - FundamentalScore: 68 | TechnicalScore: 30 | RegimeScore: 55 | OverallScore: **52.1**
 - Checks:
@@ -263,7 +263,7 @@
 
 ### HYMC (Hycroft Mining)
 - Style: **네바다 대형 자원 옵션** | Static rank: 8 | Risk: Very High | Max signal: WATCH
-- close: 16.99 | RSI14: 42.71 | ATR14%: 8.96%
+- close: 16.99 | RSI14: 42.71 | ATR14%: 8.98%
 - MA20/50/200 gap: 4.98% / -1.33% / -37.98%
 - 5D return: 32.01% | 20D drawdown: -20.12% | vol_ratio: 0.62
 - RS vs SILJ: gap 9.71% / slope_proxy 8.35%
@@ -287,7 +287,7 @@
 - Style: **재무 안정형 소형 은광** | Static rank: 6 | Risk: Medium | Max signal: ENTRY
 - close: 4.03 | RSI14: 38.80 | ATR14%: 6.97%
 - MA20/50/200 gap: -2.73% / -15.66% / -36.13%
-- 5D return: 16.14% | 20D drawdown: -17.92% | vol_ratio: 0.90
+- 5D return: 16.14% | 20D drawdown: -17.92% | vol_ratio: 0.92
 - RS vs SILJ: gap -7.36% / slope_proxy -5.28%
 - FundamentalScore: 60 | TechnicalScore: 15 | RegimeScore: 55 | OverallScore: **43.2**
 - Checks:

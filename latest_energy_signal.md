@@ -1,14 +1,14 @@
 # Energy Daily Signal Monitor
 
-- 실행시간(UTC): **2026-12-03 22:35:38**
+- 실행시간(UTC): **2026-12-04 03:01:07**
 
 ## Commodity Regime
 
-- WTI ref (CL=F): 84.36 / 5D 0.81%
-- Brent ref (BZ=F): 90.15 / 5D -4.71%
-- Brent Tier: **>=90**
-- Brent-WTI spread: 5.79
-- Gas ref (NG=F): 3.68 / 5D 12.66%
+- WTI ref (CL=F): 83.82 / 5D 0.17%
+- Brent ref (BZ=F): 89.78 / 5D -5.11%
+- Brent Tier: **80-90**
+- Brent-WTI spread: 5.96
+- Gas ref (NG=F): 3.70 / 5D 13.25%
 
 ## Gates
 
@@ -18,7 +18,7 @@
 - **WTI_TREND_UP**: **False**
 - **BRENT_TREND_UP**: **False**
 - **OIL_TREND_UP**: **False**
-- **BRAZIL_RISK_OK**: **False**
+- **BRAZIL_RISK_OK**: **True**
 
 ## OXY
 
@@ -41,9 +41,9 @@
 
 ### Volume (if available)
 
-- volume: 5565073.00
-- volume_MA20: 10673358.65
-- volume_ratio: 0.52
+- volume: 5958700.00
+- volume_MA20: 10693040.00
+- volume_ratio: 0.56
 
 ### Checks
 
@@ -74,15 +74,15 @@
 
 ### Volume (if available)
 
-- volume: 16809507.00
-- volume_MA20: 21526690.35
+- volume: 16814700.00
+- volume_MA20: 21526950.00
 - volume_ratio: 0.78
 
 ### Checks
 
 - RISK_OK_SOFT: **True**
 - BRENT_TREND_UP: **False**
-- BRAZIL_RISK_OK: **False**
+- BRAZIL_RISK_OK: **True**
 - PBR_TREND_OK: **False**
 - PBR_PULLBACK_OK: **False**
 - PBR_RELATIVE_OK: **True**
@@ -108,9 +108,9 @@
 
 ### Volume (if available)
 
-- volume: 66325653.00
-- volume_MA20: 60829427.65
-- volume_ratio: 1.09
+- volume: 67869200.00
+- volume_MA20: 60906605.00
+- volume_ratio: 1.11
 
 ### Checks
 
@@ -142,8 +142,8 @@
 
 ### Volume (if available)
 
-- volume: 11193088.00
-- volume_MA20: 11184474.40
+- volume: 11199200.00
+- volume_MA20: 11184780.00
 - volume_ratio: 1.00
 
 ### Checks

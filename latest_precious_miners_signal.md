@@ -1,6 +1,6 @@
 # Precious Miners Daily Entry Monitor (Gold / Silver)
 
-- 실행시간(UTC): **2026-12-03 22:36:00**
+- 실행시간(UTC): **2026-12-04 03:01:19**
 - 데이터 기준일(주가): **2026-12-03**
 
 ## Verdict
@@ -41,7 +41,7 @@
 - Style: **생산+성장 핵심 알파** | Static rank: 1 | Risk: Medium-High | Max signal: ENTRY
 - close: 7.51 | RSI14: 48.62 | ATR14%: 5.48%
 - MA20/50/200 gap: 4.42% / -7.36% / -7.17%
-- 5D return: 13.96% | 20D drawdown: -10.60% | vol_ratio: 0.64
+- 5D return: 13.96% | 20D drawdown: -10.60% | vol_ratio: 0.65
 - RS vs GDXJ: gap -2.71% / slope_proxy 3.08%
 - FundamentalScore: 88 | TechnicalScore: 15 | RegimeScore: 55 | OverallScore: **55.9**
 - Checks:
@@ -131,9 +131,9 @@
 
 ### AYA (Aya Gold & Silver)
 - Style: **품질형 은광 코어** | Static rank: 1 | Risk: Medium | Max signal: ENTRY
-- close: 23.52 | RSI14: 52.38 | ATR14%: 6.63%
+- close: 23.52 | RSI14: 52.38 | ATR14%: 6.65%
 - MA20/50/200 gap: 6.33% / -3.56% / 9.96%
-- 5D return: 18.43% | 20D drawdown: -12.14% | vol_ratio: 0.92
+- 5D return: 18.43% | 20D drawdown: -12.14% | vol_ratio: 0.95
 - RS vs SILJ: gap 5.40% / slope_proxy 2.64%
 - FundamentalScore: 86 | TechnicalScore: 40 | RegimeScore: 55 | OverallScore: **63.7**
 - Checks:
@@ -155,7 +155,7 @@
 - Style: **공격형 은 가격 레버리지** | Static rank: 3 | Risk: High | Max signal: ENTRY
 - close: 8.57 | RSI14: 63.43 | ATR14%: 8.06%
 - MA20/50/200 gap: 15.02% / 8.75% / 3.93%
-- 5D return: 14.11% | 20D drawdown: -0.81% | vol_ratio: 1.41
+- 5D return: 14.11% | 20D drawdown: -0.81% | vol_ratio: 1.46
 - RS vs SILJ: gap 18.48% / slope_proxy 25.52%
 - FundamentalScore: 74 | TechnicalScore: 65 | RegimeScore: 55 | OverallScore: **67.1**
 - Checks:
@@ -177,7 +177,7 @@
 - Style: **최고 명목 업사이드 / 보안 리스크** | Static rank: 7 | Risk: Very High | Max signal: WATCH
 - close: 3.26 | RSI14: 53.98 | ATR14%: 6.69%
 - MA20/50/200 gap: 6.97% / -0.09% / -6.84%
-- 5D return: 13.99% | 20D drawdown: -6.86% | vol_ratio: 0.89
+- 5D return: 13.99% | 20D drawdown: -6.86% | vol_ratio: 0.91
 - RS vs SILJ: gap 8.06% / slope_proxy 9.49%
 - FundamentalScore: 72 | TechnicalScore: 40 | RegimeScore: 55 | OverallScore: **57.4**
 - Checks:
@@ -221,7 +221,7 @@
 - Style: **밸류/베타 균형형 은광** | Static rank: 2 | Risk: Medium | Max signal: ENTRY
 - close: 7.13 | RSI14: 42.08 | ATR14%: 6.79%
 - MA20/50/200 gap: 1.35% / -7.85% / -22.27%
-- 5D return: 16.12% | 20D drawdown: -14.51% | vol_ratio: 0.80
+- 5D return: 16.12% | 20D drawdown: -14.51% | vol_ratio: 0.81
 - RS vs SILJ: gap -1.10% / slope_proxy 0.65%
 - FundamentalScore: 82 | TechnicalScore: 15 | RegimeScore: 55 | OverallScore: **53.1**
 - Checks:
@@ -243,7 +243,7 @@
 - Style: **고품위 북미/antimony 옵션** | Static rank: 5 | Risk: Medium-High | Max signal: ENTRY
 - close: 2.27 | RSI14: 32.67 | ATR14%: 8.84%
 - MA20/50/200 gap: -5.98% / -30.14% / -55.41%
-- 5D return: 18.85% | 20D drawdown: -31.00% | vol_ratio: 1.12
+- 5D return: 18.85% | 20D drawdown: -31.00% | vol_ratio: 1.13
 - RS vs SILJ: gap -26.34% / slope_proxy -17.56%
 - FundamentalScore: 68 | TechnicalScore: 30 | RegimeScore: 55 | OverallScore: **52.1**
 - Checks:

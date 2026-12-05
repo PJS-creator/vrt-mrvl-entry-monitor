@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-05T03:01:04Z",
+  "generated_at_utc": "2026-12-05T03:48:24Z",
   "as_of": {
     "price_date": "2026-12-04",
-    "run_time_utc": "2026-12-05 03:01:04"
+    "run_time_utc": "2026-12-05 03:48:24"
   },
   "data_warning": false,
   "warnings": [],
@@ -182,7 +182,7 @@
         "rsi14": 47.240348,
         "atr14": 2.019121,
         "atr14_pct": 0.043422,
-        "vol_ratio": 11.558273,
+        "vol_ratio": 11.507486,
         "ret1d": 0.012498,
         "gap_open": 0.005204
       },

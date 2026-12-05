@@ -1,6 +1,6 @@
 # Precious Miners Daily Entry Monitor (Gold / Silver)
 
-- 실행시간(UTC): **2026-12-04 22:36:02**
+- 실행시간(UTC): **2026-12-05 03:01:15**
 - 데이터 기준일(주가): **2026-12-04**
 
 ## Verdict
@@ -41,7 +41,7 @@
 - Style: **생산+성장 핵심 알파** | Static rank: 1 | Risk: Medium-High | Max signal: ENTRY
 - close: 7.52 | RSI14: 51.95 | ATR14%: 5.21%
 - MA20/50/200 gap: 4.78% / -6.66% / -7.07%
-- 5D return: 6.21% | 20D drawdown: -10.48% | vol_ratio: 0.66
+- 5D return: 6.21% | 20D drawdown: -10.48% | vol_ratio: 0.67
 - RS vs GDXJ: gap -4.36% / slope_proxy 1.26%
 - FundamentalScore: 88 | TechnicalScore: 15 | RegimeScore: 75 | OverallScore: **59.9**
 - Checks:
@@ -63,7 +63,7 @@
 - Style: **저평가 FCF/램프업 후보** | Static rank: 2 | Risk: Medium | Max signal: ENTRY
 - close: 4.08 | RSI14: 53.85 | ATR14%: 6.55%
 - MA20/50/200 gap: -1.63% / -24.76% / -36.92%
-- 5D return: 3.29% | 20D drawdown: -30.73% | vol_ratio: 0.57
+- 5D return: 3.29% | 20D drawdown: -30.73% | vol_ratio: 0.59
 - RS vs GDXJ: gap -24.78% / slope_proxy -20.70%
 - FundamentalScore: 82 | TechnicalScore: 15 | RegimeScore: 75 | OverallScore: **57.1**
 - Checks:
@@ -133,7 +133,7 @@
 - Style: **품질형 은광 코어** | Static rank: 1 | Risk: Medium | Max signal: ENTRY
 - close: 23.24 | RSI14: 51.27 | ATR14%: 6.83%
 - MA20/50/200 gap: 5.38% / -4.34% / 8.49%
-- 5D return: 1.75% | 20D drawdown: -13.19% | vol_ratio: 1.22
+- 5D return: 1.75% | 20D drawdown: -13.19% | vol_ratio: 1.25
 - RS vs SILJ: gap 3.05% / slope_proxy 0.44%
 - FundamentalScore: 86 | TechnicalScore: 55 | RegimeScore: 55 | OverallScore: **69.0**
 - Checks:
@@ -155,7 +155,7 @@
 - Style: **공격형 은 가격 레버리지** | Static rank: 3 | Risk: High | Max signal: ENTRY
 - close: 8.43 | RSI14: 64.34 | ATR14%: 8.35%
 - MA20/50/200 gap: 12.30% / 7.11% / 2.34%
-- 5D return: 0.60% | 20D drawdown: -2.43% | vol_ratio: 1.02
+- 5D return: 0.60% | 20D drawdown: -2.43% | vol_ratio: 1.04
 - RS vs SILJ: gap 15.18% / slope_proxy 22.91%
 - FundamentalScore: 74 | TechnicalScore: 65 | RegimeScore: 55 | OverallScore: **67.1**
 - Checks:
@@ -175,9 +175,9 @@
 
 ### VZLA (Vizsla Silver)
 - Style: **최고 명목 업사이드 / 보안 리스크** | Static rank: 7 | Risk: Very High | Max signal: WATCH
-- close: 3.32 | RSI14: 57.06 | ATR14%: 6.63%
+- close: 3.32 | RSI14: 57.06 | ATR14%: 6.64%
 - MA20/50/200 gap: 8.71% / 2.14% / -5.05%
-- 5D return: 7.10% | 20D drawdown: -5.14% | vol_ratio: 0.67
+- 5D return: 7.10% | 20D drawdown: -5.14% | vol_ratio: 0.69
 - RS vs SILJ: gap 8.85% / slope_proxy 10.31%
 - FundamentalScore: 72 | TechnicalScore: 40 | RegimeScore: 55 | OverallScore: **57.4**
 - Checks:
@@ -219,9 +219,9 @@
 
 ### EXK (Endeavour Silver)
 - Style: **밸류/베타 균형형 은광** | Static rank: 2 | Risk: Medium | Max signal: ENTRY
-- close: 7.09 | RSI14: 43.36 | ATR14%: 6.83%
+- close: 7.09 | RSI14: 43.36 | ATR14%: 6.82%
 - MA20/50/200 gap: 1.14% / -7.87% / -22.49%
-- 5D return: 3.20% | 20D drawdown: -14.99% | vol_ratio: 0.64
+- 5D return: 3.20% | 20D drawdown: -14.99% | vol_ratio: 0.65
 - RS vs SILJ: gap -2.38% / slope_proxy -0.85%
 - FundamentalScore: 82 | TechnicalScore: 15 | RegimeScore: 55 | OverallScore: **53.1**
 - Checks:
@@ -243,7 +243,7 @@
 - Style: **고품위 북미/antimony 옵션** | Static rank: 5 | Risk: Medium-High | Max signal: ENTRY
 - close: 2.29 | RSI14: 41.46 | ATR14%: 8.30%
 - MA20/50/200 gap: -3.84% / -28.47% / -54.78%
-- 5D return: 2.69% | 20D drawdown: -30.40% | vol_ratio: 0.75
+- 5D return: 2.69% | 20D drawdown: -30.40% | vol_ratio: 0.78
 - RS vs SILJ: gap -25.77% / slope_proxy -18.74%
 - FundamentalScore: 68 | TechnicalScore: 15 | RegimeScore: 55 | OverallScore: **46.9**
 - Checks:
@@ -285,9 +285,9 @@
 
 ### ASM (Avino Silver & Gold)
 - Style: **재무 안정형 소형 은광** | Static rank: 6 | Risk: Medium | Max signal: ENTRY
-- close: 4.17 | RSI14: 47.44 | ATR14%: 6.60%
+- close: 4.17 | RSI14: 47.44 | ATR14%: 6.61%
 - MA20/50/200 gap: 1.87% / -11.39% / -33.39%
-- 5D return: 1.46% | 20D drawdown: -15.07% | vol_ratio: 0.76
+- 5D return: 1.46% | 20D drawdown: -15.07% | vol_ratio: 0.77
 - RS vs SILJ: gap -6.39% / slope_proxy -1.68%
 - FundamentalScore: 60 | TechnicalScore: 15 | RegimeScore: 55 | OverallScore: **43.2**
 - Checks:

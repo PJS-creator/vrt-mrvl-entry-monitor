@@ -1,6 +1,6 @@
 # Energy Daily Signal Monitor
 
-- 실행시간(UTC): **2026-12-05 22:35:42**
+- 실행시간(UTC): **2026-12-06 03:01:04**
 
 ## Commodity Regime
 

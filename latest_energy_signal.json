@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-06T03:28:02Z",
+  "generated_at_utc": "2026-12-06T15:00:56Z",
   "as_of": {
-    "run_time_utc": "2026-12-06 03:28:02"
+    "run_time_utc": "2026-12-06 15:00:56"
   },
   "data_warning": false,
   "warnings": [],
@@ -142,24 +142,24 @@
       "volume": 53833000.0
     },
     "BRL=X": {
-      "close": 5.6585,
-      "latest_date": "2026-12-04",
+      "close": 5.7004,
+      "latest_date": "2026-12-06",
       "volume": 0.0
     },
     "CL=F": {
       "close": 83.15,
       "latest_date": "2026-12-04",
-      "volume": 185252.0
+      "volume": 192161.0
     },
     "BZ=F": {
       "close": 91.63,
       "latest_date": "2026-12-04",
-      "volume": 17064.0
+      "volume": 21005.0
     },
     "NG=F": {
       "close": 3.584,
       "latest_date": "2026-12-04",
-      "volume": 226879.0
+      "volume": 152622.0
     }
   },
   "signals": {

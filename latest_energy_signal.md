@@ -1,14 +1,14 @@
 # Energy Daily Signal Monitor
 
-- 실행시간(UTC): **2026-12-08 15:01:05**
+- 실행시간(UTC): **2026-12-08 22:35:38**
 
 ## Commodity Regime
 
-- WTI ref (CL=F): 81.86 / 5D -5.27%
-- Brent ref (BZ=F): 90.09 / 5D -4.96%
+- WTI ref (CL=F): 82.28 / 5D -4.78%
+- Brent ref (BZ=F): 90.72 / 5D -4.29%
 - Brent Tier: **>=90**
-- Brent-WTI spread: 8.23
-- Gas ref (NG=F): 3.61 / 5D 3.56%
+- Brent-WTI spread: 8.44
+- Gas ref (NG=F): 3.60 / 5D 3.21%
 
 ## Gates
 
@@ -26,24 +26,24 @@
 
 ### Trend
 
-- close: 54.45
+- close: 54.42
 - MA20 / MA60 / MA200: 55.32 / 58.28 / 57.09
-- gap20 / gap60: -1.59% / -6.58%
-- 5D return: -2.53%
+- gap20 / gap60: -1.63% / -6.62%
+- 5D return: -2.58%
 - 20D high/low: 58.75 / 52.70
 
 ### Relative Strength
 
-- ratio: 0.870911
-- ratio_MA60: 0.907529
-- ratio_gap: -4.03%
-- ratio_slope_proxy(20d): -0.019819
+- ratio: 0.868497
+- ratio_MA60: 0.907489
+- ratio_gap: -4.30%
+- ratio_slope_proxy(20d): -0.019859
 
 ### Volume (if available)
 
-- volume: 412674.00
-- volume_MA20: 9843213.70
-- volume_ratio: 0.04
+- volume: 7099029.00
+- volume_MA20: 10177531.45
+- volume_ratio: 0.70
 
 ### Checks
 
@@ -59,24 +59,24 @@
 
 ### Trend
 
-- close: 16.27
+- close: 16.35
 - MA20 / MA60 / MA200: 16.85 / 20.62 / 19.07
-- gap20 / gap60: -3.41% / -21.06%
-- 5D return: -3.53%
+- gap20 / gap60: -2.98% / -20.70%
+- 5D return: -3.08%
 - 20D high/low: 18.34 / 15.67
 
 ### Relative Strength
 
-- ratio: 0.534132
-- ratio_MA60: 0.575636
-- ratio_gap: -7.21%
-- ratio_slope_proxy(20d): 0.002976
+- ratio: 0.532920
+- ratio_MA60: 0.575616
+- ratio_gap: -7.42%
+- ratio_slope_proxy(20d): 0.002955
 
 ### Volume (if available)
 
-- volume: 3594751.00
-- volume_MA20: 19777217.55
-- volume_ratio: 0.18
+- volume: 33743686.00
+- volume_MA20: 21288114.30
+- volume_ratio: 1.59
 
 ### Checks
 
@@ -93,24 +93,24 @@
 
 ### Trend
 
-- close: 4.78
-- MA20 / MA60 / MA200: 5.02 / 5.48 / 5.83
-- gap20 / gap60: -4.82% / -12.73%
-- 5D return: -8.29%
+- close: 4.73
+- MA20 / MA60 / MA200: 5.02 / 5.47 / 5.83
+- gap20 / gap60: -5.74% / -13.60%
+- 5D return: -9.21%
 - 20D high/low: 5.54 / 4.64
 
 ### Relative Strength
 
-- ratio: 0.013490
-- ratio_MA60: 0.014478
-- ratio_gap: -6.82%
-- ratio_slope_proxy(20d): 0.000085
+- ratio: 0.013245
+- ratio_MA60: 0.014474
+- ratio_gap: -8.49%
+- ratio_slope_proxy(20d): 0.000081
 
 ### Volume (if available)
 
-- volume: 4687858.00
-- volume_MA20: 60114427.90
-- volume_ratio: 0.08
+- volume: 55069572.00
+- volume_MA20: 62633513.60
+- volume_ratio: 0.88
 
 ### Checks
 
@@ -127,24 +127,24 @@
 
 ### Trend
 
-- close: 11.79
-- MA20 / MA60 / MA200: 12.31 / 12.92 / 13.04
-- gap20 / gap60: -4.22% / -8.77%
-- 5D return: -8.11%
-- 20D high/low: 13.26 / 11.69
+- close: 11.42
+- MA20 / MA60 / MA200: 12.29 / 12.92 / 13.04
+- gap20 / gap60: -7.09% / -11.59%
+- 5D return: -10.99%
+- 20D high/low: 13.26 / 11.42
 
 ### Relative Strength
 
-- ratio: 0.036465
-- ratio_MA60: 0.044600
-- ratio_gap: -18.24%
-- ratio_slope_proxy(20d): -0.003947
+- ratio: 0.035053
+- ratio_MA60: 0.044577
+- ratio_gap: -21.36%
+- ratio_slope_proxy(20d): -0.003970
 
 ### Volume (if available)
 
-- volume: 1129937.00
-- volume_MA20: 10452606.85
-- volume_ratio: 0.11
+- volume: 11191406.00
+- volume_MA20: 10955680.30
+- volume_ratio: 1.02
 
 ### Checks
 

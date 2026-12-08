@@ -1,14 +1,14 @@
 # Energy Daily Signal Monitor
 
-- 실행시간(UTC): **2026-12-08 03:01:10**
+- 실행시간(UTC): **2026-12-08 07:51:50**
 
 ## Commodity Regime
 
-- WTI ref (CL=F): 81.04 / 5D -1.65%
-- Brent ref (BZ=F): 89.36 / 5D -6.59%
+- WTI ref (CL=F): 81.52 / 5D -5.66%
+- Brent ref (BZ=F): 89.92 / 5D -5.14%
 - Brent Tier: **80-90**
-- Brent-WTI spread: 8.32
-- Gas ref (NG=F): 3.51 / 5D 3.64%
+- Brent-WTI spread: 8.40
+- Gas ref (NG=F): 3.56 / 5D 2.21%
 
 ## Gates
 

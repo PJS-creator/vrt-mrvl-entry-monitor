@@ -15,7 +15,7 @@
 
 # QQQ / QLD Timing Monitor
 
-- 실행시간(UTC): **2026-12-08 03:01:23**
+- 실행시간(UTC): **2026-12-08 07:52:07**
 - 데이터 기준일(일봉): **2026-12-07**
 - 데이터 기준일(주봉): **2026-12-07**
 - VXN 기준일: **2026-12-04** / source: `FRED: VXNCLS`
@@ -81,7 +81,7 @@
 # Daily Signal Monitor
 
 - 데이터 기준일(주가): **2026-12-07**
-- 실행시간(UTC): **2026-12-08 03:01:01**
+- 실행시간(UTC): **2026-12-08 07:51:40**
 
 ## MacroGreen
 - **MacroGreen**: **True**
@@ -116,7 +116,7 @@
 # NatWest Daily Entry Monitor
 
 - 데이터 기준일(주가): **2026-12-07**
-- 실행시간(UTC): **2026-12-08 03:01:03**
+- 실행시간(UTC): **2026-12-08 07:51:43**
 
 ## Verdict
 ⏸ No entry today
@@ -153,15 +153,15 @@
 
 # Energy Daily Signal Monitor
 
-- 실행시간(UTC): **2026-12-08 03:01:10**
+- 실행시간(UTC): **2026-12-08 07:51:50**
 
 ## Commodity Regime
 
-- WTI ref (CL=F): 81.04 / 5D -1.65%
-- Brent ref (BZ=F): 89.36 / 5D -6.59%
+- WTI ref (CL=F): 81.52 / 5D -5.66%
+- Brent ref (BZ=F): 89.92 / 5D -5.14%
 - Brent Tier: **80-90**
-- Brent-WTI spread: 8.32
-- Gas ref (NG=F): 3.51 / 5D 3.64%
+- Brent-WTI spread: 8.40
+- Gas ref (NG=F): 3.56 / 5D 2.21%
 
 ## Gates
 
@@ -318,8 +318,8 @@
 
 # Silver Miners Daily Entry Monitor (VZLA / SCZM / HYMC)
 
-- 데이터 기준일(주가): **2026-12-07**
-- 실행시간(UTC): **2026-12-08 03:01:14**
+- 데이터 기준일(주가): **2026-12-08**
+- 실행시간(UTC): **2026-12-08 07:51:53**
 
 ## Verdict
 ⏸ No entry today
@@ -364,7 +364,7 @@
 - close: 8.45 | RSI14: 57.942175 | ATR14%: 7.12%
 - MA20 gap: 11.88% | MA50 gap: 7.64% | MA200 gap: 2.76%
 - vol_ratio(Volume/Vol20): 0.791431 | gap_open: 2.37%
-- SilverMarginGate: SI=45.775002 / watch>=32.0:True / entry>=35.0:True
+- SilverMarginGate: SI=45.845001 / watch>=32.0:True / entry>=35.0:True
 - RS vs SILJ gap: 14.61% / slope_proxy: 0.013305
 - Checks:
   - trend_ok: **False**
@@ -406,7 +406,7 @@
 
 # Precious Miners Daily Entry Monitor (Gold / Silver)
 
-- 실행시간(UTC): **2026-12-08 03:01:22**
+- 실행시간(UTC): **2026-12-08 07:52:05**
 - 데이터 기준일(주가): **2026-12-07**
 
 ## Verdict
@@ -469,7 +469,7 @@
 - Style: **저평가 FCF/램프업 후보** | Static rank: 2 | Risk: Medium | Max signal: ENTRY
 - close: 3.99 | RSI14: 48.61 | ATR14%: 6.41%
 - MA20/50/200 gap: -1.54% / -25.43% / -38.08%
-- 5D return: -0.25% | 20D drawdown: -28.62% | vol_ratio: 0.46
+- 5D return: -0.25% | 20D drawdown: -28.62% | vol_ratio: 0.47
 - RS vs GDXJ: gap -25.75% / slope_proxy -22.89%
 - FundamentalScore: 82 | TechnicalScore: 15 | RegimeScore: 50 | OverallScore: **52.1**
 - Checks:

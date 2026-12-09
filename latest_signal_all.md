@@ -15,7 +15,7 @@
 
 # QQQ / QLD Timing Monitor
 
-- 실행시간(UTC): **2026-12-09 03:01:40**
+- 실행시간(UTC): **2026-12-09 07:06:11**
 - 데이터 기준일(일봉): **2026-12-08**
 - 데이터 기준일(주봉): **2026-12-07**
 - VXN 기준일: **2026-12-07** / source: `FRED: VXNCLS`
@@ -81,7 +81,7 @@
 # Daily Signal Monitor
 
 - 데이터 기준일(주가): **2026-12-08**
-- 실행시간(UTC): **2026-12-09 03:00:51**
+- 실행시간(UTC): **2026-12-09 07:05:49**
 
 ## MacroGreen
 - **MacroGreen**: **True**
@@ -116,7 +116,7 @@
 # NatWest Daily Entry Monitor
 
 - 데이터 기준일(주가): **2026-12-08**
-- 실행시간(UTC): **2026-12-09 03:00:54**
+- 실행시간(UTC): **2026-12-09 07:05:50**
 
 ## Verdict
 ⏸ No entry today
@@ -141,7 +141,7 @@
 
 ## Relative Strength
 - RS vs FTSE gap: -9.45% / slope_proxy: -0.002943
-- RS vs Peers gap: 0.15% / slope_proxy: 0.006328
+- RS vs Peers gap: 0.15% / slope_proxy: 0.006332
 
 ## Why not today?
 - DemandGreen=FALSE (monthly)
@@ -153,15 +153,15 @@
 
 # Energy Daily Signal Monitor
 
-- 실행시간(UTC): **2026-12-09 03:01:22**
+- 실행시간(UTC): **2026-12-09 07:05:58**
 
 ## Commodity Regime
 
-- WTI ref (CL=F): 82.03 / 5D -5.07%
-- Brent ref (BZ=F): 90.53 / 5D -4.49%
-- Brent Tier: **>=90**
-- Brent-WTI spread: 8.50
-- Gas ref (NG=F): 3.57 / 5D 2.38%
+- WTI ref (CL=F): 81.93 / 5D -5.82%
+- Brent ref (BZ=F): 88.04 / 5D -7.65%
+- Brent Tier: **80-90**
+- Brent-WTI spread: 6.11
+- Gas ref (NG=F): 3.59 / 5D 1.15%
 
 ## Gates
 
@@ -318,8 +318,8 @@
 
 # Silver Miners Daily Entry Monitor (VZLA / SCZM / HYMC)
 
-- 데이터 기준일(주가): **2026-12-08**
-- 실행시간(UTC): **2026-12-09 03:01:27**
+- 데이터 기준일(주가): **2026-12-09**
+- 실행시간(UTC): **2026-12-09 07:06:02**
 
 ## Verdict
 ⏸ No entry today
@@ -363,7 +363,7 @@
 - close: 8.31 | RSI14: 56.056211 | ATR14%: 6.99%
 - MA20 gap: 9.86% | MA50 gap: 6.05% | MA200 gap: 1.30%
 - vol_ratio(Volume/Vol20): 0.613912 | gap_open: 0.95%
-- SilverMarginGate: SI=44.860001 / watch>=32.0:True / entry>=35.0:True
+- SilverMarginGate: SI=45.025002 / watch>=32.0:True / entry>=35.0:True
 - RS vs SILJ gap: 13.99% / slope_proxy: 0.014195
 - Checks:
   - trend_ok: **False**
@@ -405,7 +405,7 @@
 
 # Precious Miners Daily Entry Monitor (Gold / Silver)
 
-- 실행시간(UTC): **2026-12-09 03:01:39**
+- 실행시간(UTC): **2026-12-09 07:06:09**
 - 데이터 기준일(주가): **2026-12-08**
 
 ## Verdict

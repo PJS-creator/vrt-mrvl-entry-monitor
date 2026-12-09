@@ -1,21 +1,21 @@
 {
-  "generated_at_utc": "2026-12-09T15:01:00Z",
+  "generated_at_utc": "2026-12-09T22:35:27Z",
   "as_of": {
     "price_date": "2026-12-09",
-    "run_time_utc": "2026-12-09 15:01:00"
+    "run_time_utc": "2026-12-09 22:35:27"
   },
   "data_warning": false,
   "warnings": [],
   "fred": {
     "BAMLH0A0HYM2": {
-      "latest": 3.63,
-      "change_4w": 29.0,
-      "latest_date": "2026-12-07"
+      "latest": 3.6,
+      "change_4w": 30.0,
+      "latest_date": "2026-12-08"
     },
     "BAMLC0A0CM": {
-      "latest": 0.96,
+      "latest": 0.95,
       "change_4w": 5.0,
-      "latest_date": "2026-12-07"
+      "latest_date": "2026-12-08"
     },
     "VIXCLS": {
       "latest": 21.83,
@@ -23,9 +23,9 @@
       "latest_date": "2026-12-08"
     },
     "NFCI": {
-      "latest": -0.407,
-      "change_4w": 0.049,
-      "latest_date": "2026-11-27"
+      "latest": -0.422,
+      "change_4w": 0.019,
+      "latest_date": "2026-12-04"
     }
   },
   "boe": {
@@ -68,45 +68,45 @@
   },
   "prices": {
     "NWG.L": {
-      "close": 594.4,
+      "close": 595.0,
       "latest_date": "2026-12-09"
     },
     "^FTSE": {
-      "close": 11002.6797,
+      "close": 10978.1699,
       "latest_date": "2026-12-09"
     },
     "LLOY.L": {
-      "close": 94.88,
+      "close": 95.18,
       "latest_date": "2026-12-09"
     },
     "BARC.L": {
-      "close": 418.2,
+      "close": 417.6,
       "latest_date": "2026-12-09"
     },
     "HSBA.L": {
-      "close": 1254.2,
+      "close": 1253.4,
       "latest_date": "2026-12-09"
     }
   },
   "signals": {
     "NWG": {
-      "close": 594.4,
-      "ma50": 616.128,
-      "ma200": 628.7498,
-      "gap50": -0.035265,
-      "gap200": -0.054632
+      "close": 595.0,
+      "ma50": 616.14,
+      "ma200": 628.7528,
+      "gap50": -0.03431,
+      "gap200": -0.053682
     },
     "RS_FTSE": {
-      "ratio": 0.054023,
-      "ma60": 0.05882,
-      "gap": -0.081547,
-      "ma60_slope_proxy": -0.002981
+      "ratio": 0.054198,
+      "ma60": 0.058823,
+      "gap": -0.078613,
+      "ma60_slope_proxy": -0.002978
     },
     "RS_PEERS": {
-      "ratio": 1.009008,
-      "ma60": 0.997344,
-      "gap": 0.011695,
-      "ma60_slope_proxy": 0.007584
+      "ratio": 1.010656,
+      "ma60": 0.997372,
+      "gap": 0.013319,
+      "ma60_slope_proxy": 0.007611
     }
   },
   "checks": {

@@ -1,26 +1,26 @@
 {
-  "generated_at_utc": "2026-12-09T15:00:58Z",
+  "generated_at_utc": "2026-12-09T22:35:25Z",
   "as_of": {
     "price_date": "2026-12-09",
-    "run_time_utc": "2026-12-09 15:00:58"
+    "run_time_utc": "2026-12-09 22:35:25"
   },
   "data_warning": false,
   "warnings": [],
   "macro": {
     "BAMLH0A0HYM2": {
-      "latest": 3.63,
-      "change_4w_bp": 29.0,
-      "latest_date": "2026-12-07"
+      "latest": 3.6,
+      "change_4w_bp": 30.0,
+      "latest_date": "2026-12-08"
     },
     "BAMLC0A0CM": {
-      "latest": 0.96,
+      "latest": 0.95,
       "change_4w_bp": 5.0,
-      "latest_date": "2026-12-07"
+      "latest_date": "2026-12-08"
     },
     "DFII10": {
-      "latest": 2.89,
-      "change_4w_bp": 23.0,
-      "latest_date": "2026-12-07"
+      "latest": 2.88,
+      "change_4w_bp": 10.0,
+      "latest_date": "2026-12-08"
     },
     "VIXCLS": {
       "latest": 21.83,
@@ -28,9 +28,9 @@
       "latest_date": "2026-12-08"
     },
     "NFCI": {
-      "latest": -0.407,
-      "change_4w_bp": 4.9,
-      "latest_date": "2026-11-27"
+      "latest": -0.422,
+      "change_4w_bp": 1.9,
+      "latest_date": "2026-12-04"
     }
   },
   "checks": {
@@ -43,42 +43,42 @@
   },
   "prices": {
     "VRT": {
-      "close": 181.52,
+      "close": 185.03,
       "latest_date": "2026-12-09"
     },
     "MRVL": {
-      "close": 150.865,
+      "close": 153.88,
       "latest_date": "2026-12-09"
     },
     "SRVR": {
-      "close": 26.87,
+      "close": 27.29,
       "latest_date": "2026-12-09"
     },
     "SMH": {
-      "close": 430.805,
+      "close": 435.76,
       "latest_date": "2026-12-09"
     },
     "NVDA": {
-      "close": 132.16,
+      "close": 132.82,
       "latest_date": "2026-12-09"
     },
     "AVGO": {
-      "close": 315.8592,
+      "close": 316.37,
       "latest_date": "2026-12-09"
     }
   },
   "signals": {
     "VRT": {
-      "ratio": 6.755489,
-      "ma60": 7.663346,
-      "gap": -0.118467,
+      "ratio": 6.780139,
+      "ma60": 7.663757,
+      "gap": -0.115298,
       "entry": true
     },
     "MRVL": {
-      "ratio": 0.350193,
-      "ma60": 0.383828,
-      "gap": -0.087629,
-      "ma60_slope_proxy": -0.026622,
+      "ratio": 0.35313,
+      "ma60": 0.383877,
+      "gap": -0.080095,
+      "ma60_slope_proxy": -0.026573,
       "entry": false
     }
   },

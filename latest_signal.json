@@ -1,26 +1,26 @@
 {
-  "generated_at_utc": "2026-12-10T15:00:57Z",
+  "generated_at_utc": "2026-12-10T22:35:26Z",
   "as_of": {
     "price_date": "2026-12-10",
-    "run_time_utc": "2026-12-10 15:00:57"
+    "run_time_utc": "2026-12-10 22:35:26"
   },
   "data_warning": false,
   "warnings": [],
   "macro": {
     "BAMLH0A0HYM2": {
-      "latest": 3.6,
-      "change_4w_bp": 30.0,
-      "latest_date": "2026-12-08"
+      "latest": 3.65,
+      "change_4w_bp": 35.0,
+      "latest_date": "2026-12-09"
     },
     "BAMLC0A0CM": {
       "latest": 0.95,
       "change_4w_bp": 5.0,
-      "latest_date": "2026-12-08"
+      "latest_date": "2026-12-09"
     },
     "DFII10": {
-      "latest": 2.88,
-      "change_4w_bp": 10.0,
-      "latest_date": "2026-12-08"
+      "latest": 2.81,
+      "change_4w_bp": 3.0,
+      "latest_date": "2026-12-09"
     },
     "VIXCLS": {
       "latest": 20.73,
@@ -43,42 +43,42 @@
   },
   "prices": {
     "VRT": {
-      "close": 183.0,
+      "close": 170.46,
       "latest_date": "2026-12-10"
     },
     "MRVL": {
-      "close": 155.02,
+      "close": 145.17,
       "latest_date": "2026-12-10"
     },
     "SRVR": {
-      "close": 27.22,
+      "close": 26.44,
       "latest_date": "2026-12-10"
     },
     "SMH": {
-      "close": 435.49,
+      "close": 413.49,
       "latest_date": "2026-12-10"
     },
     "NVDA": {
-      "close": 131.18,
+      "close": 125.57,
       "latest_date": "2026-12-10"
     },
     "AVGO": {
-      "close": 340.48,
+      "close": 322.66,
       "latest_date": "2026-12-10"
     }
   },
   "signals": {
     "VRT": {
-      "ratio": 6.722998,
-      "ma60": 7.64016,
-      "gap": -0.120045,
+      "ratio": 6.44705,
+      "ma60": 7.635561,
+      "gap": -0.155655,
       "entry": true
     },
     "MRVL": {
-      "ratio": 0.355967,
-      "ma60": 0.382794,
-      "gap": -0.070081,
-      "ma60_slope_proxy": -0.026889,
+      "ratio": 0.351085,
+      "ma60": 0.382712,
+      "gap": -0.08264,
+      "ma60_slope_proxy": -0.02697,
       "entry": false
     }
   },

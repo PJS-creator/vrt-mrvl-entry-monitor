@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-10T15:01:38.490224+00:00",
-  "validation_class": "B_WARN_NO_NEW_SESSION",
-  "signal_date": "2026-12-09",
-  "execution_date": "2026-12-10",
-  "new_completed_us_session": false,
+  "generated_at": "2026-12-10T22:40:17.291911+00:00",
+  "validation_class": "B_WARN",
+  "signal_date": "2026-12-10",
+  "execution_date": "2026-12-11",
+  "new_completed_us_session": true,
   "price_source_id": "tiingo",
-  "qqq_adjusted_close": 653.69,
-  "sma20": 656.638,
-  "sma50": 692.8694,
-  "sma200": 685.026295711648,
-  "wilder_rsi14": 45.87357953758319,
+  "qqq_adjusted_close": 632.6,
+  "sma20": 653.749,
+  "sma50": 690.7259999999999,
+  "sma200": 685.1162391450141,
+  "wilder_rsi14": 40.09720599884149,
   "trend200_state": "DOWN",
   "recovery_state": false,
   "liquidity_p_raw_source_week": "2026-11-27",
@@ -17,7 +17,7 @@
   "liquidity_p_applied": 53.46153846153846,
   "liquidity_state": "MIXED",
   "comparison1_raw_state": "RED",
-  "comparison1_raw_streak": 18,
+  "comparison1_raw_streak": 19,
   "comparison1_confirmed_state": "RED",
   "comparison1_confirmed_target": "QQQ",
   "comparison3_target": "TQQQ",
@@ -32,16 +32,16 @@
   "post_n1_execution_target": "XLV",
   "execution_target": "XLV",
   "entry_filter": "NA_NO_NEW_CASH_EVENT",
-  "action": "HOLD_PREVIOUS_VALIDATED_TARGET",
+  "action": "SHADOW_TARGET_UPDATE",
   "reason_codes": [
-    "NO_NEW_COMPLETED_US_SESSION"
+    "NEW_COMPLETED_US_SESSION"
   ],
   "data_missing": false,
   "warnings": [
-    "CBOE_FALLBACK:^VIX:STALE_OR_SHORT_PRICES:^VIX:2026-12-09",
+    "CBOE_FALLBACK:^VIX:STALE_OR_SHORT_PRICES:^VIX:2026-12-10",
     "TIINGO_FALLBACK:^VIX:HTTPError"
   ],
   "rules_sha256": "9d014221412879e2c0c54ef2b8adb6c69d1da61e440fbc867e95055c70c35a0f",
-  "input_sha256": "29e3fc24982773cccbb76b0cc8a403c6b1a1d805148681e030cc017125c336ea",
-  "state_sha256": "5e1266ec84e564224779106c2a1380c5338f2ebe351fb6bddcdcb413d90bc80b"
+  "input_sha256": "aabb5f5cd1c52ae843d01ca2e042e5278b6f6671d1953ef0c1b633a91d52cb77",
+  "state_sha256": "4479ecddbf739dd08c4e9fb1dc1efae5ff7de3f83a3f2a77ae0605ccf3736175"
 }

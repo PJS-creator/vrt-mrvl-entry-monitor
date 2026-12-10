@@ -1,21 +1,21 @@
 {
-  "generated_at_utc": "2026-12-10T15:01:01Z",
+  "generated_at_utc": "2026-12-10T22:36:13Z",
   "as_of": {
     "price_date": "2026-12-10",
-    "run_time_utc": "2026-12-10 15:01:01"
+    "run_time_utc": "2026-12-10 22:36:13"
   },
   "data_warning": false,
   "warnings": [],
   "fred": {
     "BAMLH0A0HYM2": {
-      "latest": 3.6,
-      "change_4w": 30.0,
-      "latest_date": "2026-12-08"
+      "latest": 3.65,
+      "change_4w": 35.0,
+      "latest_date": "2026-12-09"
     },
     "BAMLC0A0CM": {
       "latest": 0.95,
       "change_4w": 5.0,
-      "latest_date": "2026-12-08"
+      "latest_date": "2026-12-09"
     },
     "VIXCLS": {
       "latest": 20.73,
@@ -68,45 +68,45 @@
   },
   "prices": {
     "NWG.L": {
-      "close": 593.2,
+      "close": 587.2,
       "latest_date": "2026-12-10"
     },
     "^FTSE": {
-      "close": 10949.7002,
+      "close": 10877.3203,
       "latest_date": "2026-12-10"
     },
     "LLOY.L": {
-      "close": 94.5,
+      "close": 93.42,
       "latest_date": "2026-12-10"
     },
     "BARC.L": {
-      "close": 416.75,
+      "close": 409.55,
       "latest_date": "2026-12-10"
     },
     "HSBA.L": {
-      "close": 1257.8,
+      "close": 1245.0,
       "latest_date": "2026-12-10"
     }
   },
   "signals": {
     "NWG": {
-      "close": 593.2,
-      "ma50": 614.976,
-      "ma200": 628.5816,
-      "gap50": -0.035409,
-      "gap200": -0.056288
+      "close": 587.2,
+      "ma50": 614.856,
+      "ma200": 628.5516,
+      "gap50": -0.04498,
+      "gap200": -0.065789
     },
     "RS_FTSE": {
-      "ratio": 0.054175,
-      "ma60": 0.058627,
-      "gap": -0.075942,
-      "ma60_slope_proxy": -0.003032
+      "ratio": 0.053984,
+      "ma60": 0.058624,
+      "gap": -0.079151,
+      "ma60_slope_proxy": -0.003035
     },
     "RS_PEERS": {
-      "ratio": 1.005964,
-      "ma60": 0.997392,
-      "gap": 0.008594,
-      "ma60_slope_proxy": 0.007997
+      "ratio": 1.007798,
+      "ma60": 0.997423,
+      "gap": 0.010402,
+      "ma60_slope_proxy": 0.008027
     }
   },
   "checks": {

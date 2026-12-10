@@ -1,6 +1,6 @@
 # Precious Miners Daily Entry Monitor (Gold / Silver)
 
-- 실행시간(UTC): **2026-12-10 03:01:18**
+- 실행시간(UTC): **2026-12-10 10:46:58**
 - 데이터 기준일(주가): **2026-12-09**
 
 ## Verdict
@@ -63,7 +63,7 @@
 - Style: **저평가 FCF/램프업 후보** | Static rank: 2 | Risk: Medium | Max signal: ENTRY
 - close: 4.08 | RSI14: 65.96 | ATR14%: 5.90%
 - MA20/50/200 gap: 4.60% / -21.89% / -36.19%
-- 5D return: 1.49% | 20D drawdown: -19.84% | vol_ratio: 0.69
+- 5D return: 1.49% | 20D drawdown: -19.84% | vol_ratio: 0.71
 - RS vs GDXJ: gap -25.19% / slope_proxy -23.11%
 - FundamentalScore: 82 | TechnicalScore: 15 | RegimeScore: 75 | OverallScore: **57.1**
 - Checks:
@@ -85,7 +85,7 @@
 - Style: **BC 고품위 M&A 콜옵션** | Static rank: 3 | Risk: Medium | Max signal: WATCH
 - close: 0.62 | RSI14: 56.76 | ATR14%: 8.53%
 - MA20/50/200 gap: 0.16% / -21.46% / -49.97%
-- 5D return: 6.90% | 20D drawdown: -21.52% | vol_ratio: 1.14
+- 5D return: 6.90% | 20D drawdown: -21.52% | vol_ratio: 1.15
 - RS vs GDXJ: gap -27.23% / slope_proxy -19.84%
 - FundamentalScore: 70 | TechnicalScore: 30 | RegimeScore: 75 | OverallScore: **57.0**
 - Checks:
@@ -107,7 +107,7 @@
 - Style: **고위험 턴어라운드** | Static rank: 4 | Risk: High | Max signal: WATCH
 - close: 1.27 | RSI14: 54.79 | ATR14%: 9.62%
 - MA20/50/200 gap: -2.12% / -23.50% / -33.39%
-- 5D return: 3.25% | 20D drawdown: -19.11% | vol_ratio: 0.73
+- 5D return: 3.25% | 20D drawdown: -19.11% | vol_ratio: 0.74
 - RS vs GDXJ: gap -27.70% / slope_proxy -21.86%
 - FundamentalScore: 55 | TechnicalScore: 15 | RegimeScore: 75 | OverallScore: **45.0**
 - Checks:

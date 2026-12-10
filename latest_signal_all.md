@@ -15,7 +15,7 @@
 
 # QQQ / QLD Timing Monitor
 
-- 실행시간(UTC): **2026-12-10 03:01:20**
+- 실행시간(UTC): **2026-12-10 10:46:59**
 - 데이터 기준일(일봉): **2026-12-09**
 - 데이터 기준일(주봉): **2026-12-07**
 - VXN 기준일: **2026-12-08** / source: `FRED: VXNCLS`
@@ -81,7 +81,7 @@
 # Daily Signal Monitor
 
 - 데이터 기준일(주가): **2026-12-09**
-- 실행시간(UTC): **2026-12-10 03:00:46**
+- 실행시간(UTC): **2026-12-10 10:46:25**
 
 ## MacroGreen
 - **MacroGreen**: **True**
@@ -115,8 +115,8 @@
 
 # NatWest Daily Entry Monitor
 
-- 데이터 기준일(주가): **2026-12-09**
-- 실행시간(UTC): **2026-12-10 03:00:49**
+- 데이터 기준일(주가): **2026-12-10**
+- 실행시간(UTC): **2026-12-10 10:46:28**
 
 ## Verdict
 ⏸ No entry today
@@ -131,17 +131,17 @@
 - ENTRY_LOOSE: **False**
 
 ## Derived (UK rates/curve)
-- TERM_SPREAD_10Y_POLICY: 111.36 bp / 4주 변화 -2.28 bp
-- CURVE_10s5s: 32.2 bp / 4주 변화 -3.49 bp
+- TERM_SPREAD_10Y_POLICY: 108.82 bp / 4주 변화 -10.24 bp
+- CURVE_10s5s: 30.81 bp / 4주 변화 -3.54 bp
 
 ## NWG Price
-- close: 588.2
-- MA50: 618.008 / gap50: -4.82%
-- MA200: 628.8531 / gap200: -6.46%
+- close: 589.2
+- MA50: 614.896 / gap50: -4.18%
+- MA200: 628.5616 / gap200: -6.26%
 
 ## Relative Strength
-- RS vs FTSE gap: -8.99% / slope_proxy: -0.00294
-- RS vs Peers gap: 1.06% / slope_proxy: 0.007152
+- RS vs FTSE gap: -7.99% / slope_proxy: -0.003035
+- RS vs Peers gap: 0.94% / slope_proxy: 0.00801
 
 ## Why not today?
 - DemandGreen=FALSE (monthly)
@@ -153,15 +153,15 @@
 
 # Energy Daily Signal Monitor
 
-- 실행시간(UTC): **2026-12-10 03:00:58**
+- 실행시간(UTC): **2026-12-10 10:46:38**
 
 ## Commodity Regime
 
-- WTI ref (CL=F): 81.64 / 5D -6.15%
-- Brent ref (BZ=F): 87.49 / 5D -8.22%
-- Brent Tier: **80-90**
-- Brent-WTI spread: 5.85
-- Gas ref (NG=F): 3.69 / 5D 3.83%
+- WTI ref (CL=F): 82.36 / 5D -2.37%
+- Brent ref (BZ=F): 90.17 / 5D -2.98%
+- Brent Tier: **>=90**
+- Brent-WTI spread: 7.81
+- Gas ref (NG=F): 3.64 / 5D -0.57%
 
 ## Gates
 
@@ -318,8 +318,8 @@
 
 # Silver Miners Daily Entry Monitor (VZLA / SCZM / HYMC)
 
-- 데이터 기준일(주가): **2026-12-09**
-- 실행시간(UTC): **2026-12-10 03:01:05**
+- 데이터 기준일(주가): **2026-12-10**
+- 실행시간(UTC): **2026-12-10 10:46:45**
 
 ## Verdict
 ⏸ No entry today
@@ -364,7 +364,7 @@
 - close: 8.52 | RSI14: 58.251335 | ATR14%: 6.85%
 - MA20 gap: 11.94% | MA50 gap: 8.86% | MA200 gap: 4.09%
 - vol_ratio(Volume/Vol20): 0.80276 | gap_open: 1.56%
-- SilverMarginGate: SI=45.465 / watch>=32.0:True / entry>=35.0:True
+- SilverMarginGate: SI=45.494999 / watch>=32.0:True / entry>=35.0:True
 - RS vs SILJ gap: 12.62% / slope_proxy: 0.015166
 - Checks:
   - trend_ok: **False**
@@ -406,7 +406,7 @@
 
 # Precious Miners Daily Entry Monitor (Gold / Silver)
 
-- 실행시간(UTC): **2026-12-10 03:01:18**
+- 실행시간(UTC): **2026-12-10 10:46:58**
 - 데이터 기준일(주가): **2026-12-09**
 
 ## Verdict
@@ -469,7 +469,7 @@
 - Style: **저평가 FCF/램프업 후보** | Static rank: 2 | Risk: Medium | Max signal: ENTRY
 - close: 4.08 | RSI14: 65.96 | ATR14%: 5.90%
 - MA20/50/200 gap: 4.60% / -21.89% / -36.19%
-- 5D return: 1.49% | 20D drawdown: -19.84% | vol_ratio: 0.69
+- 5D return: 1.49% | 20D drawdown: -19.84% | vol_ratio: 0.71
 - RS vs GDXJ: gap -25.19% / slope_proxy -23.11%
 - FundamentalScore: 82 | TechnicalScore: 15 | RegimeScore: 75 | OverallScore: **57.1**
 - Checks:
@@ -491,7 +491,7 @@
 - Style: **BC 고품위 M&A 콜옵션** | Static rank: 3 | Risk: Medium | Max signal: WATCH
 - close: 0.62 | RSI14: 56.76 | ATR14%: 8.53%
 - MA20/50/200 gap: 0.16% / -21.46% / -49.97%
-- 5D return: 6.90% | 20D drawdown: -21.52% | vol_ratio: 1.14
+- 5D return: 6.90% | 20D drawdown: -21.52% | vol_ratio: 1.15
 - RS vs GDXJ: gap -27.23% / slope_proxy -19.84%
 - FundamentalScore: 70 | TechnicalScore: 30 | RegimeScore: 75 | OverallScore: **57.0**
 - Checks:
@@ -513,7 +513,7 @@
 - Style: **고위험 턴어라운드** | Static rank: 4 | Risk: High | Max signal: WATCH
 - close: 1.27 | RSI14: 54.79 | ATR14%: 9.62%
 - MA20/50/200 gap: -2.12% / -23.50% / -33.39%
-- 5D return: 3.25% | 20D drawdown: -19.11% | vol_ratio: 0.73
+- 5D return: 3.25% | 20D drawdown: -19.11% | vol_ratio: 0.74
 - RS vs GDXJ: gap -27.70% / slope_proxy -21.86%
 - FundamentalScore: 55 | TechnicalScore: 15 | RegimeScore: 75 | OverallScore: **45.0**
 - Checks:

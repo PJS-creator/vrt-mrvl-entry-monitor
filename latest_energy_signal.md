@@ -1,14 +1,14 @@
 # Energy Daily Signal Monitor
 
-- 실행시간(UTC): **2026-12-09 22:35:35**
+- 실행시간(UTC): **2026-12-10 03:00:58**
 
 ## Commodity Regime
 
-- WTI ref (CL=F): 82.35 / 5D -5.33%
-- Brent ref (BZ=F): 88.13 / 5D -7.55%
+- WTI ref (CL=F): 81.64 / 5D -6.15%
+- Brent ref (BZ=F): 87.49 / 5D -8.22%
 - Brent Tier: **80-90**
-- Brent-WTI spread: 5.78
-- Gas ref (NG=F): 3.68 / 5D 3.55%
+- Brent-WTI spread: 5.85
+- Gas ref (NG=F): 3.69 / 5D 3.83%
 
 ## Gates
 
@@ -41,8 +41,8 @@
 
 ### Volume (if available)
 
-- volume: 7561494.00
-- volume_MA20: 9716789.70
+- volume: 7581800.00
+- volume_MA20: 9717805.00
 - volume_ratio: 0.78
 
 ### Checks
@@ -60,23 +60,23 @@
 ### Trend
 
 - close: 16.42
-- MA20 / MA60 / MA200: 16.76 / 20.53 / 19.08
-- gap20 / gap60: -2.03% / -20.02%
-- 5D return: -2.26%
-- 20D high/low: 18.34 / 15.67
+- MA20 / MA60 / MA200: 16.36 / 20.02 / 18.60
+- gap20 / gap60: 0.36% / -18.00%
+- 5D return: 0.24%
+- 20D high/low: 17.88 / 15.28
 
 ### Relative Strength
 
 - ratio: 0.526620
-- ratio_MA60: 0.574789
-- ratio_gap: -8.38%
-- ratio_slope_proxy(20d): 0.001351
+- ratio_MA60: 0.560664
+- ratio_gap: -6.07%
+- ratio_slope_proxy(20d): 0.001536
 
 ### Volume (if available)
 
-- volume: 21853213.00
-- volume_MA20: 21305070.65
-- volume_ratio: 1.03
+- volume: 22979600.00
+- volume_MA20: 21361390.00
+- volume_ratio: 1.08
 
 ### Checks
 
@@ -108,9 +108,9 @@
 
 ### Volume (if available)
 
-- volume: 62729918.00
-- volume_MA20: 64332550.90
-- volume_ratio: 0.98
+- volume: 69897600.00
+- volume_MA20: 64690935.00
+- volume_ratio: 1.08
 
 ### Checks
 
@@ -142,9 +142,9 @@
 
 ### Volume (if available)
 
-- volume: 8758958.00
-- volume_MA20: 10382582.90
-- volume_ratio: 0.84
+- volume: 8846400.00
+- volume_MA20: 10386955.00
+- volume_ratio: 0.85
 
 ### Checks
 

@@ -1,7 +1,7 @@
 # Silver Miners Daily Entry Monitor (VZLA / SCZM / HYMC)
 
-- 데이터 기준일(주가): **2026-12-10**
-- 실행시간(UTC): **2026-12-11 03:04:02**
+- 데이터 기준일(주가): **2026-12-11**
+- 실행시간(UTC): **2026-12-11 11:49:04**
 
 ## Verdict
 ⏸ No entry today
@@ -45,7 +45,7 @@
 - close: 7.71 | RSI14: 48.241386 | ATR14%: 7.79%
 - MA20 gap: 1.06% | MA50 gap: -1.21% | MA200 gap: -5.54%
 - vol_ratio(Volume/Vol20): 0.712432 | gap_open: 2.00%
-- SilverMarginGate: SI=42.575001 / watch>=32.0:True / entry>=35.0:True
+- SilverMarginGate: SI=44.325001 / watch>=32.0:True / entry>=35.0:True
 - RS vs SILJ gap: 9.86% / slope_proxy: 0.016154
 - Checks:
   - trend_ok: **False**

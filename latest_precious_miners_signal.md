@@ -1,6 +1,6 @@
 # Precious Miners Daily Entry Monitor (Gold / Silver)
 
-- 실행시간(UTC): **2026-12-11 03:05:37**
+- 실행시간(UTC): **2026-12-11 11:50:42**
 - 데이터 기준일(주가): **2026-12-10**
 
 ## Verdict
@@ -105,7 +105,7 @@
 
 ### ORV.TO (Orvana Minerals)
 - Style: **고위험 턴어라운드** | Static rank: 4 | Risk: High | Max signal: WATCH
-- close: 1.14 | RSI14: 50.00 | ATR14%: 11.15%
+- close: 1.14 | RSI14: 50.00 | ATR14%: 11.22%
 - MA20/50/200 gap: -10.66% / -30.39% / -40.07%
 - 5D return: -10.94% | 20D drawdown: -25.97% | vol_ratio: 1.74
 - RS vs GDXJ: gap -29.31% / slope_proxy -23.62%

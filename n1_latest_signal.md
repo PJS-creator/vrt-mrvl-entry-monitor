@@ -1,10 +1,10 @@
 # N1 QQQ Meta Daily Shadow Signal
 
-- Validation: **B_WARN_NO_NEW_SESSION**
-- Signal date: **2026-12-10**
-- Next execution session: **2026-12-11**
-- QQQ / SMA20 / SMA50 / SMA200 / RSI14: **632.6000 / 653.7490 / 690.7260 / 685.1162 / 40.0972**
-- Applied liquidity P: **53.4615**
+- Validation: **B_WARN**
+- Signal date: **2026-12-11**
+- Next execution session: **2026-12-14**
+- QQQ / SMA20 / SMA50 / SMA200 / RSI14: **640.5700 / 651.3690 / 688.6968 / 685.2831 / 43.0173**
+- Applied liquidity P: **53.0769**
 - Trend200 / Recovery / Liquidity: **DOWN / OFF / MIXED**
 - Comparison1 / Comparison3: **QQQ / TQQQ**
 - Regime / engine: **BEAR / COMPARISON1**
@@ -12,11 +12,11 @@
 - N1 overlay: **OFF**
 - N1 shadow target: **XLV**
 - Router: **XLV**
-- Action: **HOLD_PREVIOUS_VALIDATED_TARGET**
+- Action: **SHADOW_TARGET_UPDATE**
 - Rules SHA-256: 9d014221412879e2c0c54ef2b8adb6c69d1da61e440fbc867e95055c70c35a0f
 
 ## Data warnings
-- CBOE_FALLBACK:^VIX:STALE_OR_SHORT_PRICES:^VIX:2026-12-10
+- CBOE_FALLBACK:^VIX:STALE_OR_SHORT_PRICES:^VIX:2026-12-11
 - TIINGO_FALLBACK:^VIX:HTTPError
 
 This is a shadow signal only. No broker order was submitted.

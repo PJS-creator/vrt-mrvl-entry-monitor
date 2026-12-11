@@ -15,7 +15,7 @@
 
 # QQQ / QLD Timing Monitor
 
-- 실행시간(UTC): **2026-12-10 22:40:16**
+- 실행시간(UTC): **2026-12-11 03:05:46**
 - 데이터 기준일(일봉): **2026-12-10**
 - 데이터 기준일(주봉): **2026-12-07**
 - VXN 기준일: **2026-12-09** / source: `FRED: VXNCLS`
@@ -80,7 +80,7 @@
 # Daily Signal Monitor
 
 - 데이터 기준일(주가): **2026-12-10**
-- 실행시간(UTC): **2026-12-10 22:35:26**
+- 실행시간(UTC): **2026-12-11 03:00:53**
 
 ## MacroGreen
 - **MacroGreen**: **True**
@@ -115,7 +115,7 @@
 # NatWest Daily Entry Monitor
 
 - 데이터 기준일(주가): **2026-12-10**
-- 실행시간(UTC): **2026-12-10 22:36:13**
+- 실행시간(UTC): **2026-12-11 03:01:40**
 
 ## Verdict
 ⏸ No entry today
@@ -134,13 +134,13 @@
 - CURVE_10s5s: 30.81 bp / 4주 변화 -3.54 bp
 
 ## NWG Price
-- close: 587.2
-- MA50: 614.856 / gap50: -4.50%
-- MA200: 628.5516 / gap200: -6.58%
+- close: 595.0
+- MA50: 616.14 / gap50: -3.43%
+- MA200: 628.7528 / gap200: -5.37%
 
 ## Relative Strength
-- RS vs FTSE gap: -7.92% / slope_proxy: -0.003035
-- RS vs Peers gap: 1.04% / slope_proxy: 0.008027
+- RS vs FTSE gap: -7.86% / slope_proxy: -0.002978
+- RS vs Peers gap: 1.33% / slope_proxy: 0.007611
 
 ## Why not today?
 - DemandGreen=FALSE (monthly)
@@ -152,15 +152,15 @@
 
 # Energy Daily Signal Monitor
 
-- 실행시간(UTC): **2026-12-10 22:36:53**
+- 실행시간(UTC): **2026-12-11 03:02:25**
 
 ## Commodity Regime
 
-- WTI ref (CL=F): 81.37 / 5D -3.54%
-- Brent ref (BZ=F): 89.59 / 5D -3.60%
+- WTI ref (CL=F): 80.20 / 5D -4.93%
+- Brent ref (BZ=F): 88.46 / 5D -4.82%
 - Brent Tier: **80-90**
-- Brent-WTI spread: 8.22
-- Gas ref (NG=F): 4.03 / 5D 10.03%
+- Brent-WTI spread: 8.26
+- Gas ref (NG=F): 4.02 / 5D 9.92%
 
 ## Gates
 
@@ -179,23 +179,23 @@
 ### Trend
 
 - close: 52.58
-- MA20 / MA60 / MA200: 54.96 / 58.01 / 57.12
-- gap20 / gap60: -4.34% / -9.37%
-- 5D return: -4.40%
-- 20D high/low: 58.75 / 52.58
+- MA20 / MA60 / MA200: 54.70 / 57.72 / 56.83
+- gap20 / gap60: -3.87% / -8.90%
+- 5D return: -3.91%
+- 20D high/low: 58.45 / 52.43
 
 ### Relative Strength
 
 - ratio: 0.850947
-- ratio_MA60: 0.904408
-- ratio_gap: -5.91%
-- ratio_slope_proxy(20d): -0.021821
+- ratio_MA60: 0.899826
+- ratio_gap: -5.43%
+- ratio_slope_proxy(20d): -0.021635
 
 ### Volume (if available)
 
-- volume: 8458328.00
-- volume_MA20: 9246856.40
-- volume_ratio: 0.91
+- volume: 10328400.00
+- volume_MA20: 9340360.00
+- volume_ratio: 1.11
 
 ### Checks
 
@@ -226,9 +226,9 @@
 
 ### Volume (if available)
 
-- volume: 18689291.00
-- volume_MA20: 21051249.55
-- volume_ratio: 0.89
+- volume: 19840700.00
+- volume_MA20: 21108820.00
+- volume_ratio: 0.94
 
 ### Checks
 
@@ -260,9 +260,9 @@
 
 ### Volume (if available)
 
-- volume: 44958653.00
-- volume_MA20: 65536322.65
-- volume_ratio: 0.69
+- volume: 54147600.00
+- volume_MA20: 65995770.00
+- volume_ratio: 0.82
 
 ### Checks
 
@@ -294,9 +294,9 @@
 
 ### Volume (if available)
 
-- volume: 9138430.00
-- volume_MA20: 10044251.50
-- volume_ratio: 0.91
+- volume: 10844300.00
+- volume_MA20: 10129545.00
+- volume_ratio: 1.07
 
 ### Checks
 
@@ -318,7 +318,7 @@
 # Silver Miners Daily Entry Monitor (VZLA / SCZM / HYMC)
 
 - 데이터 기준일(주가): **2026-12-10**
-- 실행시간(UTC): **2026-12-10 22:38:30**
+- 실행시간(UTC): **2026-12-11 03:04:02**
 
 ## Verdict
 ⏸ No entry today
@@ -342,9 +342,9 @@
 - GDXJ/GLD gap: -1.81% / slope_proxy: -0.012694
 
 ## VZLA (Vizsla Silver)
-- close: 3.03 | RSI14: 46.669505 | ATR14%: 6.85%
+- close: 3.03 | RSI14: 46.669505 | ATR14%: 6.86%
 - MA20 gap: 0.23% | MA50 gap: -5.23% | MA200 gap: -12.98%
-- vol_ratio(Volume/Vol20): 0.560367 | gap_open: 3.08%
+- vol_ratio(Volume/Vol20): 0.578061 | gap_open: 3.08%
 - RS vs SILJ gap: 4.35% / slope_proxy: 0.004608
 - Checks:
   - trend_ok: **False**
@@ -361,8 +361,8 @@
 ## SCZM (Santacruz Silver)
 - close: 7.71 | RSI14: 48.241386 | ATR14%: 7.79%
 - MA20 gap: 1.06% | MA50 gap: -1.21% | MA200 gap: -5.54%
-- vol_ratio(Volume/Vol20): 0.693319 | gap_open: 2.52%
-- SilverMarginGate: SI=43.215 / watch>=32.0:True / entry>=35.0:True
+- vol_ratio(Volume/Vol20): 0.712432 | gap_open: 2.00%
+- SilverMarginGate: SI=42.575001 / watch>=32.0:True / entry>=35.0:True
 - RS vs SILJ gap: 9.86% / slope_proxy: 0.016154
 - Checks:
   - trend_ok: **False**
@@ -380,7 +380,7 @@
 ## HYMC (Hycroft Mining)
 - close: 16.889999 | RSI14: 50.364763 | ATR14%: 8.69%
 - MA20 gap: 5.95% | MA50 gap: -0.24% | MA200 gap: -36.56%
-- vol_ratio(Volume/Vol20): 0.758431 | gap_open: 2.19%
+- vol_ratio(Volume/Vol20): 0.758892 | gap_open: 2.19%
 - RS vs SILJ gap: 10.26% / slope_proxy: -0.004084
 - RS vs GDXJ gap: 6.30% / slope_proxy: -0.004893
 - Checks:
@@ -404,7 +404,7 @@
 
 # Precious Miners Daily Entry Monitor (Gold / Silver)
 
-- 실행시간(UTC): **2026-12-10 22:40:06**
+- 실행시간(UTC): **2026-12-11 03:05:37**
 - 데이터 기준일(주가): **2026-12-10**
 
 ## Verdict
@@ -445,7 +445,7 @@
 - Style: **생산+성장 핵심 알파** | Static rank: 1 | Risk: Medium-High | Max signal: ENTRY
 - close: 7.40 | RSI14: 71.59 | ATR14%: 5.03%
 - MA20/50/200 gap: 4.37% / -6.33% / -8.57%
-- 5D return: -1.46% | 20D drawdown: -5.13% | vol_ratio: 0.83
+- 5D return: -1.46% | 20D drawdown: -5.13% | vol_ratio: 0.86
 - RS vs GDXJ: gap -0.61% / slope_proxy 2.42%
 - FundamentalScore: 88 | TechnicalScore: 15 | RegimeScore: 55 | OverallScore: **55.9**
 - Checks:
@@ -537,7 +537,7 @@
 - Style: **품질형 은광 코어** | Static rank: 1 | Risk: Medium | Max signal: ENTRY
 - close: 22.47 | RSI14: 63.81 | ATR14%: 6.83%
 - MA20/50/200 gap: 3.80% / -6.32% / 4.49%
-- 5D return: -4.46% | 20D drawdown: -7.49% | vol_ratio: 1.18
+- 5D return: -4.46% | 20D drawdown: -7.49% | vol_ratio: 1.19
 - RS vs SILJ: gap 4.45% / slope_proxy 6.84%
 - FundamentalScore: 86 | TechnicalScore: 55 | RegimeScore: 55 | OverallScore: **69.0**
 - Checks:
@@ -559,7 +559,7 @@
 - Style: **공격형 은 가격 레버리지** | Static rank: 3 | Risk: High | Max signal: ENTRY
 - close: 7.71 | RSI14: 62.06 | ATR14%: 8.39%
 - MA20/50/200 gap: 1.06% / -1.21% / -5.54%
-- 5D return: -10.04% | 20D drawdown: -10.76% | vol_ratio: 0.69
+- 5D return: -10.04% | 20D drawdown: -10.76% | vol_ratio: 0.71
 - RS vs SILJ: gap 9.86% / slope_proxy 18.87%
 - FundamentalScore: 74 | TechnicalScore: 40 | RegimeScore: 55 | OverallScore: **58.3**
 - Checks:
@@ -581,7 +581,7 @@
 - Style: **최고 명목 업사이드 / 보안 리스크** | Static rank: 7 | Risk: Very High | Max signal: WATCH
 - close: 3.03 | RSI14: 55.44 | ATR14%: 7.32%
 - MA20/50/200 gap: 0.23% / -5.23% / -12.98%
-- 5D return: -7.06% | 20D drawdown: -8.73% | vol_ratio: 0.56
+- 5D return: -7.06% | 20D drawdown: -8.73% | vol_ratio: 0.58
 - RS vs SILJ: gap 4.35% / slope_proxy 5.56%
 - FundamentalScore: 72 | TechnicalScore: 40 | RegimeScore: 55 | OverallScore: **57.4**
 - Checks:
@@ -625,7 +625,7 @@
 - Style: **밸류/베타 균형형 은광** | Static rank: 2 | Risk: Medium | Max signal: ENTRY
 - close: 6.86 | RSI14: 60.37 | ATR14%: 6.54%
 - MA20/50/200 gap: 0.53% / -9.20% / -24.02%
-- 5D return: -3.79% | 20D drawdown: -12.39% | vol_ratio: 0.77
+- 5D return: -3.79% | 20D drawdown: -12.39% | vol_ratio: 0.79
 - RS vs SILJ: gap 0.10% / slope_proxy -4.77%
 - FundamentalScore: 82 | TechnicalScore: 15 | RegimeScore: 55 | OverallScore: **53.1**
 - Checks:
@@ -647,7 +647,7 @@
 - Style: **재무 안정형 소형 은광** | Static rank: 6 | Risk: Medium | Max signal: ENTRY
 - close: 3.86 | RSI14: 54.79 | ATR14%: 7.05%
 - MA20/50/200 gap: -2.80% / -15.68% / -37.37%
-- 5D return: -7.21% | 20D drawdown: -12.27% | vol_ratio: 1.06
+- 5D return: -7.21% | 20D drawdown: -12.27% | vol_ratio: 1.07
 - RS vs SILJ: gap -7.50% / slope_proxy -4.64%
 - FundamentalScore: 60 | TechnicalScore: 30 | RegimeScore: 55 | OverallScore: **48.5**
 - Checks:
@@ -667,7 +667,7 @@
 
 ### USAS (Americas Gold and Silver)
 - Style: **고품위 북미/antimony 옵션** | Static rank: 5 | Risk: Medium-High | Max signal: ENTRY
-- close: 1.94 | RSI14: 45.60 | ATR14%: 9.85%
+- close: 1.94 | RSI14: 45.60 | ATR14%: 9.87%
 - MA20/50/200 gap: -11.11% / -35.45% / -60.71%
 - 5D return: -14.54% | 20D drawdown: -30.47% | vol_ratio: 0.64
 - RS vs SILJ: gap -31.21% / slope_proxy -24.42%

@@ -1,6 +1,6 @@
 # Energy Daily Signal Monitor
 
-- 실행시간(UTC): **2026-12-11 22:37:01**
+- 실행시간(UTC): **2026-12-12 03:02:23**
 
 ## Commodity Regime
 
@@ -41,9 +41,9 @@
 
 ### Volume (if available)
 
-- volume: 11355360.00
-- volume_MA20: 8973688.00
-- volume_ratio: 1.27
+- volume: 12972800.00
+- volume_MA20: 9054560.00
+- volume_ratio: 1.43
 
 ### Checks
 
@@ -74,9 +74,9 @@
 
 ### Volume (if available)
 
-- volume: 27996131.00
-- volume_MA20: 21530851.55
-- volume_ratio: 1.30
+- volume: 29786800.00
+- volume_MA20: 21620385.00
+- volume_ratio: 1.38
 
 ### Checks
 
@@ -108,8 +108,8 @@
 
 ### Volume (if available)
 
-- volume: 57834457.00
-- volume_MA20: 67576382.85
+- volume: 57988200.00
+- volume_MA20: 67584070.00
 - volume_ratio: 0.86
 
 ### Checks
@@ -142,9 +142,9 @@
 
 ### Volume (if available)
 
-- volume: 21136334.00
-- volume_MA20: 10451696.70
-- volume_ratio: 2.02
+- volume: 21202900.00
+- volume_MA20: 10455025.00
+- volume_ratio: 2.03
 
 ### Checks
 

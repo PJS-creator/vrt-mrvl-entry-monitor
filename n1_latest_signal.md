@@ -1,6 +1,6 @@
 # N1 QQQ Meta Daily Shadow Signal
 
-- Validation: **B_WARN**
+- Validation: **B_WARN_NO_NEW_SESSION**
 - Signal date: **2026-12-11**
 - Next execution session: **2026-12-14**
 - QQQ / SMA20 / SMA50 / SMA200 / RSI14: **640.5700 / 651.3690 / 688.6968 / 685.2831 / 43.0173**
@@ -12,7 +12,7 @@
 - N1 overlay: **OFF**
 - N1 shadow target: **XLV**
 - Router: **XLV**
-- Action: **SHADOW_TARGET_UPDATE**
+- Action: **HOLD_PREVIOUS_VALIDATED_TARGET**
 - Rules SHA-256: 9d014221412879e2c0c54ef2b8adb6c69d1da61e440fbc867e95055c70c35a0f
 
 ## Data warnings

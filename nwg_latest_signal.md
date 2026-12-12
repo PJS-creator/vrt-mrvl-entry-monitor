@@ -1,7 +1,7 @@
 # NatWest Daily Entry Monitor
 
 - 데이터 기준일(주가): **2026-12-11**
-- 실행시간(UTC): **2026-12-11 22:36:21**
+- 실행시간(UTC): **2026-12-12 03:01:41**
 
 ## Verdict
 ⏸ No entry today
@@ -20,13 +20,13 @@
 - CURVE_10s5s: 31.84 bp / 4주 변화 -0.08 bp
 
 ## NWG Price
-- close: 582.0
-- MA50: 613.24 / gap50: -5.09%
-- MA200: 628.3683 / gap200: -7.38%
+- close: 587.2
+- MA50: 614.856 / gap50: -4.50%
+- MA200: 628.5516 / gap200: -6.58%
 
 ## Relative Strength
-- RS vs FTSE gap: -7.69% / slope_proxy: -0.003096
-- RS vs Peers gap: 2.20% / slope_proxy: 0.00844
+- RS vs FTSE gap: -7.92% / slope_proxy: -0.003035
+- RS vs Peers gap: 1.04% / slope_proxy: 0.008027
 
 ## Why not today?
 - RiskGreen=FALSE

@@ -1,6 +1,6 @@
 # Precious Miners Daily Entry Monitor (Gold / Silver)
 
-- 실행시간(UTC): **2026-12-13 09:50:09**
+- 실행시간(UTC): **2026-12-13 15:05:33**
 - 데이터 기준일(주가): **2026-12-11**
 
 ## Verdict

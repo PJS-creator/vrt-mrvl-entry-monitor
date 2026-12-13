@@ -15,7 +15,7 @@
 
 # QQQ / QLD Timing Monitor
 
-- 실행시간(UTC): **2026-12-12 22:40:29**
+- 실행시간(UTC): **2026-12-13 03:05:39**
 - 데이터 기준일(일봉): **2026-12-11**
 - 데이터 기준일(주봉): **2026-12-07**
 - VXN 기준일: **2026-12-10** / source: `FRED: VXNCLS`
@@ -81,7 +81,7 @@
 # Daily Signal Monitor
 
 - 데이터 기준일(주가): **2026-12-11**
-- 실행시간(UTC): **2026-12-12 22:35:32**
+- 실행시간(UTC): **2026-12-13 03:00:48**
 
 ## MacroGreen
 - **MacroGreen**: **False**
@@ -116,7 +116,7 @@
 # NatWest Daily Entry Monitor
 
 - 데이터 기준일(주가): **2026-12-11**
-- 실행시간(UTC): **2026-12-12 22:36:22**
+- 실행시간(UTC): **2026-12-13 03:01:35**
 
 ## Verdict
 ⏸ No entry today
@@ -154,7 +154,7 @@
 
 # Energy Daily Signal Monitor
 
-- 실행시간(UTC): **2026-12-12 22:37:02**
+- 실행시간(UTC): **2026-12-13 03:02:15**
 
 ## Commodity Regime
 
@@ -320,7 +320,7 @@
 # Silver Miners Daily Entry Monitor (VZLA / SCZM / HYMC)
 
 - 데이터 기준일(주가): **2026-12-11**
-- 실행시간(UTC): **2026-12-12 22:38:42**
+- 실행시간(UTC): **2026-12-13 03:03:51**
 
 ## Verdict
 ⏸ No entry today
@@ -405,7 +405,7 @@
 
 # Precious Miners Daily Entry Monitor (Gold / Silver)
 
-- 실행시간(UTC): **2026-12-12 22:40:20**
+- 실행시간(UTC): **2026-12-13 03:05:28**
 - 데이터 기준일(주가): **2026-12-11**
 
 ## Verdict

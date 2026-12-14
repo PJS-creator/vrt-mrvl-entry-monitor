@@ -1,7 +1,7 @@
 # Daily Signal Monitor
 
 - 데이터 기준일(주가): **2026-12-11**
-- 실행시간(UTC): **2026-12-13 22:35:35**
+- 실행시간(UTC): **2026-12-14 03:00:49**
 
 ## MacroGreen
 - **MacroGreen**: **False**

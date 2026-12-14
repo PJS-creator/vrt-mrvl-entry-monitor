@@ -1,18 +1,18 @@
 # Energy Daily Signal Monitor
 
-- 실행시간(UTC): **2026-12-14 10:13:13**
+- 실행시간(UTC): **2026-12-14 15:02:26**
 
 ## Commodity Regime
 
-- WTI ref (CL=F): 78.20 / 5D -4.15%
-- Brent ref (BZ=F): 84.21 / 5D -6.32%
+- WTI ref (CL=F): 78.08 / 5D -4.30%
+- Brent ref (BZ=F): 85.57 / 5D -4.81%
 - Brent Tier: **80-90**
-- Brent-WTI spread: 6.01
-- Gas ref (NG=F): 3.91 / 5D 12.48%
+- Brent-WTI spread: 7.49
+- Gas ref (NG=F): 3.87 / 5D 11.42%
 
 ## Gates
 
-- **RISK_OK_STRICT**: **False**
+- **RISK_OK_STRICT**: **True**
 - **RISK_OK_SOFT**: **True**
 - **OVX_OK**: **True**
 - **WTI_TREND_UP**: **False**
@@ -26,28 +26,28 @@
 
 ### Trend
 
-- close: 50.11
-- MA20 / MA60 / MA200: 54.30 / 57.57 / 56.83
-- gap20 / gap60: -7.71% / -12.96%
-- 5D return: -7.68%
-- 20D high/low: 58.45 / 50.11
+- close: 50.42
+- MA20 / MA60 / MA200: 53.89 / 57.44 / 56.82
+- gap20 / gap60: -6.46% / -12.22%
+- 5D return: -7.12%
+- 20D high/low: 57.06 / 50.11
 
 ### Relative Strength
 
-- ratio: 0.851921
-- ratio_MA60: 0.898688
-- ratio_gap: -5.20%
-- ratio_slope_proxy(20d): -0.022134
+- ratio: 0.852858
+- ratio_MA60: 0.897641
+- ratio_gap: -4.99%
+- ratio_slope_proxy(20d): -0.022154
 
 ### Volume (if available)
 
-- volume: 12972800.00
-- volume_MA20: 9054560.00
-- volume_ratio: 1.43
+- volume: 791926.00
+- volume_MA20: 8558551.30
+- volume_ratio: 0.09
 
 ### Checks
 
-- RISK_OK_STRICT: **False**
+- RISK_OK_STRICT: **True**
 - WTI_TREND_UP: **False**
 - OXY_TREND_UP: **False**
 - OXY_PULLBACK_OK: **True**
@@ -59,24 +59,24 @@
 
 ### Trend
 
-- close: 15.56
-- MA20 / MA60 / MA200: 16.20 / 19.87 / 18.60
-- gap20 / gap60: -3.95% / -21.71%
-- 5D return: -3.22%
-- 20D high/low: 17.88 / 15.28
+- close: 15.68
+- MA20 / MA60 / MA200: 16.09 / 19.80 / 18.61
+- gap20 / gap60: -2.55% / -20.80%
+- 5D return: -3.36%
+- 20D high/low: 16.98 / 15.28
 
 ### Relative Strength
 
-- ratio: 0.514550
-- ratio_MA60: 0.560132
-- ratio_gap: -8.14%
-- ratio_slope_proxy(20d): -0.000118
+- ratio: 0.521537
+- ratio_MA60: 0.559815
+- ratio_gap: -6.84%
+- ratio_slope_proxy(20d): -0.000894
 
 ### Volume (if available)
 
-- volume: 29786800.00
-- volume_MA20: 21620385.00
-- volume_ratio: 1.38
+- volume: 2397668.00
+- volume_MA20: 20853463.40
+- volume_ratio: 0.11
 
 ### Checks
 
@@ -93,28 +93,28 @@
 
 ### Trend
 
-- close: 4.47
-- MA20 / MA60 / MA200: 4.94 / 5.43 / 5.81
-- gap20 / gap60: -9.46% / -17.61%
-- 5D return: -7.64%
-- 20D high/low: 5.54 / 4.47
+- close: 4.50
+- MA20 / MA60 / MA200: 4.88 / 5.41 / 5.80
+- gap20 / gap60: -7.97% / -16.85%
+- 5D return: -6.93%
+- 20D high/low: 5.22 / 4.47
 
 ### Relative Strength
 
-- ratio: 0.013500
-- ratio_MA60: 0.014446
-- ratio_gap: -6.55%
-- ratio_slope_proxy(20d): 0.000025
+- ratio: 0.013613
+- ratio_MA60: 0.014437
+- ratio_gap: -5.71%
+- ratio_slope_proxy(20d): 0.000011
 
 ### Volume (if available)
 
-- volume: 57988200.00
-- volume_MA20: 67584070.00
-- volume_ratio: 0.86
+- volume: 5441590.00
+- volume_MA20: 66348124.50
+- volume_ratio: 0.08
 
 ### Checks
 
-- RISK_OK_STRICT: **False**
+- RISK_OK_STRICT: **True**
 - OIL_TREND_UP: **False**
 - OIH_TREND_UP: **False**
 - RIG_BREAKOUT: **False**
@@ -127,29 +127,29 @@
 
 ### Trend
 
-- close: 10.65
-- MA20 / MA60 / MA200: 12.07 / 12.74 / 13.07
-- gap20 / gap60: -11.77% / -16.38%
-- 5D return: -12.99%
-- 20D high/low: 13.14 / 10.65
+- close: 10.78
+- MA20 / MA60 / MA200: 11.95 / 12.68 / 13.07
+- gap20 / gap60: -9.85% / -15.04%
+- 5D return: -7.83%
+- 20D high/low: 13.04 / 10.65
 
 ### Relative Strength
 
-- ratio: 0.034443
-- ratio_MA60: 0.043584
-- ratio_gap: -20.97%
-- ratio_slope_proxy(20d): -0.004491
+- ratio: 0.034523
+- ratio_MA60: 0.043287
+- ratio_gap: -20.25%
+- ratio_slope_proxy(20d): -0.004645
 
 ### Volume (if available)
 
-- volume: 21202900.00
-- volume_MA20: 10455025.00
-- volume_ratio: 2.03
+- volume: 1398741.00
+- volume_MA20: 10132357.05
+- volume_ratio: 0.14
 
 ### Checks
 
-- RISK_OK_STRICT: **False**
-- LNG_PEER_TREND_UP: **False**
+- RISK_OK_STRICT: **True**
+- LNG_PEER_TREND_UP: **True**
 - VG_TREND_UP: **False**
 - VG_RELATIVE_TURN_UP: **False**
 - VG_NOT_EXTENDED: **True**

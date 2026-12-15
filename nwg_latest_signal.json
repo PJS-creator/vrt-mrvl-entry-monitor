@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-15T03:01:45Z",
+  "generated_at_utc": "2026-12-15T15:01:31Z",
   "as_of": {
-    "price_date": "2026-12-14",
-    "run_time_utc": "2026-12-15 03:01:45"
+    "price_date": "2026-12-15",
+    "run_time_utc": "2026-12-15 15:01:31"
   },
   "data_warning": false,
   "warnings": [],
@@ -18,9 +18,9 @@
       "latest_date": "2026-12-11"
     },
     "VIXCLS": {
-      "latest": 23.25,
-      "change_4w": 3.95,
-      "latest_date": "2026-12-11"
+      "latest": 24.61,
+      "change_4w": 1.7,
+      "latest_date": "2026-12-14"
     },
     "NFCI": {
       "latest": -0.422,
@@ -32,22 +32,22 @@
     "IUDBEDR": {
       "latest": 4.0,
       "change_4w": 0.0,
-      "latest_date": "2026-12-11"
+      "latest_date": "2026-12-14"
     },
     "IUDSOIA": {
-      "latest": 3.9857,
-      "change_4w": 0.11,
-      "latest_date": "2026-12-10"
+      "latest": 3.9863,
+      "change_4w": 0.31,
+      "latest_date": "2026-12-11"
     },
     "IUDMNPY": {
-      "latest": 5.0741,
-      "change_4w": -17.73,
-      "latest_date": "2026-12-10"
+      "latest": 4.9878,
+      "change_4w": -31.33,
+      "latest_date": "2026-12-11"
     },
     "IUDSNPY": {
-      "latest": 4.7675,
-      "change_4w": -15.81,
-      "latest_date": "2026-12-10"
+      "latest": 4.6686,
+      "change_4w": -28.4,
+      "latest_date": "2026-12-11"
     },
     "LPMVTVX": {
       "latest": 54419.0,
@@ -61,52 +61,52 @@
     }
   },
   "derived": {
-    "TERM_SPREAD_10Y_POLICY_bp": 107.41,
-    "TERM_SPREAD_10Y_POLICY_4w_change_bp": -17.73,
-    "CURVE_10s5s_bp": 30.66,
-    "CURVE_10s5s_4w_change_bp": -1.92
+    "TERM_SPREAD_10Y_POLICY_bp": 98.78,
+    "TERM_SPREAD_10Y_POLICY_4w_change_bp": -31.33,
+    "CURVE_10s5s_bp": 31.92,
+    "CURVE_10s5s_4w_change_bp": -2.93
   },
   "prices": {
     "NWG.L": {
-      "close": 582.0,
-      "latest_date": "2026-12-11"
+      "close": 568.6,
+      "latest_date": "2026-12-15"
     },
     "^FTSE": {
-      "close": 10757.7002,
-      "latest_date": "2026-12-14"
+      "close": 10651.8701,
+      "latest_date": "2026-12-15"
     },
     "LLOY.L": {
-      "close": 91.86,
-      "latest_date": "2026-12-11"
+      "close": 89.08,
+      "latest_date": "2026-12-15"
     },
     "BARC.L": {
-      "close": 402.2,
-      "latest_date": "2026-12-11"
+      "close": 389.6,
+      "latest_date": "2026-12-15"
     },
     "HSBA.L": {
-      "close": 1218.4,
-      "latest_date": "2026-12-11"
+      "close": 1185.2,
+      "latest_date": "2026-12-15"
     }
   },
   "signals": {
     "NWG": {
-      "close": 582.0,
-      "ma50": 613.24,
-      "ma200": 628.3683,
-      "gap50": -0.050943,
-      "gap200": -0.073792
+      "close": 568.6,
+      "ma50": 609.576,
+      "ma200": 628.1787,
+      "gap50": -0.067221,
+      "gap200": -0.094844
     },
     "RS_FTSE": {
-      "ratio": 0.053934,
-      "ma60": 0.058429,
-      "gap": -0.076931,
-      "ma60_slope_proxy": -0.003096
+      "ratio": 0.05338,
+      "ma60": 0.058036,
+      "gap": -0.080214,
+      "ma60_slope_proxy": -0.003208
     },
     "RS_PEERS": {
-      "ratio": 1.019586,
-      "ma60": 0.997633,
-      "gap": 0.022005,
-      "ma60_slope_proxy": 0.00844
+      "ratio": 1.025194,
+      "ma60": 0.998253,
+      "gap": 0.026988,
+      "ma60_slope_proxy": 0.009347
     }
   },
   "checks": {

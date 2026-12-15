@@ -1,9 +1,9 @@
 # QQQ / QLD Timing Monitor
 
-- 실행시간(UTC): **2026-12-15 03:05:51**
-- 데이터 기준일(일봉): **2026-12-14**
+- 실행시간(UTC): **2026-12-15 15:05:36**
+- 데이터 기준일(일봉): **2026-12-15**
 - 데이터 기준일(주봉): **2026-12-14**
-- VXN 기준일: **2026-12-11** / source: `FRED: VXNCLS`
+- VXN 기준일: **2026-12-14** / source: `FRED: VXNCLS`
 
 ## Verdict
 
@@ -24,18 +24,18 @@
 - 52W MA: 669.03 / gap: **-5.56%**
 - 104W MA gap: **4.35%**
 - 52W MA 13W slope: **2.92%**
-- VXN: **31.02** / 5D change: 0.69
+- VXN: **31.72** / 5D change: -0.72
 
 ## Daily trigger: 실제 매수 타이밍
 
-- QQQ close: 631.80
-- Daily RSI14: **40.67**
-- 20D gap: **-2.64%**
-- 50D gap: **-7.95%**
-- 200D gap: **-7.82%**
-- MACD hist: 0.0881 / change: -0.6767
-- ATR14%: **2.80%**
-- 20D high drawdown: **-6.00%**
+- QQQ close: 633.85
+- Daily RSI14: **41.47**
+- 20D gap: **-2.12%**
+- 50D gap: **-7.32%**
+- 200D gap: **-7.54%**
+- MACD hist: -0.1040 / change: -0.1922
+- ATR14%: **2.67%**
+- 20D high drawdown: **-5.70%**
 
 ## Checks
 

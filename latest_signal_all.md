@@ -15,7 +15,7 @@
 
 # QQQ / QLD Timing Monitor
 
-- 실행시간(UTC): **2026-12-16 03:05:38**
+- 실행시간(UTC): **2026-12-16 10:02:18**
 - 데이터 기준일(일봉): **2026-12-14**
 - 데이터 기준일(주봉): **2026-12-14**
 - VXN 기준일: **2026-12-14** / source: `FRED: VXNCLS`
@@ -81,7 +81,7 @@
 # Daily Signal Monitor
 
 - 데이터 기준일(주가): **2026-12-14**
-- 실행시간(UTC): **2026-12-16 03:00:37**
+- 실행시간(UTC): **2026-12-16 09:57:22**
 
 ## MacroGreen
 - **MacroGreen**: **True**
@@ -115,8 +115,8 @@
 
 # NatWest Daily Entry Monitor
 
-- 데이터 기준일(주가): **2026-12-14**
-- 실행시간(UTC): **2026-12-16 03:01:25**
+- 데이터 기준일(주가): **2026-12-16**
+- 실행시간(UTC): **2026-12-16 09:58:11**
 
 ## Verdict
 ⏸ No entry today
@@ -131,21 +131,22 @@
 - ENTRY_LOOSE: **False**
 
 ## Derived (UK rates/curve)
-- TERM_SPREAD_10Y_POLICY: 98.78 bp / 4주 변화 -31.33 bp
-- CURVE_10s5s: 31.92 bp / 4주 변화 -2.93 bp
+- TERM_SPREAD_10Y_POLICY: 97.53 bp / 4주 변화 -33.98 bp
+- CURVE_10s5s: 31.88 bp / 4주 변화 -2.29 bp
 
 ## NWG Price
-- close: 580.0
-- MA50: 611.572 / gap50: -5.16%
-- MA200: 628.265 / gap200: -7.68%
+- close: 560.808
+- MA50: 607.7362 / gap50: -7.72%
+- MA200: 627.9954 / gap200: -10.70%
 
 ## Relative Strength
-- RS vs FTSE gap: -7.41% / slope_proxy: -0.003156
-- RS vs Peers gap: 2.10% / slope_proxy: 0.008874
+- RS vs FTSE gap: -8.28% / slope_proxy: -0.003211
+- RS vs Peers gap: 3.57% / slope_proxy: 0.010093
 
 ## Why not today?
 - CurveGreen=FALSE
 - DemandGreen=FALSE (monthly)
+- PullbackZone=FALSE
 - RelativeTurn=FALSE
 
 ---
@@ -154,15 +155,15 @@
 
 # Energy Daily Signal Monitor
 
-- 실행시간(UTC): **2026-12-16 03:02:12**
+- 실행시간(UTC): **2026-12-16 09:58:52**
 
 ## Commodity Regime
 
-- WTI ref (CL=F): 76.67 / 5D -6.83%
-- Brent ref (BZ=F): 82.47 / 5D -9.12%
+- WTI ref (CL=F): 76.34 / 5D -6.91%
+- Brent ref (BZ=F): 82.21 / 5D -8.35%
 - Brent Tier: **80-90**
-- Brent-WTI spread: 5.80
-- Gas ref (NG=F): 3.93 / 5D 8.93%
+- Brent-WTI spread: 5.87
+- Gas ref (NG=F): 3.94 / 5D 7.95%
 
 ## Gates
 
@@ -319,8 +320,8 @@
 
 # Silver Miners Daily Entry Monitor (VZLA / SCZM / HYMC)
 
-- 데이터 기준일(주가): **2026-12-15**
-- 실행시간(UTC): **2026-12-16 03:03:47**
+- 데이터 기준일(주가): **2026-12-16**
+- 실행시간(UTC): **2026-12-16 10:00:29**
 
 ## Verdict
 ⏸ No entry today
@@ -365,7 +366,7 @@
 - close: 7.23 | RSI14: 43.275083 | ATR14%: 7.94%
 - MA20 gap: -5.77% | MA50 gap: -6.70% | MA200 gap: -10.87%
 - vol_ratio(Volume/Vol20): 0.615718 | gap_open: 2.79%
-- SilverMarginGate: SI=42.529999 / watch>=32.0:True / entry>=35.0:True
+- SilverMarginGate: SI=42.125 / watch>=32.0:True / entry>=35.0:True
 - RS vs SILJ gap: 5.77% / slope_proxy: 0.0178
 - Checks:
   - trend_ok: **False**
@@ -406,8 +407,8 @@
 
 # Precious Miners Daily Entry Monitor (Gold / Silver)
 
-- 실행시간(UTC): **2026-12-16 03:05:28**
-- 데이터 기준일(주가): **2026-12-15**
+- 실행시간(UTC): **2026-12-16 10:02:08**
+- 데이터 기준일(주가): **2026-12-14**
 
 ## Verdict
 **🟡 Precious miners watch/add-on candidates: MAKO, AYA, SCZM**
@@ -467,9 +468,9 @@
 
 ### JAG.TO (Jaguar Mining)
 - Style: **저평가 FCF/램프업 후보** | Static rank: 2 | Risk: Medium | Max signal: ENTRY
-- close: 3.67 | RSI14: 55.90 | ATR14%: 5.37%
-- MA20/50/200 gap: -2.45% / -26.08% / -41.58%
-- 5D return: -5.66% | 20D drawdown: -10.49% | vol_ratio: 0.43
+- close: 3.60 | RSI14: 59.89 | ATR14%: 6.17%
+- MA20/50/200 gap: -4.79% / -28.42% / -42.96%
+- 5D return: -9.77% | 20D drawdown: -12.20% | vol_ratio: 0.64
 - RS vs GDXJ: gap -24.52% / slope_proxy -4.00%
 - FundamentalScore: 82 | TechnicalScore: 15 | RegimeScore: 30 | OverallScore: **48.1**
 - Checks:
@@ -489,9 +490,9 @@
 
 ### TSK.TO (Talisker Resources)
 - Style: **BC 고품위 M&A 콜옵션** | Static rank: 3 | Risk: Medium | Max signal: WATCH
-- close: 0.54 | RSI14: 41.79 | ATR14%: 8.68%
-- MA20/50/200 gap: -8.35% / -28.77% / -55.85%
-- 5D return: -6.14% | 20D drawdown: -16.41% | vol_ratio: 0.23
+- close: 0.54 | RSI14: 48.65 | ATR14%: 9.66%
+- MA20/50/200 gap: -8.24% / -28.95% / -55.67%
+- 5D return: -8.47% | 20D drawdown: -15.62% | vol_ratio: 0.56
 - RS vs GDXJ: gap -26.58% / slope_proxy -18.40%
 - FundamentalScore: 70 | TechnicalScore: 15 | RegimeScore: 30 | OverallScore: **42.8**
 - Checks:
@@ -511,9 +512,9 @@
 
 ### ORV.TO (Orvana Minerals)
 - Style: **고위험 턴어라운드** | Static rank: 4 | Risk: High | Max signal: WATCH
-- close: 1.08 | RSI14: 26.42 | ATR14%: 10.05%
-- MA20/50/200 gap: -11.26% / -31.31% / -42.73%
-- 5D return: -12.20% | 20D drawdown: -19.40% | vol_ratio: 0.32
+- close: 1.10 | RSI14: 40.32 | ATR14%: 10.39%
+- MA20/50/200 gap: -10.97% / -31.02% / -41.85%
+- 5D return: -13.39% | 20D drawdown: -24.14% | vol_ratio: 0.27
 - RS vs GDXJ: gap -28.05% / slope_proxy -21.98%
 - FundamentalScore: 55 | TechnicalScore: 15 | RegimeScore: 30 | OverallScore: **36.0**
 - Checks:

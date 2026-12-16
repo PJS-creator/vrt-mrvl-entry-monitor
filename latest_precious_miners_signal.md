@@ -1,7 +1,7 @@
 # Precious Miners Daily Entry Monitor (Gold / Silver)
 
-- 실행시간(UTC): **2026-12-16 03:05:28**
-- 데이터 기준일(주가): **2026-12-15**
+- 실행시간(UTC): **2026-12-16 10:02:08**
+- 데이터 기준일(주가): **2026-12-14**
 
 ## Verdict
 **🟡 Precious miners watch/add-on candidates: MAKO, AYA, SCZM**
@@ -61,9 +61,9 @@
 
 ### JAG.TO (Jaguar Mining)
 - Style: **저평가 FCF/램프업 후보** | Static rank: 2 | Risk: Medium | Max signal: ENTRY
-- close: 3.67 | RSI14: 55.90 | ATR14%: 5.37%
-- MA20/50/200 gap: -2.45% / -26.08% / -41.58%
-- 5D return: -5.66% | 20D drawdown: -10.49% | vol_ratio: 0.43
+- close: 3.60 | RSI14: 59.89 | ATR14%: 6.17%
+- MA20/50/200 gap: -4.79% / -28.42% / -42.96%
+- 5D return: -9.77% | 20D drawdown: -12.20% | vol_ratio: 0.64
 - RS vs GDXJ: gap -24.52% / slope_proxy -4.00%
 - FundamentalScore: 82 | TechnicalScore: 15 | RegimeScore: 30 | OverallScore: **48.1**
 - Checks:
@@ -83,9 +83,9 @@
 
 ### TSK.TO (Talisker Resources)
 - Style: **BC 고품위 M&A 콜옵션** | Static rank: 3 | Risk: Medium | Max signal: WATCH
-- close: 0.54 | RSI14: 41.79 | ATR14%: 8.68%
-- MA20/50/200 gap: -8.35% / -28.77% / -55.85%
-- 5D return: -6.14% | 20D drawdown: -16.41% | vol_ratio: 0.23
+- close: 0.54 | RSI14: 48.65 | ATR14%: 9.66%
+- MA20/50/200 gap: -8.24% / -28.95% / -55.67%
+- 5D return: -8.47% | 20D drawdown: -15.62% | vol_ratio: 0.56
 - RS vs GDXJ: gap -26.58% / slope_proxy -18.40%
 - FundamentalScore: 70 | TechnicalScore: 15 | RegimeScore: 30 | OverallScore: **42.8**
 - Checks:
@@ -105,9 +105,9 @@
 
 ### ORV.TO (Orvana Minerals)
 - Style: **고위험 턴어라운드** | Static rank: 4 | Risk: High | Max signal: WATCH
-- close: 1.08 | RSI14: 26.42 | ATR14%: 10.05%
-- MA20/50/200 gap: -11.26% / -31.31% / -42.73%
-- 5D return: -12.20% | 20D drawdown: -19.40% | vol_ratio: 0.32
+- close: 1.10 | RSI14: 40.32 | ATR14%: 10.39%
+- MA20/50/200 gap: -10.97% / -31.02% / -41.85%
+- 5D return: -13.39% | 20D drawdown: -24.14% | vol_ratio: 0.27
 - RS vs GDXJ: gap -28.05% / slope_proxy -21.98%
 - FundamentalScore: 55 | TechnicalScore: 15 | RegimeScore: 30 | OverallScore: **36.0**
 - Checks:

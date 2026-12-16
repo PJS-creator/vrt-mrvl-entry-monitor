@@ -1,7 +1,7 @@
 # Daily Signal Monitor
 
-- 데이터 기준일(주가): **2026-12-15**
-- 실행시간(UTC): **2026-12-15 22:35:30**
+- 데이터 기준일(주가): **2026-12-14**
+- 실행시간(UTC): **2026-12-16 03:00:37**
 
 ## MacroGreen
 - **MacroGreen**: **True**
@@ -14,16 +14,16 @@
 - NFCI: -0.422
 
 ## VRT 신규진입 룰
-- ratio (VRT/SRVR): 6.218854
-- MA60: 7.539866
-- gap: -17.52%
+- ratio (VRT/SRVR): 6.42244
+- MA60: 7.57491
+- gap: -15.21%
 - **VRT_ENTRY**: **True**
 
 ## MRVL 신규진입 룰 (확인형)
-- ratio (MRVL/SMH): 0.364178
-- MA60: 0.379063
-- gap: -3.93%
-- MA60_slope_proxy: -0.025164
+- ratio (MRVL/SMH): 0.355549
+- MA60: 0.380189
+- gap: -6.48%
+- MA60_slope_proxy: -0.025842
 - **MRVL_ENTRY**: **False**
 
 ## Verdict

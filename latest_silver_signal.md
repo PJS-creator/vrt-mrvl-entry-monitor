@@ -1,7 +1,7 @@
 # Silver Miners Daily Entry Monitor (VZLA / SCZM / HYMC)
 
 - 데이터 기준일(주가): **2026-12-15**
-- 실행시간(UTC): **2026-12-15 22:38:44**
+- 실행시간(UTC): **2026-12-16 03:03:47**
 
 ## Verdict
 ⏸ No entry today
@@ -21,32 +21,33 @@
 - NFCI: -0.422
 
 ### Leadership ratios
-- SILJ/SLV gap: 5.55% / slope_proxy: 0.004744
-- GDXJ/GLD gap: -3.93% / slope_proxy: -0.012759
+- SILJ/SLV gap: 7.29% / slope_proxy: 0.004132
+- GDXJ/GLD gap: -4.02% / slope_proxy: -0.012883
 
 ## VZLA (Vizsla Silver)
-- close: 3.1 | RSI14: 49.281455 | ATR14%: 6.43%
-- MA20 gap: 2.36% | MA50 gap: -2.04% | MA200 gap: -10.49%
-- vol_ratio(Volume/Vol20): 0.546135 | gap_open: 1.00%
-- RS vs SILJ gap: 8.90% / slope_proxy: 0.004639
+- close: 3.01 | RSI14: 46.252523 | ATR14%: 6.79%
+- MA20 gap: -0.33% | MA50 gap: -5.13% | MA200 gap: -13.25%
+- vol_ratio(Volume/Vol20): 0.534498 | gap_open: 2.88%
+- RS vs SILJ gap: 6.61% / slope_proxy: 0.004615
 - Checks:
   - trend_ok: **False**
   - rs_ok: **True**
   - risk_ok: **True**
-  - triggers: pullback=True, breakout=False
+  - triggers: pullback=False, breakout=False
 - **ENTRY_CANDIDATE**: **False**
 - **ENTRY_CONFIRMED**: **False**
 
 ### Why not today?
 - SilverUptrend=FALSE
 - Trend(MA200/MA50)=FALSE
+- Trigger(Pullback/Breakout)=FALSE
 
 ## SCZM (Santacruz Silver)
-- close: 7.28 | RSI14: 43.941318 | ATR14%: 7.63%
-- MA20 gap: -5.64% | MA50 gap: -5.65% | MA200 gap: -9.99%
-- vol_ratio(Volume/Vol20): 0.531268 | gap_open: 0.97%
-- SilverMarginGate: SI=42.955002 / watch>=32.0:True / entry>=35.0:True
-- RS vs SILJ gap: 5.55% / slope_proxy: 0.018698
+- close: 7.23 | RSI14: 43.275083 | ATR14%: 7.94%
+- MA20 gap: -5.77% | MA50 gap: -6.70% | MA200 gap: -10.87%
+- vol_ratio(Volume/Vol20): 0.615718 | gap_open: 2.79%
+- SilverMarginGate: SI=42.529999 / watch>=32.0:True / entry>=35.0:True
+- RS vs SILJ gap: 5.77% / slope_proxy: 0.0178
 - Checks:
   - trend_ok: **False**
   - rs_ok: **True**
@@ -61,11 +62,11 @@
 - Trigger(Pullback/Breakout)=FALSE
 
 ## HYMC (Hycroft Mining)
-- close: 17.83 | RSI14: 54.671865 | ATR14%: 7.75%
-- MA20 gap: 10.26% | MA50 gap: 5.76% | MA200 gap: -31.71%
-- vol_ratio(Volume/Vol20): 0.690984 | gap_open: 0.80%
-- RS vs SILJ gap: 18.14% / slope_proxy: 0.00984
-- RS vs GDXJ gap: 14.43% / slope_proxy: -0.001726
+- close: 17.459999 | RSI14: 52.910319 | ATR14%: 8.04%
+- MA20 gap: 8.83% | MA50 gap: 3.45% | MA200 gap: -33.61%
+- vol_ratio(Volume/Vol20): 0.774841 | gap_open: 1.23%
+- RS vs SILJ gap: 16.91% / slope_proxy: 0.004666
+- RS vs GDXJ gap: 13.47% / slope_proxy: -0.002882
 - Checks:
   - trend_ok: **False**
   - rs_ok: **True**

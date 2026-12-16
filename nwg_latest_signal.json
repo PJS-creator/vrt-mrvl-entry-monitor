@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-16T09:58:11Z",
+  "generated_at_utc": "2026-12-16T15:01:33Z",
   "as_of": {
     "price_date": "2026-12-16",
-    "run_time_utc": "2026-12-16 09:58:11"
+    "run_time_utc": "2026-12-16 15:01:33"
   },
   "data_warning": false,
   "warnings": [],
@@ -18,14 +18,14 @@
       "latest_date": "2026-12-14"
     },
     "VIXCLS": {
-      "latest": 24.61,
-      "change_4w": 1.7,
-      "latest_date": "2026-12-14"
+      "latest": 25.4,
+      "change_4w": -0.06,
+      "latest_date": "2026-12-15"
     },
     "NFCI": {
-      "latest": -0.422,
-      "change_4w": 0.019,
-      "latest_date": "2026-12-04"
+      "latest": -0.433,
+      "change_4w": 0.0,
+      "latest_date": "2026-12-11"
     }
   },
   "boe": {
@@ -68,49 +68,49 @@
   },
   "prices": {
     "NWG.L": {
-      "close": 560.808,
+      "close": 557.2,
       "latest_date": "2026-12-16"
     },
     "^FTSE": {
-      "close": 10535.54,
+      "close": 10496.7803,
       "latest_date": "2026-12-16"
     },
     "LLOY.L": {
-      "close": 88.36,
+      "close": 87.86,
       "latest_date": "2026-12-16"
     },
     "BARC.L": {
-      "close": 382.9,
+      "close": 382.85,
       "latest_date": "2026-12-16"
     },
     "HSBA.L": {
-      "close": 1154.54,
+      "close": 1147.4,
       "latest_date": "2026-12-16"
     }
   },
   "signals": {
     "NWG": {
-      "close": 560.808,
-      "ma50": 607.7362,
-      "ma200": 627.9954,
-      "gap50": -0.077218,
-      "gap200": -0.106987
+      "close": 557.2,
+      "ma50": 607.664,
+      "ma200": 627.9774,
+      "gap50": -0.083046,
+      "gap200": -0.112707
     },
     "RS_FTSE": {
-      "ratio": 0.05323,
-      "ma60": 0.058033,
-      "gap": -0.082762,
-      "ma60_slope_proxy": -0.003211
+      "ratio": 0.053083,
+      "ma60": 0.057857,
+      "gap": -0.082516,
+      "ma60_slope_proxy": -0.00326
     },
     "RS_PEERS": {
-      "ratio": 1.034828,
-      "ma60": 0.999113,
-      "gap": 0.035747,
-      "ma60_slope_proxy": 0.010093
+      "ratio": 1.033057,
+      "ma60": 0.999084,
+      "gap": 0.034005,
+      "ma60_slope_proxy": 0.010063
     }
   },
   "checks": {
-    "RiskGreen": true,
+    "RiskGreen": false,
     "CurveGreen": false,
     "DemandGreen": false,
     "MacroGreen": false,
@@ -119,6 +119,7 @@
     "ENTRY_LOOSE": false
   },
   "fails": [
+    "RiskGreen=FALSE",
     "CurveGreen=FALSE",
     "DemandGreen=FALSE (monthly)",
     "PullbackZone=FALSE",

@@ -1,26 +1,26 @@
 {
-  "generated_at_utc": "2026-12-16T15:00:44Z",
+  "generated_at_utc": "2026-12-16T22:35:27Z",
   "as_of": {
     "price_date": "2026-12-16",
-    "run_time_utc": "2026-12-16 15:00:44"
+    "run_time_utc": "2026-12-16 22:35:27"
   },
   "data_warning": false,
   "warnings": [],
   "macro": {
     "BAMLH0A0HYM2": {
-      "latest": 3.85,
-      "change_4w_bp": 51.0,
-      "latest_date": "2026-12-14"
+      "latest": 3.91,
+      "change_4w_bp": 48.0,
+      "latest_date": "2026-12-15"
     },
     "BAMLC0A0CM": {
-      "latest": 1.01,
+      "latest": 1.03,
       "change_4w_bp": 11.0,
-      "latest_date": "2026-12-14"
+      "latest_date": "2026-12-15"
     },
     "DFII10": {
-      "latest": 2.78,
-      "change_4w_bp": -14.0,
-      "latest_date": "2026-12-14"
+      "latest": 2.77,
+      "change_4w_bp": -12.0,
+      "latest_date": "2026-12-15"
     },
     "VIXCLS": {
       "latest": 25.4,
@@ -43,42 +43,42 @@
   },
   "prices": {
     "VRT": {
-      "close": 176.53,
+      "close": 181.13,
       "latest_date": "2026-12-16"
     },
     "MRVL": {
-      "close": 154.455,
+      "close": 159.15,
       "latest_date": "2026-12-16"
     },
     "SRVR": {
-      "close": 27.225,
+      "close": 27.46,
       "latest_date": "2026-12-16"
     },
     "SMH": {
-      "close": 425.05,
+      "close": 432.29,
       "latest_date": "2026-12-16"
     },
     "NVDA": {
-      "close": 121.26,
+      "close": 123.28,
       "latest_date": "2026-12-16"
     },
     "AVGO": {
-      "close": 359.215,
+      "close": 360.68,
       "latest_date": "2026-12-16"
     }
   },
   "signals": {
     "VRT": {
-      "ratio": 6.484114,
-      "ma60": 7.508039,
-      "gap": -0.136377,
+      "ratio": 6.59614,
+      "ma60": 7.509906,
+      "gap": -0.121675,
       "entry": false
     },
     "MRVL": {
-      "ratio": 0.363381,
-      "ma60": 0.377923,
-      "gap": -0.038478,
-      "ma60_slope_proxy": -0.024705,
+      "ratio": 0.368156,
+      "ma60": 0.378002,
+      "gap": -0.026049,
+      "ma60_slope_proxy": -0.024626,
       "entry": false
     }
   },

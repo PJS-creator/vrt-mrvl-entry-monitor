@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-17T15:05:45.315233+00:00",
-  "validation_class": "B_WARN_NO_NEW_SESSION",
-  "signal_date": "2026-12-16",
-  "execution_date": "2026-12-17",
-  "new_completed_us_session": false,
+  "generated_at": "2026-12-17T22:40:27.869341+00:00",
+  "validation_class": "B_WARN",
+  "signal_date": "2026-12-17",
+  "execution_date": "2026-12-18",
+  "new_completed_us_session": true,
   "price_source_id": "tiingo",
-  "qqq_adjusted_close": 638.94,
-  "sma20": 646.303,
-  "sma50": 681.3334,
-  "sma200": 685.715133245735,
-  "wilder_rsi14": 44.117391197629274,
+  "qqq_adjusted_close": 667.39,
+  "sma20": 646.697,
+  "sma50": 679.5266,
+  "sma200": 686.00857721656,
+  "wilder_rsi14": 53.30244387463528,
   "trend200_state": "DOWN",
   "recovery_state": false,
   "liquidity_p_raw_source_week": "2026-12-04",
@@ -17,7 +17,7 @@
   "liquidity_p_applied": 53.07692307692308,
   "liquidity_state": "MIXED",
   "comparison1_raw_state": "RED",
-  "comparison1_raw_streak": 23,
+  "comparison1_raw_streak": 24,
   "comparison1_confirmed_state": "RED",
   "comparison1_confirmed_target": "QQQ",
   "comparison3_target": "TQQQ",
@@ -32,16 +32,16 @@
   "post_n1_execution_target": "XLV",
   "execution_target": "XLV",
   "entry_filter": "NA_NO_NEW_CASH_EVENT",
-  "action": "HOLD_PREVIOUS_VALIDATED_TARGET",
+  "action": "SHADOW_TARGET_UPDATE",
   "reason_codes": [
-    "NO_NEW_COMPLETED_US_SESSION"
+    "NEW_COMPLETED_US_SESSION"
   ],
   "data_missing": false,
   "warnings": [
-    "CBOE_FALLBACK:^VIX:STALE_OR_SHORT_PRICES:^VIX:2026-12-16",
+    "CBOE_FALLBACK:^VIX:STALE_OR_SHORT_PRICES:^VIX:2026-12-17",
     "TIINGO_FALLBACK:^VIX:HTTPError"
   ],
   "rules_sha256": "9d014221412879e2c0c54ef2b8adb6c69d1da61e440fbc867e95055c70c35a0f",
-  "input_sha256": "38bf616db02fcc9fd6ecf527c71af5b37e861b8f885e2468eda8b93ff5a779cb",
-  "state_sha256": "ccd634682c333fdbd0da10508dda900dfbff4eb1e0b222554a428726e1453c9b"
+  "input_sha256": "39c234463c882548b612a796ed4e5378bf704f7b99a0f62e8f2dc481a9abc6f6",
+  "state_sha256": "2f85eefc290e7d098f1eef268ae8e9c4648dfff0a148e7d0daecede65cf3737b"
 }

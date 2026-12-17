@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-17T03:00:37Z",
+  "generated_at_utc": "2026-12-17T15:00:44Z",
   "as_of": {
-    "price_date": "2026-12-16",
-    "run_time_utc": "2026-12-17 03:00:37"
+    "price_date": "2026-12-17",
+    "run_time_utc": "2026-12-17 15:00:44"
   },
   "data_warning": false,
   "warnings": [],
@@ -23,9 +23,9 @@
       "latest_date": "2026-12-15"
     },
     "VIXCLS": {
-      "latest": 25.4,
-      "change_4w_bp": -6.0,
-      "latest_date": "2026-12-15"
+      "latest": 23.77,
+      "change_4w_bp": -79.0,
+      "latest_date": "2026-12-16"
     },
     "NFCI": {
       "latest": -0.433,
@@ -34,53 +34,53 @@
     }
   },
   "checks": {
-    "MacroGreen": false,
+    "MacroGreen": true,
     "HY_4w_change_bp_lt_100": true,
     "IG_4w_change_bp_lt_50": true,
     "DFII10_4w_change_bp_lt_50": true,
-    "VIX_lt_25": false,
+    "VIX_lt_25": true,
     "NFCI_lte_0": true
   },
   "prices": {
     "VRT": {
-      "close": 181.13,
-      "latest_date": "2026-12-16"
+      "close": 193.8171,
+      "latest_date": "2026-12-17"
     },
     "MRVL": {
-      "close": 159.15,
-      "latest_date": "2026-12-16"
+      "close": 168.62,
+      "latest_date": "2026-12-17"
     },
     "SRVR": {
-      "close": 27.46,
-      "latest_date": "2026-12-16"
+      "close": 27.7242,
+      "latest_date": "2026-12-17"
     },
     "SMH": {
-      "close": 432.29,
-      "latest_date": "2026-12-16"
+      "close": 455.91,
+      "latest_date": "2026-12-17"
     },
     "NVDA": {
-      "close": 123.28,
-      "latest_date": "2026-12-16"
+      "close": 133.415,
+      "latest_date": "2026-12-17"
     },
     "AVGO": {
-      "close": 360.68,
-      "latest_date": "2026-12-16"
+      "close": 382.075,
+      "latest_date": "2026-12-17"
     }
   },
   "signals": {
     "VRT": {
-      "ratio": 6.59614,
-      "ma60": 7.509906,
-      "gap": -0.121675,
-      "entry": false
+      "ratio": 6.9909,
+      "ma60": 7.486019,
+      "gap": -0.066139,
+      "entry": true
     },
     "MRVL": {
-      "ratio": 0.368156,
-      "ma60": 0.378002,
-      "gap": -0.026049,
-      "ma60_slope_proxy": -0.024626,
+      "ratio": 0.369854,
+      "ma60": 0.376938,
+      "gap": -0.018794,
+      "ma60_slope_proxy": -0.023762,
       "entry": false
     }
   },
-  "verdict": "⏸ No entry today"
+  "verdict": "✅ Entry condition met: VRT"
 }

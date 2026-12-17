@@ -1,14 +1,14 @@
 # Energy Daily Signal Monitor
 
-- 실행시간(UTC): **2026-12-16 22:37:00**
+- 실행시간(UTC): **2026-12-17 02:47:30**
 
 ## Commodity Regime
 
-- WTI ref (CL=F): 78.72 / 5D -4.01%
-- Brent ref (BZ=F): 84.89 / 5D -5.36%
+- WTI ref (CL=F): 79.41 / 5D -3.17%
+- Brent ref (BZ=F): 85.74 / 5D -4.41%
 - Brent Tier: **80-90**
-- Brent-WTI spread: 6.17
-- Gas ref (NG=F): 3.92 / 5D 7.57%
+- Brent-WTI spread: 6.33
+- Gas ref (NG=F): 3.95 / 5D 8.31%
 
 ## Gates
 
@@ -41,9 +41,9 @@
 
 ### Volume (if available)
 
-- volume: 7961765.00
-- volume_MA20: 9009323.25
-- volume_ratio: 0.88
+- volume: 8333300.00
+- volume_MA20: 9027900.00
+- volume_ratio: 0.92
 
 ### Checks
 
@@ -74,9 +74,9 @@
 
 ### Volume (if available)
 
-- volume: 28265935.00
-- volume_MA20: 22034916.75
-- volume_ratio: 1.28
+- volume: 28473400.00
+- volume_MA20: 22045290.00
+- volume_ratio: 1.29
 
 ### Checks
 
@@ -108,8 +108,8 @@
 
 ### Volume (if available)
 
-- volume: 42476864.00
-- volume_MA20: 70799303.20
+- volume: 42493300.00
+- volume_MA20: 70800125.00
 - volume_ratio: 0.60
 
 ### Checks
@@ -142,8 +142,8 @@
 
 ### Volume (if available)
 
-- volume: 16623404.00
-- volume_MA20: 11763290.20
+- volume: 16637800.00
+- volume_MA20: 11764010.00
 - volume_ratio: 1.41
 
 ### Checks

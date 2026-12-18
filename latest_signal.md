@@ -1,7 +1,7 @@
 # Daily Signal Monitor
 
-- 데이터 기준일(주가): **2026-12-16**
-- 실행시간(UTC): **2026-12-18 01:44:09**
+- 데이터 기준일(주가): **2026-12-17**
+- 실행시간(UTC): **2026-12-18 03:00:39**
 
 ## MacroGreen
 - **MacroGreen**: **True**
@@ -20,10 +20,10 @@
 - **VRT_ENTRY**: **True**
 
 ## MRVL 신규진입 룰 (확인형)
-- ratio (MRVL/SMH): 0.368156
-- MA60: 0.378002
-- gap: -2.60%
-- MA60_slope_proxy: -0.024626
+- ratio (MRVL/SMH): 0.377317
+- MA60: 0.377062
+- gap: 0.07%
+- MA60_slope_proxy: -0.023638
 - **MRVL_ENTRY**: **False**
 
 ## Verdict

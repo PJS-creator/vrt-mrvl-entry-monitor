@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-18T01:44:55Z",
+  "generated_at_utc": "2026-12-18T03:01:28Z",
   "as_of": {
-    "price_date": "2026-12-16",
-    "run_time_utc": "2026-12-18 01:44:55"
+    "price_date": "2026-12-17",
+    "run_time_utc": "2026-12-18 03:01:28"
   },
   "data_warning": false,
   "warnings": [],
@@ -72,8 +72,8 @@
       "latest_date": "2026-12-16"
     },
     "^FTSE": {
-      "close": 10496.5996,
-      "latest_date": "2026-12-16"
+      "close": 10596.2998,
+      "latest_date": "2026-12-17"
     },
     "LLOY.L": {
       "close": 88.22,

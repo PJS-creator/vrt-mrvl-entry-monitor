@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-18T01:44:09Z",
+  "generated_at_utc": "2026-12-18T03:00:39Z",
   "as_of": {
-    "price_date": "2026-12-16",
-    "run_time_utc": "2026-12-18 01:44:09"
+    "price_date": "2026-12-17",
+    "run_time_utc": "2026-12-18 03:00:39"
   },
   "data_warning": false,
   "warnings": [],
@@ -47,24 +47,24 @@
       "latest_date": "2026-12-16"
     },
     "MRVL": {
-      "close": 159.15,
-      "latest_date": "2026-12-16"
+      "close": 176.69,
+      "latest_date": "2026-12-17"
     },
     "SRVR": {
       "close": 27.46,
       "latest_date": "2026-12-16"
     },
     "SMH": {
-      "close": 432.29,
-      "latest_date": "2026-12-16"
+      "close": 468.28,
+      "latest_date": "2026-12-17"
     },
     "NVDA": {
-      "close": 123.28,
-      "latest_date": "2026-12-16"
+      "close": 137.77,
+      "latest_date": "2026-12-17"
     },
     "AVGO": {
-      "close": 360.68,
-      "latest_date": "2026-12-16"
+      "close": 389.05,
+      "latest_date": "2026-12-17"
     }
   },
   "signals": {
@@ -75,10 +75,10 @@
       "entry": true
     },
     "MRVL": {
-      "ratio": 0.368156,
-      "ma60": 0.378002,
-      "gap": -0.026049,
-      "ma60_slope_proxy": -0.024626,
+      "ratio": 0.377317,
+      "ma60": 0.377062,
+      "gap": 0.000676,
+      "ma60_slope_proxy": -0.023638,
       "entry": false
     }
   },

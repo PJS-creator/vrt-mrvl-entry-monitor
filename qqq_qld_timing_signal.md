@@ -1,14 +1,14 @@
 # QQQ / QLD Timing Monitor
 
-- 실행시간(UTC): **2026-12-18 03:05:29**
-- 데이터 기준일(일봉): **2026-12-17**
+- 실행시간(UTC): **2026-12-18 15:05:38**
+- 데이터 기준일(일봉): **2026-12-18**
 - 데이터 기준일(주봉): **2026-12-14**
-- VXN 기준일: **2026-12-16** / source: `FRED: VXNCLS`
+- VXN 기준일: **2026-12-17** / source: `FRED: VXNCLS`
 
 ## Verdict
 
 **⏸ QLD/TIGER 레버리지 대기**
-- Regime: **E: 급락 진행/공포, QLD 대기**
+- Regime: **G: 중립, QQQ 중심**
 
 ## Recommended monthly buy amount
 
@@ -19,38 +19,37 @@
 
 ## Weekly gate: 큰 환경
 
-- QQQ close: 667.39
-- Weekly RSI14: **47.41**
-- 52W MA: 669.72 / gap: **-0.35%**
-- 104W MA gap: **10.16%**
+- QQQ close: 665.54
+- Weekly RSI14: **47.07**
+- 52W MA: 669.68 / gap: **-0.62%**
+- 104W MA gap: **9.86%**
 - 52W MA 13W slope: **3.02%**
-- VXN: **30.50** / 5D change: 1.63
+- VXN: **27.11** / 5D change: -7.03
 
 ## Daily trigger: 실제 매수 타이밍
 
-- QQQ close: 667.39
-- Daily RSI14: **53.30**
-- 20D gap: **3.20%**
-- 50D gap: **-1.79%**
-- 200D gap: **-2.71%**
-- MACD hist: 2.1937 / change: 2.2490
-- ATR14%: **2.70%**
-- 20D high drawdown: **-0.71%**
+- QQQ close: 665.55
+- Daily RSI14: **52.70**
+- 20D gap: **2.75%**
+- 50D gap: **-1.82%**
+- 200D gap: **-3.02%**
+- MACD hist: 3.4732 / change: 1.2795
+- ATR14%: **2.58%**
+- 20D high drawdown: **-0.98%**
 
 ## Checks
 
 - weekly_good: **False**
 - weekly_small: **False**
 - weekly_overheated: **False**
-- weekly_panic: **True**
+- weekly_panic: **False**
 - daily_a: **False**
 - daily_b: **False**
 - daily_overheated: **True**
-- rebound_after_panic: **False**
+- rebound_after_panic: **True**
 
 ## Why
 
-- 공포/급락 구간은 QLD 몰빵보다 반등 확인이 우선
 - 일봉도 단기 과열 또는 고점 근처라 QLD 추격매수 부적합
 - VXN이 24 초과라 레버리지 비중 확대에는 불리
 

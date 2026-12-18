@@ -1,14 +1,26 @@
 # Energy Daily Signal Monitor
 
-- 실행시간(UTC): **2026-12-18 15:02:11**
+- 실행시간(UTC): **2026-12-18 22:37:00**
+
+## ⚠️ DATA WARNING
+
+- FRED DCOILWTICO failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO), using cached values if available.
+- FRED DHHNGSP failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DHHNGSP), using cached values if available.
+- FRED OVXCLS failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=OVXCLS), using cached values if available.
+- FRED VIXCLS failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS), using cached values if available.
+- FRED BAMLH0A0HYM2 failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2), using cached values if available.
+- FRED BAMLC0A0CM failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM), using cached values if available.
+- FRED DTWEXBGS failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS), using cached values if available.
+- FRED NFCI failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI), using cached values if available.
+- FRED VXEWZCLS failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=VXEWZCLS), using cached values if available.
 
 ## Commodity Regime
 
-- WTI ref (CL=F): 80.88 / 5D 4.77%
-- Brent ref (BZ=F): 87.97 / 5D 3.77%
+- WTI ref (CL=F): 81.05 / 5D 4.99%
+- Brent ref (BZ=F): 88.23 / 5D 4.08%
 - Brent Tier: **80-90**
-- Brent-WTI spread: 7.09
-- Gas ref (NG=F): 3.56 / 5D -10.25%
+- Brent-WTI spread: 7.18
+- Gas ref (NG=F): 3.57 / 5D -10.07%
 
 ## Gates
 
@@ -26,24 +38,24 @@
 
 ### Trend
 
-- close: 49.72
-- MA20 / MA60 / MA200: 52.57 / 56.87 / 56.73
-- gap20 / gap60: -5.42% / -12.57%
-- 5D return: -0.78%
+- close: 50.14
+- MA20 / MA60 / MA200: 52.59 / 56.88 / 56.74
+- gap20 / gap60: -4.66% / -11.85%
+- 5D return: 0.06%
 - 20D high/low: 55.79 / 47.85
 
 ### Relative Strength
 
-- ratio: 0.835349
-- ratio_MA60: 0.892536
-- ratio_gap: -6.41%
-- ratio_slope_proxy(20d): -0.023156
+- ratio: 0.834971
+- ratio_MA60: 0.892530
+- ratio_gap: -6.45%
+- ratio_slope_proxy(20d): -0.023163
 
 ### Volume (if available)
 
-- volume: 1572648.00
-- volume_MA20: 8460152.40
-- volume_ratio: 0.19
+- volume: 13326294.00
+- volume_MA20: 9047834.70
+- volume_ratio: 1.47
 
 ### Checks
 
@@ -59,24 +71,24 @@
 
 ### Trend
 
-- close: 15.98
-- MA20 / MA60 / MA200: 15.88 / 19.47 / 18.60
-- gap20 / gap60: 0.64% / -17.92%
-- 5D return: 2.73%
+- close: 16.13
+- MA20 / MA60 / MA200: 15.89 / 19.48 / 18.60
+- gap20 / gap60: 1.50% / -17.18%
+- 5D return: 3.66%
 - 20D high/low: 16.45 / 15.14
 
 ### Relative Strength
 
-- ratio: 0.545098
-- ratio_MA60: 0.576925
-- ratio_gap: -5.52%
-- ratio_slope_proxy(20d): -0.005801
+- ratio: 0.543464
+- ratio_MA60: 0.576898
+- ratio_gap: -5.80%
+- ratio_slope_proxy(20d): -0.005828
 
 ### Volume (if available)
 
-- volume: 1171691.00
-- volume_MA20: 20835174.55
-- volume_ratio: 0.06
+- volume: 13787501.00
+- volume_MA20: 21465965.05
+- volume_ratio: 0.64
 
 ### Checks
 
@@ -93,24 +105,24 @@
 
 ### Trend
 
-- close: 4.78
-- MA20 / MA60 / MA200: 4.78 / 5.34 / 5.76
-- gap20 / gap60: -0.02% / -10.52%
-- 5D return: 6.94%
+- close: 4.87
+- MA20 / MA60 / MA200: 4.79 / 5.34 / 5.76
+- gap20 / gap60: 1.77% / -8.86%
+- 5D return: 8.95%
 - 20D high/low: 5.21 / 4.29
 
 ### Relative Strength
 
-- ratio: 0.013954
+- ratio: 0.013988
 - ratio_MA60: 0.014426
-- ratio_gap: -3.27%
+- ratio_gap: -3.04%
 - ratio_slope_proxy(20d): -0.000007
 
 ### Volume (if available)
 
-- volume: 6810349.00
-- volume_MA20: 70080457.45
-- volume_ratio: 0.10
+- volume: 90111023.00
+- volume_MA20: 74246536.15
+- volume_ratio: 1.21
 
 ### Checks
 
@@ -118,7 +130,7 @@
 - OIL_TREND_UP: **False**
 - OIH_TREND_UP: **False**
 - RIG_BREAKOUT: **False**
-- RIG_VOLUME_CONFIRM: **False**
+- RIG_VOLUME_CONFIRM: **True**
 - RIG_RELATIVE_OK: **False**
 
 ## VG
@@ -127,24 +139,24 @@
 
 ### Trend
 
-- close: 10.97
-- MA20 / MA60 / MA200: 11.55 / 12.45 / 13.00
-- gap20 / gap60: -5.01% / -11.86%
-- 5D return: 3.44%
+- close: 11.22
+- MA20 / MA60 / MA200: 11.57 / 12.46 / 13.00
+- gap20 / gap60: -2.99% / -9.92%
+- 5D return: 5.75%
 - 20D high/low: 12.99 / 10.15
 
 ### Relative Strength
 
-- ratio: 0.035238
-- ratio_MA60: 0.042186
-- ratio_gap: -16.47%
-- ratio_slope_proxy(20d): -0.004912
+- ratio: 0.036591
+- ratio_MA60: 0.042209
+- ratio_gap: -13.31%
+- ratio_slope_proxy(20d): -0.004889
 
 ### Volume (if available)
 
-- volume: 1479644.00
-- volume_MA20: 11706207.20
-- volume_ratio: 0.13
+- volume: 21999051.00
+- volume_MA20: 12732177.55
+- volume_ratio: 1.73
 
 ### Checks
 

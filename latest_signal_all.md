@@ -15,10 +15,10 @@
 
 # QQQ / QLD Timing Monitor
 
-- 실행시간(UTC): **2026-12-18 15:05:38**
+- 실행시간(UTC): **2026-12-18 22:40:23**
 - 데이터 기준일(일봉): **2026-12-18**
 - 데이터 기준일(주봉): **2026-12-14**
-- VXN 기준일: **2026-12-17** / source: `FRED: VXNCLS`
+- VXN 기준일: **2026-12-18** / source: `Yahoo Finance ^VXN fallback; FRED error=403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=VXNCLS`
 
 ## Verdict
 
@@ -34,27 +34,27 @@
 
 ## Weekly gate: 큰 환경
 
-- QQQ close: 665.54
-- Weekly RSI14: **47.07**
-- 52W MA: 669.68 / gap: **-0.62%**
-- 104W MA gap: **9.86%**
-- 52W MA 13W slope: **3.02%**
-- VXN: **27.11** / 5D change: -7.03
+- QQQ close: 677.90
+- Weekly RSI14: **49.28**
+- 52W MA: 669.92 / gap: **1.19%**
+- 104W MA gap: **11.88%**
+- 52W MA 13W slope: **3.05%**
+- VXN: **23.53** / 5D change: -7.49
 
 ## Daily trigger: 실제 매수 타이밍
 
-- QQQ close: 665.55
-- Daily RSI14: **52.70**
-- 20D gap: **2.75%**
-- 50D gap: **-1.82%**
-- 200D gap: **-3.02%**
-- MACD hist: 3.4732 / change: 1.2795
-- ATR14%: **2.58%**
-- 20D high drawdown: **-0.98%**
+- QQQ close: 677.90
+- Daily RSI14: **56.17**
+- 20D gap: **4.56%**
+- 50D gap: **-0.03%**
+- 200D gap: **-1.23%**
+- MACD hist: 4.2613 / change: 2.0676
+- ATR14%: **2.62%**
+- 20D high drawdown: **0.00%**
 
 ## Checks
 
-- weekly_good: **False**
+- weekly_good: **True**
 - weekly_small: **False**
 - weekly_overheated: **False**
 - weekly_panic: **False**
@@ -66,7 +66,6 @@
 ## Why
 
 - 일봉도 단기 과열 또는 고점 근처라 QLD 추격매수 부적합
-- VXN이 24 초과라 레버리지 비중 확대에는 불리
 
 ## Rule note
 
@@ -81,7 +80,13 @@
 # Daily Signal Monitor
 
 - 데이터 기준일(주가): **2026-12-18**
-- 실행시간(UTC): **2026-12-18 15:00:41**
+- 실행시간(UTC): **2026-12-18 22:35:30**
+
+## ⚠️ DATA WARNING
+일부 데이터 수집에 실패하여 최근 사용 가능한 값(캐시 포함)을 사용했습니다.
+
+- FRED BAMLH0A0HYM2 failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2), using cached values if available.
+- FRED BAMLC0A0CM failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM), using cached values if available.
 
 ## MacroGreen
 - **MacroGreen**: **True**
@@ -89,21 +94,21 @@
 ### 핵심 수치
 - HY OAS (BAMLH0A0HYM2): 3.89 / 4주 변화 42.0 bp
 - IG OAS (BAMLC0A0CM): 1.03 / 4주 변화 10.0 bp
-- 10Y Real Yield (DFII10): 2.81 / 4주 변화 -7.0 bp
+- 10Y Real Yield (DFII10): 2.86 / 4주 변화 -2.0 bp
 - VIX (VIXCLS): 20.38
 - NFCI: -0.433
 
 ## VRT 신규진입 룰
-- ratio (VRT/SRVR): 6.677427
-- MA60: 7.454414
-- gap: -10.42%
+- ratio (VRT/SRVR): 6.765785
+- MA60: 7.455887
+- gap: -9.26%
 - **VRT_ENTRY**: **True**
 
 ## MRVL 신규진입 룰 (확인형)
-- ratio (MRVL/SMH): 0.37604
-- MA60: 0.376144
-- gap: -0.03%
-- MA60_slope_proxy: -0.022364
+- ratio (MRVL/SMH): 0.372283
+- MA60: 0.376082
+- gap: -1.01%
+- MA60_slope_proxy: -0.022427
 - **MRVL_ENTRY**: **False**
 
 ## Verdict
@@ -116,7 +121,14 @@
 # NatWest Daily Entry Monitor
 
 - 데이터 기준일(주가): **2026-12-18**
-- 실행시간(UTC): **2026-12-18 15:01:29**
+- 실행시간(UTC): **2026-12-18 22:36:18**
+
+## ⚠️ DATA WARNING
+일부 데이터 수집에 실패하여 최근 사용 가능한 값(캐시 포함)을 사용했습니다.
+
+- FRED BAMLH0A0HYM2 failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2), using cached values if available.
+- FRED BAMLC0A0CM failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM), using cached values if available.
+- FRED NFCI failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI), using cached values if available.
 
 ## Verdict
 ⏸ No entry today
@@ -135,13 +147,13 @@
 - CURVE_10s5s: 35.5 bp / 4주 변화 1.14 bp
 
 ## NWG Price
-- close: 577.2
-- MA50: 605.028 / gap50: -4.60%
-- MA200: 627.9256 / gap200: -8.08%
+- close: 578.8
+- MA50: 605.06 / gap50: -4.34%
+- MA200: 627.9336 / gap200: -7.82%
 
 ## Relative Strength
-- RS vs FTSE gap: -5.84% / slope_proxy: -0.003366
-- RS vs Peers gap: 3.07% / slope_proxy: 0.01032
+- RS vs FTSE gap: -5.81% / slope_proxy: -0.003365
+- RS vs Peers gap: 3.04% / slope_proxy: 0.010316
 
 ## Why not today?
 - CurveGreen=FALSE
@@ -154,15 +166,27 @@
 
 # Energy Daily Signal Monitor
 
-- 실행시간(UTC): **2026-12-18 15:02:11**
+- 실행시간(UTC): **2026-12-18 22:37:00**
+
+## ⚠️ DATA WARNING
+
+- FRED DCOILWTICO failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO), using cached values if available.
+- FRED DHHNGSP failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DHHNGSP), using cached values if available.
+- FRED OVXCLS failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=OVXCLS), using cached values if available.
+- FRED VIXCLS failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS), using cached values if available.
+- FRED BAMLH0A0HYM2 failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2), using cached values if available.
+- FRED BAMLC0A0CM failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM), using cached values if available.
+- FRED DTWEXBGS failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS), using cached values if available.
+- FRED NFCI failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI), using cached values if available.
+- FRED VXEWZCLS failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=VXEWZCLS), using cached values if available.
 
 ## Commodity Regime
 
-- WTI ref (CL=F): 80.88 / 5D 4.77%
-- Brent ref (BZ=F): 87.97 / 5D 3.77%
+- WTI ref (CL=F): 81.05 / 5D 4.99%
+- Brent ref (BZ=F): 88.23 / 5D 4.08%
 - Brent Tier: **80-90**
-- Brent-WTI spread: 7.09
-- Gas ref (NG=F): 3.56 / 5D -10.25%
+- Brent-WTI spread: 7.18
+- Gas ref (NG=F): 3.57 / 5D -10.07%
 
 ## Gates
 
@@ -180,24 +204,24 @@
 
 ### Trend
 
-- close: 49.72
-- MA20 / MA60 / MA200: 52.57 / 56.87 / 56.73
-- gap20 / gap60: -5.42% / -12.57%
-- 5D return: -0.78%
+- close: 50.14
+- MA20 / MA60 / MA200: 52.59 / 56.88 / 56.74
+- gap20 / gap60: -4.66% / -11.85%
+- 5D return: 0.06%
 - 20D high/low: 55.79 / 47.85
 
 ### Relative Strength
 
-- ratio: 0.835349
-- ratio_MA60: 0.892536
-- ratio_gap: -6.41%
-- ratio_slope_proxy(20d): -0.023156
+- ratio: 0.834971
+- ratio_MA60: 0.892530
+- ratio_gap: -6.45%
+- ratio_slope_proxy(20d): -0.023163
 
 ### Volume (if available)
 
-- volume: 1572648.00
-- volume_MA20: 8460152.40
-- volume_ratio: 0.19
+- volume: 13326294.00
+- volume_MA20: 9047834.70
+- volume_ratio: 1.47
 
 ### Checks
 
@@ -213,24 +237,24 @@
 
 ### Trend
 
-- close: 15.98
-- MA20 / MA60 / MA200: 15.88 / 19.47 / 18.60
-- gap20 / gap60: 0.64% / -17.92%
-- 5D return: 2.73%
+- close: 16.13
+- MA20 / MA60 / MA200: 15.89 / 19.48 / 18.60
+- gap20 / gap60: 1.50% / -17.18%
+- 5D return: 3.66%
 - 20D high/low: 16.45 / 15.14
 
 ### Relative Strength
 
-- ratio: 0.545098
-- ratio_MA60: 0.576925
-- ratio_gap: -5.52%
-- ratio_slope_proxy(20d): -0.005801
+- ratio: 0.543464
+- ratio_MA60: 0.576898
+- ratio_gap: -5.80%
+- ratio_slope_proxy(20d): -0.005828
 
 ### Volume (if available)
 
-- volume: 1171691.00
-- volume_MA20: 20835174.55
-- volume_ratio: 0.06
+- volume: 13787501.00
+- volume_MA20: 21465965.05
+- volume_ratio: 0.64
 
 ### Checks
 
@@ -247,24 +271,24 @@
 
 ### Trend
 
-- close: 4.78
-- MA20 / MA60 / MA200: 4.78 / 5.34 / 5.76
-- gap20 / gap60: -0.02% / -10.52%
-- 5D return: 6.94%
+- close: 4.87
+- MA20 / MA60 / MA200: 4.79 / 5.34 / 5.76
+- gap20 / gap60: 1.77% / -8.86%
+- 5D return: 8.95%
 - 20D high/low: 5.21 / 4.29
 
 ### Relative Strength
 
-- ratio: 0.013954
+- ratio: 0.013988
 - ratio_MA60: 0.014426
-- ratio_gap: -3.27%
+- ratio_gap: -3.04%
 - ratio_slope_proxy(20d): -0.000007
 
 ### Volume (if available)
 
-- volume: 6810349.00
-- volume_MA20: 70080457.45
-- volume_ratio: 0.10
+- volume: 90111023.00
+- volume_MA20: 74246536.15
+- volume_ratio: 1.21
 
 ### Checks
 
@@ -272,7 +296,7 @@
 - OIL_TREND_UP: **False**
 - OIH_TREND_UP: **False**
 - RIG_BREAKOUT: **False**
-- RIG_VOLUME_CONFIRM: **False**
+- RIG_VOLUME_CONFIRM: **True**
 - RIG_RELATIVE_OK: **False**
 
 ## VG
@@ -281,24 +305,24 @@
 
 ### Trend
 
-- close: 10.97
-- MA20 / MA60 / MA200: 11.55 / 12.45 / 13.00
-- gap20 / gap60: -5.01% / -11.86%
-- 5D return: 3.44%
+- close: 11.22
+- MA20 / MA60 / MA200: 11.57 / 12.46 / 13.00
+- gap20 / gap60: -2.99% / -9.92%
+- 5D return: 5.75%
 - 20D high/low: 12.99 / 10.15
 
 ### Relative Strength
 
-- ratio: 0.035238
-- ratio_MA60: 0.042186
-- ratio_gap: -16.47%
-- ratio_slope_proxy(20d): -0.004912
+- ratio: 0.036591
+- ratio_MA60: 0.042209
+- ratio_gap: -13.31%
+- ratio_slope_proxy(20d): -0.004889
 
 ### Volume (if available)
 
-- volume: 1479644.00
-- volume_MA20: 11706207.20
-- volume_ratio: 0.13
+- volume: 21999051.00
+- volume_MA20: 12732177.55
+- volume_ratio: 1.73
 
 ### Checks
 
@@ -320,7 +344,16 @@
 # Silver Miners Daily Entry Monitor (VZLA / SCZM / HYMC)
 
 - 데이터 기준일(주가): **2026-12-18**
-- 실행시간(UTC): **2026-12-18 15:03:51**
+- 실행시간(UTC): **2026-12-18 22:38:32**
+
+## ⚠️ DATA WARNING
+일부 데이터 수집에 실패하여 최근 사용 가능한 값(캐시 포함)을 사용했습니다.
+
+- FRED BAMLH0A0HYM2 failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2), using cached values if available.
+- FRED BAMLC0A0CM failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM), using cached values if available.
+- FRED DFII10 failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10), using cached values if available.
+- FRED VIXCLS failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS), using cached values if available.
+- FRED NFCI failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI), using cached values if available.
 
 ## Verdict
 ⏸ No entry today
@@ -340,14 +373,14 @@
 - NFCI: -0.433
 
 ### Leadership ratios
-- SILJ/SLV gap: 5.68% / slope_proxy: 0.007093
-- GDXJ/GLD gap: -2.54% / slope_proxy: -0.012038
+- SILJ/SLV gap: 7.29% / slope_proxy: 0.007233
+- GDXJ/GLD gap: -0.95% / slope_proxy: -0.011963
 
 ## VZLA (Vizsla Silver)
-- close: 3.195 | RSI14: 52.129572 | ATR14%: 5.82%
-- MA20 gap: 4.08% | MA50 gap: 1.50% | MA200 gap: -7.39%
-- vol_ratio(Volume/Vol20): 0.090481 | gap_open: 1.54%
-- RS vs SILJ gap: 12.38% / slope_proxy: 0.004609
+- close: 3.22 | RSI14: 53.0317 | ATR14%: 6.09%
+- MA20 gap: 4.85% | MA50 gap: 2.27% | MA200 gap: -6.67%
+- vol_ratio(Volume/Vol20): 1.657138 | gap_open: 1.54%
+- RS vs SILJ gap: 10.47% / slope_proxy: 0.004565
 - Checks:
   - trend_ok: **False**
   - rs_ok: **True**
@@ -361,11 +394,11 @@
 - Trend(MA200/MA50)=FALSE
 
 ## SCZM (Santacruz Silver)
-- close: 7.8 | RSI14: 50.906977 | ATR14%: 6.90%
-- MA20 gap: -0.23% | MA50 gap: 1.88% | MA200 gap: -3.05%
-- vol_ratio(Volume/Vol20): 0.175722 | gap_open: 3.08%
-- SilverMarginGate: SI=42.485001 / watch>=32.0:True / entry>=35.0:True
-- RS vs SILJ gap: 12.87% / slope_proxy: 0.019983
+- close: 8.52 | RSI14: 58.570899 | ATR14%: 7.11%
+- MA20 gap: 8.48% | MA50 gap: 11.08% | MA200 gap: 5.86%
+- vol_ratio(Volume/Vol20): 2.199468 | gap_open: 3.08%
+- SilverMarginGate: SI=43.105 / watch>=32.0:True / entry>=35.0:True
+- RS vs SILJ gap: 20.07% / slope_proxy: 0.020391
 - Checks:
   - trend_ok: **False**
   - rs_ok: **True**
@@ -380,11 +413,11 @@
 - Trigger(Pullback/Breakout)=FALSE
 
 ## HYMC (Hycroft Mining)
-- close: 16.330999 | RSI14: 46.776653 | ATR14%: 8.26%
-- MA20 gap: -0.87% | MA50 gap: -2.61% | MA200 gap: -36.40%
-- vol_ratio(Volume/Vol20): 0.151467 | gap_open: 5.30%
-- RS vs SILJ gap: 8.33% / slope_proxy: 0.018286
-- RS vs GDXJ gap: 5.84% / slope_proxy: 5.2e-05
+- close: 16.690001 | RSI14: 48.431539 | ATR14%: 8.08%
+- MA20 gap: 1.20% | MA50 gap: -0.51% | MA200 gap: -35.00%
+- vol_ratio(Volume/Vol20): 1.188266 | gap_open: 5.30%
+- RS vs SILJ gap: 7.95% / slope_proxy: 0.01824
+- RS vs GDXJ gap: 5.91% / slope_proxy: 5.4e-05
 - Checks:
   - trend_ok: **False**
   - rs_ok: **True**
@@ -405,7 +438,7 @@
 
 # Precious Miners Daily Entry Monitor (Gold / Silver)
 
-- 실행시간(UTC): **2026-12-18 15:05:28**
+- 실행시간(UTC): **2026-12-18 22:40:13**
 - 데이터 기준일(주가): **2026-12-18**
 
 ## Verdict
@@ -417,26 +450,26 @@
 - RealYieldHeadwind: **False**
 - GoldUptrend(GC=F/GLD): **False**
 - SilverUptrend(SI=F/SLV): **False**
-- GoldMinerLeadership(GDX/GLD or GDXJ/GLD): **False**
+- GoldMinerLeadership(GDX/GLD or GDXJ/GLD): **True**
 - SilverMinerLeadership(SILJ/SLV): **True**
 - GoldBreadthProxy >=45% above MA50: **False**
 - SilverBreadthProxy >=45% above MA50: **False**
 
 ### Macro (FRED, if available)
 
-- HY OAS: 3.89 / 4주 변화 0.42 bp-ish / 2026-12-16
-- IG OAS: 1.03 / 4주 변화 0.10 bp-ish / 2026-12-16
-- 10Y Real Yield: 2.81 / 4주 변화 -0.08 bp-ish / 2026-12-16
-- VIX: 20.38 / 4주 변화 -8.06 / 2026-12-17
-- NFCI: -0.43 / 4주 변화 0.10 / 2026-12-11
+- HY OAS: N/A
+- IG OAS: N/A
+- 10Y Real Yield: N/A
+- VIX: N/A
+- NFCI: N/A
 
 ### Leadership ratios
 
-- GDX/GLD: gap -0.30% / slope_proxy 7.39%
-- GDXJ/GLD: gap -2.53% / slope_proxy 9.08%
-- SILJ/SLV: gap 5.71% / slope_proxy 8.55%
-- Gold breadth proxy: above50 15.38%, above200 23.08%, count 13
-- Silver breadth proxy: above50 23.08%, above200 0.00%, count 13
+- GDX/GLD: gap 1.10% / slope_proxy 8.92%
+- GDXJ/GLD: gap -0.95% / slope_proxy 10.87%
+- SILJ/SLV: gap 7.29% / slope_proxy 10.20%
+- Gold breadth proxy: above50 23.08%, above200 23.08%, count 13
+- Silver breadth proxy: above50 23.08%, above200 15.38%, count 13
 
 ---
 
@@ -444,11 +477,11 @@
 
 ### MAKO (Mako Mining)
 - Style: **생산+성장 핵심 알파** | Static rank: 1 | Risk: Medium-High | Max signal: ENTRY
-- close: 7.48 | RSI14: 60.56 | ATR14%: 4.34%
-- MA20/50/200 gap: 3.54% / -2.87% / -7.35%
-- 5D return: 0.81% | 20D drawdown: -4.10% | vol_ratio: 0.10
-- RS vs GDXJ: gap 4.68% / slope_proxy 9.55%
-- FundamentalScore: 88 | TechnicalScore: 40 | RegimeScore: 30 | OverallScore: **59.6**
+- close: 7.51 | RSI14: 61.58 | ATR14%: 4.35%
+- MA20/50/200 gap: 3.93% / -2.49% / -6.98%
+- 5D return: 1.21% | 20D drawdown: -3.72% | vol_ratio: 4.80
+- RS vs GDXJ: gap 2.94% / slope_proxy 7.70%
+- FundamentalScore: 88 | TechnicalScore: 55 | RegimeScore: 55 | OverallScore: **69.8**
 - Checks:
   - sector_ok: **False**
   - breadth_ok: **False**
@@ -462,15 +495,15 @@
   - entry_confirmed: **False**
 - Thesis: San Albino 현금흐름 + Moss 램프업 + Mt. Hamilton/Eagle Mountain 성장 옵션.
 - Watch: Moss AISC 하락, Mt. Hamilton 일정, 니카라과 리스크.
-- Why not today: GoldUptrend=FALSE, GoldMinerLeadership(GDX/GLD or GDXJ/GLD)=FALSE, SectorBreadthProxy=FALSE, PriceTrend=FALSE, Trigger(Pullback/Breakout)=FALSE
+- Why not today: GoldUptrend=FALSE, SectorBreadthProxy=FALSE, PriceTrend=FALSE, Trigger(Pullback/Breakout)=FALSE
 
 ### JAG.TO (Jaguar Mining)
 - Style: **저평가 FCF/램프업 후보** | Static rank: 2 | Risk: Medium | Max signal: ENTRY
-- close: 3.68 | RSI14: 39.04 | ATR14%: 5.28%
-- MA20/50/200 gap: -3.03% / -23.00% / -40.74%
-- 5D return: -1.87% | 20D drawdown: -10.24% | vol_ratio: 0.22
-- RS vs GDXJ: gap -20.33% / slope_proxy -0.09%
-- FundamentalScore: 82 | TechnicalScore: 15 | RegimeScore: 30 | OverallScore: **48.1**
+- close: 3.75 | RSI14: 41.01 | ATR14%: 5.18%
+- MA20/50/200 gap: -1.28% / -21.55% / -39.61%
+- 5D return: 0.00% | 20D drawdown: -8.54% | vol_ratio: 0.84
+- RS vs GDXJ: gap -20.51% / slope_proxy -0.32%
+- FundamentalScore: 82 | TechnicalScore: 15 | RegimeScore: 55 | OverallScore: **53.1**
 - Checks:
   - sector_ok: **False**
   - breadth_ok: **False**
@@ -484,15 +517,15 @@
   - entry_confirmed: **False**
 - Thesis: Pilar 현금흐름 + MTL/Turmalina 재가동 + Santa Isabel 옵션.
 - Watch: Q2~Q3 생산량 13~15koz/분기 이상, Satinoco 비용 정상화.
-- Why not today: GoldUptrend=FALSE, GoldMinerLeadership(GDX/GLD or GDXJ/GLD)=FALSE, SectorBreadthProxy=FALSE, PriceTrend=FALSE, RelativeStrength(vs GDXJ)=FALSE, Trigger(Pullback/Breakout)=FALSE
+- Why not today: GoldUptrend=FALSE, SectorBreadthProxy=FALSE, PriceTrend=FALSE, RelativeStrength(vs GDXJ)=FALSE, Trigger(Pullback/Breakout)=FALSE
 
 ### TSK.TO (Talisker Resources)
 - Style: **BC 고품위 M&A 콜옵션** | Static rank: 3 | Risk: Medium | Max signal: WATCH
-- close: 0.51 | RSI14: 35.48 | ATR14%: 7.70%
-- MA20/50/200 gap: -11.34% / -29.59% / -57.28%
-- 5D return: -5.56% | 20D drawdown: -20.31% | vol_ratio: 0.36
-- RS vs GDXJ: gap -27.06% / slope_proxy -20.33%
-- FundamentalScore: 70 | TechnicalScore: 15 | RegimeScore: 30 | OverallScore: **42.8**
+- close: 0.55 | RSI14: 41.94 | ATR14%: 7.53%
+- MA20/50/200 gap: -4.72% / -24.15% / -53.94%
+- 5D return: 1.85% | 20D drawdown: -14.06% | vol_ratio: 1.18
+- RS vs GDXJ: gap -23.03% / slope_proxy -15.87%
+- FundamentalScore: 70 | TechnicalScore: 30 | RegimeScore: 55 | OverallScore: **53.0**
 - Checks:
   - sector_ok: **False**
   - breadth_ok: **False**
@@ -506,15 +539,15 @@
   - entry_confirmed: **False**
 - Thesis: Bralorne 고품위/캐나다 관할권. 다만 PEA, AISC, 반복 생산 미검증.
 - Watch: PEA economics, AISC 공개, inferred→indicated 전환.
-- Why not today: GoldUptrend=FALSE, GoldMinerLeadership(GDX/GLD or GDXJ/GLD)=FALSE, SectorBreadthProxy=FALSE, PriceTrend=FALSE, RelativeStrength(vs GDXJ)=FALSE, Trigger(Pullback/Breakout)=FALSE, StaticRiskPolicy=WATCH_ONLY
+- Why not today: GoldUptrend=FALSE, SectorBreadthProxy=FALSE, PriceTrend=FALSE, RelativeStrength(vs GDXJ)=FALSE, Trigger(Pullback/Breakout)=FALSE, StaticRiskPolicy=WATCH_ONLY
 
 ### ORV.TO (Orvana Minerals)
 - Style: **고위험 턴어라운드** | Static rank: 4 | Risk: High | Max signal: WATCH
-- close: 1.17 | RSI14: 47.83 | ATR14%: 8.73%
-- MA20/50/200 gap: -2.70% / -22.56% / -37.54%
-- 5D return: 6.36% | 20D drawdown: -12.03% | vol_ratio: 0.23
-- RS vs GDXJ: gap -20.28% / slope_proxy -8.61%
-- FundamentalScore: 55 | TechnicalScore: 15 | RegimeScore: 30 | OverallScore: **36.0**
+- close: 1.13 | RSI14: 43.18 | ATR14%: 9.83%
+- MA20/50/200 gap: -5.87% / -25.17% / -39.66%
+- 5D return: 2.73% | 20D drawdown: -15.04% | vol_ratio: 4.89
+- RS vs GDXJ: gap -24.55% / slope_proxy -13.58%
+- FundamentalScore: 55 | TechnicalScore: 30 | RegimeScore: 55 | OverallScore: **46.2**
 - Checks:
   - sector_ok: **False**
   - breadth_ok: **False**
@@ -528,7 +561,7 @@
   - entry_confirmed: **False**
 - Thesis: 금/구리 고가격에서 FCF 가능. 하지만 고비용 + Bolivia 물류/정치 리스크.
 - Watch: Don Mario 물류 정상화, AISC 하향, Bolivia 리스크.
-- Why not today: GoldUptrend=FALSE, GoldMinerLeadership(GDX/GLD or GDXJ/GLD)=FALSE, SectorBreadthProxy=FALSE, PriceTrend=FALSE, RelativeStrength(vs GDXJ)=FALSE, Trigger(Pullback/Breakout)=FALSE, StaticRiskPolicy=WATCH_ONLY
+- Why not today: GoldUptrend=FALSE, SectorBreadthProxy=FALSE, PriceTrend=FALSE, RelativeStrength(vs GDXJ)=FALSE, Trigger(Pullback/Breakout)=FALSE, StaticRiskPolicy=WATCH_ONLY
 
 ---
 
@@ -536,38 +569,38 @@
 
 ### AYA (Aya Gold & Silver)
 - Style: **품질형 은광 코어** | Static rank: 1 | Risk: Medium | Max signal: ENTRY
-- close: 21.51 | RSI14: 46.83 | ATR14%: 5.46%
-- MA20/50/200 gap: -1.82% / -8.17% / -0.28%
-- 5D return: -4.61% | 20D drawdown: -11.45% | vol_ratio: 0.10
-- RS vs SILJ: gap 2.14% / slope_proxy 10.54%
-- FundamentalScore: 86 | TechnicalScore: 40 | RegimeScore: 55 | OverallScore: **63.7**
+- close: 21.85 | RSI14: 48.85 | ATR14%: 5.38%
+- MA20/50/200 gap: -0.34% / -6.75% / 1.29%
+- 5D return: -3.10% | 20D drawdown: -10.05% | vol_ratio: 2.08
+- RS vs SILJ: gap 1.21% / slope_proxy 9.52%
+- FundamentalScore: 86 | TechnicalScore: 100 | RegimeScore: 55 | OverallScore: **84.7**
 - Checks:
   - sector_ok: **False**
   - breadth_ok: **False**
   - strategic_ok: **True**
-  - trend_ok: **False**
+  - trend_ok: **True**
   - rs_ok: **True**
-  - pullback: **False**
+  - pullback: **True**
   - breakout: **False**
   - not_extended: **True**
   - entry_candidate: **True**
   - entry_confirmed: **False**
 - Thesis: Zgounder 생산/현금흐름, 5Moz+ 규모, 모로코 관할권. 프리미엄 밸류 주의.
 - Watch: Zgounder cash cost, Boumadine PEA/FS, 밸류에이션 과열.
-- Why not today: SilverUptrend=FALSE, SectorBreadthProxy=FALSE, PriceTrend=FALSE, Trigger(Pullback/Breakout)=FALSE
+- Why not today: SilverUptrend=FALSE, SectorBreadthProxy=FALSE
 
 ### SCZM (Santacruz Silver)
 - Style: **공격형 은 가격 레버리지** | Static rank: 3 | Risk: High | Max signal: ENTRY
-- close: 7.80 | RSI14: 34.21 | ATR14%: 6.17%
-- MA20/50/200 gap: -0.23% / 1.88% / -3.05%
-- 5D return: 3.72% | 20D drawdown: -9.72% | vol_ratio: 0.18
-- RS vs SILJ: gap 12.84% / slope_proxy 13.10%
-- FundamentalScore: 74 | TechnicalScore: 40 | RegimeScore: 55 | OverallScore: **58.3**
+- close: 8.52 | RSI14: 48.22 | ATR14%: 6.44%
+- MA20/50/200 gap: 8.48% / 11.08% / 5.86%
+- 5D return: 13.30% | 20D drawdown: -1.39% | vol_ratio: 2.20
+- RS vs SILJ: gap 20.07% / slope_proxy 20.49%
+- FundamentalScore: 74 | TechnicalScore: 80 | RegimeScore: 55 | OverallScore: **72.3**
 - Checks:
   - sector_ok: **False**
   - breadth_ok: **False**
   - strategic_ok: **True**
-  - trend_ok: **False**
+  - trend_ok: **True**
   - rs_ok: **True**
   - pullback: **False**
   - breakout: **False**
@@ -576,15 +609,15 @@
   - entry_confirmed: **False**
 - Thesis: 볼리비아/멕시코 생산 + 은/아연/납 복합 레버리지. 변동성 큼.
 - Watch: Bolivar 회복, Zimapan 문제, Bolivia 사회/정치 리스크.
-- Why not today: SilverUptrend=FALSE, SectorBreadthProxy=FALSE, PriceTrend=FALSE, Trigger(Pullback/Breakout)=FALSE
+- Why not today: SilverUptrend=FALSE, SectorBreadthProxy=FALSE, Trigger(Pullback/Breakout)=FALSE
 
 ### VZLA (Vizsla Silver)
 - Style: **최고 명목 업사이드 / 보안 리스크** | Static rank: 7 | Risk: Very High | Max signal: WATCH
-- close: 3.19 | RSI14: 54.62 | ATR14%: 5.22%
-- MA20/50/200 gap: 4.08% / 1.50% / -7.39%
-- 5D return: 2.40% | 20D drawdown: -3.77% | vol_ratio: 0.09
-- RS vs SILJ: gap 12.35% / slope_proxy 17.44%
-- FundamentalScore: 72 | TechnicalScore: 40 | RegimeScore: 55 | OverallScore: **57.4**
+- close: 3.22 | RSI14: 55.74 | ATR14%: 5.49%
+- MA20/50/200 gap: 4.85% / 2.27% / -6.67%
+- 5D return: 3.21% | 20D drawdown: -3.01% | vol_ratio: 1.66
+- RS vs SILJ: gap 10.47% / slope_proxy 15.43%
+- FundamentalScore: 72 | TechnicalScore: 55 | RegimeScore: 55 | OverallScore: **62.6**
 - Checks:
   - sector_ok: **False**
   - breadth_ok: **False**
@@ -602,11 +635,11 @@
 
 ### EXK (Endeavour Silver)
 - Style: **밸류/베타 균형형 은광** | Static rank: 2 | Risk: Medium | Max signal: ENTRY
-- close: 8.27 | RSI14: 72.30 | ATR14%: 5.21%
-- MA20/50/200 gap: 19.31% / 11.41% / -6.79%
-- 5D return: 20.83% | 20D drawdown: 0.00% | vol_ratio: 0.17
-- RS vs SILJ: gap 23.49% / slope_proxy 29.74%
-- FundamentalScore: 82 | TechnicalScore: 25 | RegimeScore: 55 | OverallScore: **56.6**
+- close: 8.59 | RSI14: 74.79 | ATR14%: 5.30%
+- MA20/50/200 gap: 23.71% / 15.69% / -3.14%
+- 5D return: 25.58% | 20D drawdown: 0.00% | vol_ratio: 1.58
+- RS vs SILJ: gap 25.15% / slope_proxy 31.51%
+- FundamentalScore: 82 | TechnicalScore: 40 | RegimeScore: 55 | OverallScore: **61.9**
 - Checks:
   - sector_ok: **False**
   - breadth_ok: **False**
@@ -624,11 +657,11 @@
 
 ### HL (Hecla Mining)
 - Style: **방어형 은광 코어** | Static rank: 4 | Risk: Low-Medium | Max signal: ENTRY
-- close: 11.28 | RSI14: 36.03 | ATR14%: 4.53%
-- MA20/50/200 gap: -6.26% / -15.81% / -32.21%
-- 5D return: -7.08% | 20D drawdown: -15.06% | vol_ratio: 0.06
-- RS vs SILJ: gap -7.77% / slope_proxy -4.23%
-- FundamentalScore: 78 | TechnicalScore: 15 | RegimeScore: 55 | OverallScore: **51.4**
+- close: 11.70 | RSI14: 41.71 | ATR14%: 4.49%
+- MA20/50/200 gap: -2.94% / -12.73% / -29.69%
+- 5D return: -3.62% | 20D drawdown: -11.90% | vol_ratio: 1.25
+- RS vs SILJ: gap -6.72% / slope_proxy -3.12%
+- FundamentalScore: 78 | TechnicalScore: 30 | RegimeScore: 55 | OverallScore: **56.6**
 - Checks:
   - sector_ok: **False**
   - breadth_ok: **False**
@@ -646,11 +679,11 @@
 
 ### USAS (Americas Gold and Silver)
 - Style: **고품위 북미/antimony 옵션** | Static rank: 5 | Risk: Medium-High | Max signal: ENTRY
-- close: 1.97 | RSI14: 37.91 | ATR14%: 7.85%
-- MA20/50/200 gap: -3.81% / -27.43% / -58.30%
-- 5D return: 2.88% | 20D drawdown: -14.19% | vol_ratio: 0.09
-- RS vs SILJ: gap -23.62% / slope_proxy -8.59%
-- FundamentalScore: 68 | TechnicalScore: 15 | RegimeScore: 55 | OverallScore: **46.9**
+- close: 2.03 | RSI14: 40.40 | ATR14%: 7.81%
+- MA20/50/200 gap: -0.78% / -25.06% / -56.93%
+- 5D return: 6.28% | 20D drawdown: -11.35% | vol_ratio: 1.72
+- RS vs SILJ: gap -23.05% / slope_proxy -7.90%
+- FundamentalScore: 68 | TechnicalScore: 30 | RegimeScore: 55 | OverallScore: **52.1**
 - Checks:
   - sector_ok: **False**
   - breadth_ok: **False**
@@ -668,11 +701,11 @@
 
 ### HYMC (Hycroft Mining)
 - Style: **네바다 대형 자원 옵션** | Static rank: 8 | Risk: Very High | Max signal: WATCH
-- close: 16.33 | RSI14: 48.03 | ATR14%: 7.30%
-- MA20/50/200 gap: -0.87% / -2.61% / -36.40%
-- 5D return: -6.68% | 20D drawdown: -12.72% | vol_ratio: 0.15
-- RS vs SILJ: gap 8.30% / slope_proxy 15.67%
-- FundamentalScore: 42 | TechnicalScore: 40 | RegimeScore: 55 | OverallScore: **43.9**
+- close: 16.69 | RSI14: 50.19 | ATR14%: 7.14%
+- MA20/50/200 gap: 1.20% / -0.51% / -35.00%
+- 5D return: -4.63% | 20D drawdown: -10.80% | vol_ratio: 1.19
+- RS vs SILJ: gap 7.95% / slope_proxy 15.30%
+- FundamentalScore: 42 | TechnicalScore: 55 | RegimeScore: 55 | OverallScore: **49.2**
 - Checks:
   - sector_ok: **False**
   - breadth_ok: **False**
@@ -690,11 +723,11 @@
 
 ### ASM (Avino Silver & Gold)
 - Style: **재무 안정형 소형 은광** | Static rank: 6 | Risk: Medium | Max signal: ENTRY
-- close: 3.87 | RSI14: 44.44 | ATR14%: 5.49%
-- MA20/50/200 gap: -0.65% / -11.60% / -35.69%
-- 5D return: 0.91% | 20D drawdown: -8.41% | vol_ratio: 0.14
-- RS vs SILJ: gap -3.13% / slope_proxy 0.35%
-- FundamentalScore: 60 | TechnicalScore: 15 | RegimeScore: 55 | OverallScore: **43.2**
+- close: 4.00 | RSI14: 48.95 | ATR14%: 5.50%
+- MA20/50/200 gap: 2.64% / -8.57% / -33.45%
+- 5D return: 4.44% | 20D drawdown: -5.21% | vol_ratio: 1.60
+- RS vs SILJ: gap -2.24% / slope_proxy 1.29%
+- FundamentalScore: 60 | TechnicalScore: 30 | RegimeScore: 55 | OverallScore: **48.5**
 - Checks:
   - sector_ok: **False**
   - breadth_ok: **False**

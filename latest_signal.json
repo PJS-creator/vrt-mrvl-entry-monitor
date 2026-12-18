@@ -1,11 +1,14 @@
 {
-  "generated_at_utc": "2026-12-18T15:00:41Z",
+  "generated_at_utc": "2026-12-18T22:35:30Z",
   "as_of": {
     "price_date": "2026-12-18",
-    "run_time_utc": "2026-12-18 15:00:41"
+    "run_time_utc": "2026-12-18 22:35:30"
   },
-  "data_warning": false,
-  "warnings": [],
+  "data_warning": true,
+  "warnings": [
+    "FRED BAMLH0A0HYM2 failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2), using cached values if available.",
+    "FRED BAMLC0A0CM failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM), using cached values if available."
+  ],
   "macro": {
     "BAMLH0A0HYM2": {
       "latest": 3.89,
@@ -18,9 +21,9 @@
       "latest_date": "2026-12-16"
     },
     "DFII10": {
-      "latest": 2.81,
-      "change_4w_bp": -7.0,
-      "latest_date": "2026-12-16"
+      "latest": 2.86,
+      "change_4w_bp": -2.0,
+      "latest_date": "2026-12-17"
     },
     "VIXCLS": {
       "latest": 20.38,
@@ -43,42 +46,42 @@
   },
   "prices": {
     "VRT": {
-      "close": 188.1699,
+      "close": 191.81,
       "latest_date": "2026-12-18"
     },
     "MRVL": {
-      "close": 171.82,
+      "close": 175.2,
       "latest_date": "2026-12-18"
     },
     "SRVR": {
-      "close": 28.18,
+      "close": 28.35,
       "latest_date": "2026-12-18"
     },
     "SMH": {
-      "close": 456.92,
+      "close": 470.61,
       "latest_date": "2026-12-18"
     },
     "NVDA": {
-      "close": 135.8601,
+      "close": 141.22,
       "latest_date": "2026-12-18"
     },
     "AVGO": {
-      "close": 385.64,
+      "close": 391.05,
       "latest_date": "2026-12-18"
     }
   },
   "signals": {
     "VRT": {
-      "ratio": 6.677427,
-      "ma60": 7.454414,
-      "gap": -0.104232,
+      "ratio": 6.765785,
+      "ma60": 7.455887,
+      "gap": -0.092558,
       "entry": true
     },
     "MRVL": {
-      "ratio": 0.37604,
-      "ma60": 0.376144,
-      "gap": -0.000278,
-      "ma60_slope_proxy": -0.022364,
+      "ratio": 0.372283,
+      "ma60": 0.376082,
+      "gap": -0.010101,
+      "ma60_slope_proxy": -0.022427,
       "entry": false
     }
   },

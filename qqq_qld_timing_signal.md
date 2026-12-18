@@ -1,9 +1,9 @@
 # QQQ / QLD Timing Monitor
 
-- 실행시간(UTC): **2026-12-18 15:05:38**
+- 실행시간(UTC): **2026-12-18 22:40:23**
 - 데이터 기준일(일봉): **2026-12-18**
 - 데이터 기준일(주봉): **2026-12-14**
-- VXN 기준일: **2026-12-17** / source: `FRED: VXNCLS`
+- VXN 기준일: **2026-12-18** / source: `Yahoo Finance ^VXN fallback; FRED error=403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=VXNCLS`
 
 ## Verdict
 
@@ -19,27 +19,27 @@
 
 ## Weekly gate: 큰 환경
 
-- QQQ close: 665.54
-- Weekly RSI14: **47.07**
-- 52W MA: 669.68 / gap: **-0.62%**
-- 104W MA gap: **9.86%**
-- 52W MA 13W slope: **3.02%**
-- VXN: **27.11** / 5D change: -7.03
+- QQQ close: 677.90
+- Weekly RSI14: **49.28**
+- 52W MA: 669.92 / gap: **1.19%**
+- 104W MA gap: **11.88%**
+- 52W MA 13W slope: **3.05%**
+- VXN: **23.53** / 5D change: -7.49
 
 ## Daily trigger: 실제 매수 타이밍
 
-- QQQ close: 665.55
-- Daily RSI14: **52.70**
-- 20D gap: **2.75%**
-- 50D gap: **-1.82%**
-- 200D gap: **-3.02%**
-- MACD hist: 3.4732 / change: 1.2795
-- ATR14%: **2.58%**
-- 20D high drawdown: **-0.98%**
+- QQQ close: 677.90
+- Daily RSI14: **56.17**
+- 20D gap: **4.56%**
+- 50D gap: **-0.03%**
+- 200D gap: **-1.23%**
+- MACD hist: 4.2613 / change: 2.0676
+- ATR14%: **2.62%**
+- 20D high drawdown: **0.00%**
 
 ## Checks
 
-- weekly_good: **False**
+- weekly_good: **True**
 - weekly_small: **False**
 - weekly_overheated: **False**
 - weekly_panic: **False**
@@ -51,7 +51,6 @@
 ## Why
 
 - 일봉도 단기 과열 또는 고점 근처라 QLD 추격매수 부적합
-- VXN이 24 초과라 레버리지 비중 확대에는 불리
 
 ## Rule note
 

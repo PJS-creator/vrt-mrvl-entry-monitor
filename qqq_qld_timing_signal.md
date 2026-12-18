@@ -1,7 +1,7 @@
 # QQQ / QLD Timing Monitor
 
-- 실행시간(UTC): **2026-12-17 22:40:27**
-- 데이터 기준일(일봉): **2026-12-17**
+- 실행시간(UTC): **2026-12-18 01:48:58**
+- 데이터 기준일(일봉): **2026-12-16**
 - 데이터 기준일(주봉): **2026-12-14**
 - VXN 기준일: **2026-12-16** / source: `FRED: VXNCLS`
 
@@ -28,14 +28,14 @@
 
 ## Daily trigger: 실제 매수 타이밍
 
-- QQQ close: 667.39
-- Daily RSI14: **53.30**
-- 20D gap: **3.20%**
-- 50D gap: **-1.79%**
-- 200D gap: **-2.71%**
-- MACD hist: 2.1937 / change: 2.2490
-- ATR14%: **2.70%**
-- 20D high drawdown: **-0.71%**
+- QQQ close: 638.94
+- Daily RSI14: **44.12**
+- 20D gap: **-1.14%**
+- 50D gap: **-6.22%**
+- 200D gap: **-6.82%**
+- MACD hist: -0.0554 / change: 0.5158
+- ATR14%: **2.69%**
+- 20D high drawdown: **-4.94%**
 
 ## Checks
 
@@ -45,13 +45,12 @@
 - weekly_panic: **True**
 - daily_a: **False**
 - daily_b: **False**
-- daily_overheated: **True**
+- daily_overheated: **False**
 - rebound_after_panic: **False**
 
 ## Why
 
 - 공포/급락 구간은 QLD 몰빵보다 반등 확인이 우선
-- 일봉도 단기 과열 또는 고점 근처라 QLD 추격매수 부적합
 - VXN이 24 초과라 레버리지 비중 확대에는 불리
 
 ## Rule note

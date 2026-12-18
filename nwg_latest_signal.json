@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-17T22:36:20Z",
+  "generated_at_utc": "2026-12-18T01:44:55Z",
   "as_of": {
-    "price_date": "2026-12-17",
-    "run_time_utc": "2026-12-17 22:36:20"
+    "price_date": "2026-12-16",
+    "run_time_utc": "2026-12-18 01:44:55"
   },
   "data_warning": false,
   "warnings": [],
@@ -68,45 +68,45 @@
   },
   "prices": {
     "NWG.L": {
-      "close": 572.8,
-      "latest_date": "2026-12-17"
+      "close": 557.8,
+      "latest_date": "2026-12-16"
     },
     "^FTSE": {
-      "close": 10596.25,
-      "latest_date": "2026-12-17"
+      "close": 10496.5996,
+      "latest_date": "2026-12-16"
     },
     "LLOY.L": {
-      "close": 90.0,
-      "latest_date": "2026-12-17"
+      "close": 88.22,
+      "latest_date": "2026-12-16"
     },
     "BARC.L": {
-      "close": 397.2,
-      "latest_date": "2026-12-17"
+      "close": 383.0,
+      "latest_date": "2026-12-16"
     },
     "HSBA.L": {
-      "close": 1175.8,
-      "latest_date": "2026-12-17"
+      "close": 1154.6,
+      "latest_date": "2026-12-16"
     }
   },
   "signals": {
     "NWG": {
-      "close": 572.8,
-      "ma50": 606.336,
-      "ma200": 627.916,
-      "gap50": -0.055309,
-      "gap200": -0.087776
+      "close": 557.8,
+      "ma50": 607.676,
+      "ma200": 627.9804,
+      "gap50": -0.082077,
+      "gap200": -0.111756
     },
     "RS_FTSE": {
-      "ratio": 0.054057,
-      "ma60": 0.057691,
-      "gap": -0.062988,
-      "ma60_slope_proxy": -0.003307
+      "ratio": 0.053141,
+      "ma60": 0.057858,
+      "gap": -0.081528,
+      "ma60_slope_proxy": -0.003259
     },
     "RS_PEERS": {
-      "ratio": 1.033313,
-      "ma60": 0.999653,
-      "gap": 0.033672,
-      "ma60_slope_proxy": 0.010348
+      "ratio": 1.029265,
+      "ma60": 0.99902,
+      "gap": 0.030274,
+      "ma60_slope_proxy": 0.01
     }
   },
   "checks": {
@@ -121,6 +121,7 @@
   "fails": [
     "CurveGreen=FALSE",
     "DemandGreen=FALSE (monthly)",
+    "PullbackZone=FALSE",
     "RelativeTurn=FALSE"
   ],
   "verdict": "⏸ No entry today"

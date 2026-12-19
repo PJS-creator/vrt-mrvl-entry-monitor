@@ -1,7 +1,7 @@
 # QQQ / QLD Timing Monitor
 
-- 실행시간(UTC): **2026-12-18 22:40:23**
-- 데이터 기준일(일봉): **2026-12-18**
+- 실행시간(UTC): **2026-12-19 01:43:28**
+- 데이터 기준일(일봉): **2026-12-17**
 - 데이터 기준일(주봉): **2026-12-14**
 - VXN 기준일: **2026-12-18** / source: `Yahoo Finance ^VXN fallback; FRED error=403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=VXNCLS`
 
@@ -28,14 +28,14 @@
 
 ## Daily trigger: 실제 매수 타이밍
 
-- QQQ close: 677.90
-- Daily RSI14: **56.17**
-- 20D gap: **4.56%**
-- 50D gap: **-0.03%**
-- 200D gap: **-1.23%**
-- MACD hist: 4.2613 / change: 2.0676
-- ATR14%: **2.62%**
-- 20D high drawdown: **0.00%**
+- QQQ close: 667.39
+- Daily RSI14: **53.30**
+- 20D gap: **3.20%**
+- 50D gap: **-1.79%**
+- 200D gap: **-2.71%**
+- MACD hist: 2.1937 / change: 2.2490
+- ATR14%: **2.70%**
+- 20D high drawdown: **-0.71%**
 
 ## Checks
 

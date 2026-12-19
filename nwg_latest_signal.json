@@ -1,26 +1,23 @@
 {
-  "generated_at_utc": "2026-12-19T01:39:26Z",
+  "generated_at_utc": "2026-12-19T03:01:27Z",
   "as_of": {
-    "price_date": "2026-12-17",
-    "run_time_utc": "2026-12-19 01:39:26"
+    "price_date": "2026-12-18",
+    "run_time_utc": "2026-12-19 03:01:27"
   },
   "data_warning": true,
   "warnings": [
-    "FRED BAMLH0A0HYM2 failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2), using cached values if available.",
-    "FRED BAMLC0A0CM failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM), using cached values if available.",
-    "FRED VIXCLS failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS), using cached values if available.",
     "FRED NFCI failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI), using cached values if available."
   ],
   "fred": {
     "BAMLH0A0HYM2": {
-      "latest": 3.89,
-      "change_4w": 42.0,
-      "latest_date": "2026-12-16"
+      "latest": 3.71,
+      "change_4w": 19.0,
+      "latest_date": "2026-12-17"
     },
     "BAMLC0A0CM": {
-      "latest": 1.03,
-      "change_4w": 10.0,
-      "latest_date": "2026-12-16"
+      "latest": 0.99,
+      "change_4w": 5.0,
+      "latest_date": "2026-12-17"
     },
     "VIXCLS": {
       "latest": 20.38,
@@ -77,8 +74,8 @@
       "latest_date": "2026-12-17"
     },
     "^FTSE": {
-      "close": 10596.2998,
-      "latest_date": "2026-12-17"
+      "close": 10684.7998,
+      "latest_date": "2026-12-18"
     },
     "LLOY.L": {
       "close": 90.0,

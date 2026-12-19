@@ -1,18 +1,14 @@
 {
-  "generated_at_utc": "2026-12-19T01:40:09Z",
+  "generated_at_utc": "2026-12-19T03:02:12Z",
   "as_of": {
-    "run_time_utc": "2026-12-19 01:40:09"
+    "run_time_utc": "2026-12-19 03:02:12"
   },
   "data_warning": true,
   "warnings": [
-    "FRED DCOILWTICO failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO), using cached values if available.",
     "FRED DCOILBRENTEU failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU), using cached values if available.",
     "FRED DHHNGSP failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DHHNGSP), using cached values if available.",
     "FRED OVXCLS failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=OVXCLS), using cached values if available.",
-    "FRED VIXCLS failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS), using cached values if available.",
     "FRED BAMLH0A0HYM2 failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2), using cached values if available.",
-    "FRED BAMLC0A0CM failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM), using cached values if available.",
-    "FRED DTWEXBGS failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS), using cached values if available.",
     "FRED NFCI failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI), using cached values if available.",
     "FRED VXEWZCLS failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=VXEWZCLS), using cached values if available."
   ],
@@ -54,10 +50,10 @@
       "latest_date": "2026-12-16"
     },
     "BAMLC0A0CM": {
-      "latest": 1.03,
-      "change_5d_pct": 0.084211,
-      "change_4w_bp": 10.0,
-      "latest_date": "2026-12-16"
+      "latest": 0.99,
+      "change_5d_pct": 0.020619,
+      "change_4w_bp": 5.0,
+      "latest_date": "2026-12-17"
     },
     "DTWEXBGS": {
       "latest": 125.1602,
@@ -108,49 +104,49 @@
   },
   "prices": {
     "PBR": {
-      "close": 15.87,
-      "latest_date": "2026-12-17",
-      "volume": 13787501.0
+      "close": 16.13,
+      "latest_date": "2026-12-18",
+      "volume": 13790400.0
     },
     "OXY": {
-      "close": 49.24,
-      "latest_date": "2026-12-17",
-      "volume": 13326294.0
+      "close": 50.14,
+      "latest_date": "2026-12-18",
+      "volume": 14589600.0
     },
     "VG": {
-      "close": 10.66,
-      "latest_date": "2026-12-17",
-      "volume": 21999051.0
+      "close": 11.22,
+      "latest_date": "2026-12-18",
+      "volume": 22006500.0
     },
     "RIG": {
-      "close": 4.67,
-      "latest_date": "2026-12-17",
-      "volume": 90111023.0
+      "close": 4.87,
+      "latest_date": "2026-12-18",
+      "volume": 90113300.0
     },
     "XLE": {
-      "close": 58.69,
-      "latest_date": "2026-12-17",
-      "volume": 50094714.0
+      "close": 60.05,
+      "latest_date": "2026-12-18",
+      "volume": 50187400.0
     },
     "OIH": {
-      "close": 337.7,
-      "latest_date": "2026-12-17",
-      "volume": 273253.0
+      "close": 348.15,
+      "latest_date": "2026-12-18",
+      "volume": 278700.0
     },
     "EWZ": {
-      "close": 29.6,
-      "latest_date": "2026-12-17",
-      "volume": 24357509.0
+      "close": 29.68,
+      "latest_date": "2026-12-18",
+      "volume": 24496600.0
     },
     "LNG": {
-      "close": 305.67,
-      "latest_date": "2026-12-17",
-      "volume": 49220384.0
+      "close": 306.63,
+      "latest_date": "2026-12-18",
+      "volume": 49264200.0
     },
     "SPY": {
-      "close": 719.14,
-      "latest_date": "2026-12-17",
-      "volume": 99914002.0
+      "close": 727.39,
+      "latest_date": "2026-12-18",
+      "volume": 101620700.0
     },
     "BRL=X": {
       "close": 5.6782,
@@ -176,26 +172,26 @@
   "signals": {
     "OXY": {
       "trend": {
-        "close": 49.240002,
-        "ma20": 52.762419,
-        "ma60": 57.004542,
-        "ma200": 56.74603,
-        "gap20": -0.06676,
-        "gap60": -0.136209,
-        "ret5d": -0.063522,
+        "close": 50.139999,
+        "ma20": 52.592767,
+        "ma60": 56.877689,
+        "ma200": 56.735562,
+        "gap20": -0.046637,
+        "gap60": -0.118459,
+        "ret5d": 0.000599,
         "high20": 55.791355,
         "low20": 47.849998
       },
       "ratio": {
-        "ratio": 0.838985,
-        "ma60": 0.893989,
-        "gap": -0.061527,
-        "slope_proxy": -0.02264
+        "ratio": 0.834971,
+        "ma60": 0.89253,
+        "gap": -0.06449,
+        "slope_proxy": -0.023163
       },
       "volume": {
-        "vol": 13326294.0,
-        "ma20": 9047834.7,
-        "ratio": 1.472871
+        "vol": 14589600.0,
+        "ma20": 9111000.0,
+        "ratio": 1.601317
       },
       "checks": {
         "RISK_OK_STRICT": true,
@@ -208,26 +204,26 @@
     },
     "PBR": {
       "trend": {
-        "close": 15.87,
-        "ma20": 15.878651,
-        "ma60": 19.546104,
-        "ma200": 18.596201,
-        "gap20": -0.000545,
-        "gap60": -0.188074,
-        "ret5d": -0.022783,
+        "close": 16.129999,
+        "ma20": 15.890976,
+        "ma60": 19.476272,
+        "ma200": 18.598677,
+        "gap20": 0.015041,
+        "gap60": -0.171813,
+        "ret5d": 0.036632,
         "high20": 16.449024,
         "low20": 15.14
       },
       "ratio": {
-        "ratio": 0.536149,
-        "ma60": 0.577324,
-        "gap": -0.071321,
-        "slope_proxy": -0.004482
+        "ratio": 0.543464,
+        "ma60": 0.576898,
+        "gap": -0.057956,
+        "slope_proxy": -0.005828
       },
       "volume": {
-        "vol": 13787501.0,
-        "ma20": 21465965.05,
-        "ratio": 0.642296
+        "vol": 13790400.0,
+        "ma20": 21466110.0,
+        "ratio": 0.642427
       },
       "checks": {
         "RISK_OK_SOFT": true,
@@ -241,26 +237,26 @@
     },
     "RIG": {
       "trend": {
-        "close": 4.67,
-        "ma20": 4.7805,
-        "ma60": 5.352833,
-        "ma200": 5.771,
-        "gap20": -0.023115,
-        "gap60": -0.127565,
-        "ret5d": -0.027083,
+        "close": 4.87,
+        "ma20": 4.7855,
+        "ma60": 5.3435,
+        "ma200": 5.7647,
+        "gap20": 0.017657,
+        "gap60": -0.088612,
+        "ret5d": 0.089485,
         "high20": 5.21,
         "low20": 4.29
       },
       "ratio": {
-        "ratio": 0.013829,
-        "ma60": 0.014423,
-        "gap": -0.041166,
-        "slope_proxy": -1.1e-05
+        "ratio": 0.013988,
+        "ma60": 0.014426,
+        "gap": -0.030355,
+        "slope_proxy": -7e-06
       },
       "volume": {
-        "vol": 90111023.0,
-        "ma20": 74246536.15,
-        "ratio": 1.213673
+        "vol": 90113300.0,
+        "ma20": 74246650.0,
+        "ratio": 1.213702
       },
       "checks": {
         "RISK_OK_STRICT": true,
@@ -274,26 +270,26 @@
     },
     "VG": {
       "trend": {
-        "close": 10.66,
-        "ma20": 11.609173,
-        "ma60": 12.48836,
-        "ma200": 13.009532,
-        "gap20": -0.081761,
-        "gap60": -0.146405,
-        "ret5d": -0.061347,
+        "close": 11.22,
+        "ma20": 11.565977,
+        "ma60": 12.455698,
+        "ma200": 13.004793,
+        "gap20": -0.029913,
+        "gap60": -0.099207,
+        "ret5d": 0.057538,
         "high20": 12.990465,
         "low20": 10.15
       },
       "ratio": {
-        "ratio": 0.034874,
-        "ma60": 0.042396,
-        "gap": -0.177418,
-        "slope_proxy": -0.004856
+        "ratio": 0.036591,
+        "ma60": 0.042209,
+        "gap": -0.133092,
+        "slope_proxy": -0.004889
       },
       "volume": {
-        "vol": 21999051.0,
-        "ma20": 12732177.55,
-        "ratio": 1.727831
+        "vol": 22006500.0,
+        "ma20": 12732550.0,
+        "ratio": 1.728365
       },
       "checks": {
         "RISK_OK_STRICT": true,

@@ -1,6 +1,6 @@
 {
   "verdict": "🟡 Precious miners watch/add-on candidates: MAKO, AYA, SCZM",
-  "generated_utc": "2026-12-19 03:05:24",
+  "generated_utc": "2026-12-19 15:05:15",
   "regime": {
     "risk_green": true,
     "real_yield_headwind": false,
@@ -53,10 +53,8 @@
         "change_approx_4w": 0.18999999999999995
       },
       "IG_OAS": {
-        "ok": true,
-        "date": "2026-12-17",
-        "latest": 0.99,
-        "change_approx_4w": 0.050000000000000044
+        "ok": false,
+        "error": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM"
       },
       "REAL10Y": {
         "ok": true,
@@ -173,9 +171,9 @@
         "high20": 4.099999904632568,
         "low20": 3.25,
         "drawdown20": -8.536583238382644,
-        "volume": 120615.0,
-        "volume_ma20": 143930.75,
-        "volume_ratio": 0.8380071666409019,
+        "volume": 121500.0,
+        "volume_ma20": 143975.0,
+        "volume_ratio": 0.843896509810731,
         "slope20": 0.08381501695252558,
         "slope60": -0.5039682502138672
       },
@@ -238,9 +236,9 @@
         "high20": 0.6399999856948853,
         "low20": 0.5099999904632568,
         "drawdown20": -14.062496216501952,
-        "volume": 516624.0,
-        "volume_ma20": 439671.2,
-        "volume_ratio": 1.1750235175740416,
+        "volume": 541800.0,
+        "volume_ma20": 440930.0,
+        "volume_ratio": 1.2287664708683919,
         "slope20": -0.08333334989017849,
         "slope60": -0.5454545499327306
       },
@@ -299,14 +297,14 @@
         "gap50": -25.165563347851894,
         "gap200": -39.66414833273198,
         "rsi14": 43.1818064825514,
-        "atr14_pct": 9.829328918460229,
+        "atr14_pct": 9.797723385889258,
         "ret5": 2.7272700672307915,
         "high20": 1.3300000429153442,
         "low20": 1.0800000429153442,
         "drawdown20": -15.0375970849834,
-        "volume": 650934.0,
-        "volume_ma20": 133201.7,
-        "volume_ratio": 4.8868295224460345,
+        "volume": 651000.0,
+        "volume_ma20": 133205.0,
+        "volume_ratio": 4.887203933786269,
         "slope20": -0.12403098554481051,
         "slope60": -0.5551181054320764
       },

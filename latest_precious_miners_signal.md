@@ -1,6 +1,6 @@
 # Precious Miners Daily Entry Monitor (Gold / Silver)
 
-- 실행시간(UTC): **2026-12-19 03:05:24**
+- 실행시간(UTC): **2026-12-19 15:05:15**
 - 데이터 기준일(주가): **2026-12-18**
 
 ## Verdict
@@ -20,7 +20,7 @@
 ### Macro (FRED, if available)
 
 - HY OAS: 3.71 / 4주 변화 0.19 bp-ish / 2026-12-17
-- IG OAS: 0.99 / 4주 변화 0.05 bp-ish / 2026-12-17
+- IG OAS: N/A
 - 10Y Real Yield: 2.86 / 4주 변화 -0.02 bp-ish / 2026-12-17
 - VIX: 20.38 / 4주 변화 -8.06 / 2026-12-17
 - NFCI: N/A
@@ -85,7 +85,7 @@
 - Style: **BC 고품위 M&A 콜옵션** | Static rank: 3 | Risk: Medium | Max signal: WATCH
 - close: 0.55 | RSI14: 41.94 | ATR14%: 7.53%
 - MA20/50/200 gap: -4.72% / -24.15% / -53.94%
-- 5D return: 1.85% | 20D drawdown: -14.06% | vol_ratio: 1.18
+- 5D return: 1.85% | 20D drawdown: -14.06% | vol_ratio: 1.23
 - RS vs GDXJ: gap -23.03% / slope_proxy -15.87%
 - FundamentalScore: 70 | TechnicalScore: 30 | RegimeScore: 55 | OverallScore: **53.0**
 - Checks:
@@ -105,7 +105,7 @@
 
 ### ORV.TO (Orvana Minerals)
 - Style: **고위험 턴어라운드** | Static rank: 4 | Risk: High | Max signal: WATCH
-- close: 1.13 | RSI14: 43.18 | ATR14%: 9.83%
+- close: 1.13 | RSI14: 43.18 | ATR14%: 9.80%
 - MA20/50/200 gap: -5.87% / -25.17% / -39.66%
 - 5D return: 2.73% | 20D drawdown: -15.04% | vol_ratio: 4.89
 - RS vs GDXJ: gap -24.55% / slope_proxy -13.58%

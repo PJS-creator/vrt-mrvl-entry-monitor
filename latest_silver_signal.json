@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-19T03:03:48Z",
+  "generated_at_utc": "2026-12-19T15:03:36Z",
   "as_of": {
     "price_date": "2026-12-18",
-    "run_time_utc": "2026-12-19 03:03:48"
+    "run_time_utc": "2026-12-19 15:03:36"
   },
   "data_warning": true,
   "warnings": [
-    "FRED DFII10 failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10), using cached values if available.",
+    "FRED BAMLC0A0CM failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM), using cached values if available.",
     "FRED NFCI failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI), using cached values if available."
   ],
   "thresholds": {
@@ -92,9 +92,9 @@
       "latest_date": "2026-12-17"
     },
     "DFII10": {
-      "latest": 2.81,
-      "change_4w": -7.0,
-      "latest_date": "2026-12-16"
+      "latest": 2.86,
+      "change_4w": -2.0,
+      "latest_date": "2026-12-17"
     },
     "VIXCLS": {
       "latest": 20.38,
@@ -128,11 +128,11 @@
       "latest_date": "2026-12-18"
     },
     "SI=F": {
-      "close": 43.105,
+      "close": 42.745998,
       "latest_date": "2026-12-18"
     },
     "GC=F": {
-      "close": 3675.100098,
+      "close": 3677.899902,
       "latest_date": "2026-12-18"
     },
     "SILJ": {
@@ -172,40 +172,40 @@
     },
     "metals": {
       "SI": {
-        "close": 43.105,
-        "ma20": 43.220949,
-        "ma50": 49.03796,
-        "ma120": 56.903675,
-        "ma200": 63.791265,
-        "gap20": -0.002683,
-        "gap50": -0.120987,
-        "gap200": -0.324281,
-        "ma50_slope20": -7.81454,
-        "ma200_slope20": -3.896045,
-        "rsi14": 43.067342,
-        "atr14": 1.736945,
-        "atr14_pct": 0.040296,
-        "vol_ratio": 6.607418,
-        "ret1d": -0.005009,
-        "gap_open": 0.01782
+        "close": 42.745998,
+        "ma20": 43.202999,
+        "ma50": 49.03078,
+        "ma120": 56.900683,
+        "ma200": 63.78947,
+        "gap20": -0.010578,
+        "gap50": -0.12818,
+        "gap200": -0.329889,
+        "ma50_slope20": -7.82172,
+        "ma200_slope20": -3.89784,
+        "rsi14": 42.158972,
+        "atr14": 1.728517,
+        "atr14_pct": 0.040437,
+        "vol_ratio": 0.026477,
+        "ret1d": -0.013296,
+        "gap_open": 0.027977
       },
       "GC": {
-        "close": 3675.100098,
-        "ma20": 3689.035022,
-        "ma50": 3893.453999,
-        "ma120": 4124.419163,
-        "ma200": 4311.526997,
-        "gap20": -0.003777,
-        "gap50": -0.056082,
-        "gap200": -0.147611,
-        "ma50_slope20": -235.277983,
-        "ma200_slope20": -140.023998,
-        "rsi14": 43.258447,
-        "atr14": 108.185681,
-        "atr14_pct": 0.029437,
-        "vol_ratio": 0.623634,
-        "ret1d": -0.015932,
-        "gap_open": 0.015771
+        "close": 3677.899902,
+        "ma20": 3689.175012,
+        "ma50": 3893.509995,
+        "ma120": 4124.442495,
+        "ma200": 4311.540996,
+        "gap20": -0.003056,
+        "gap50": -0.055377,
+        "gap200": -0.146964,
+        "ma50_slope20": -235.221987,
+        "ma200_slope20": -140.009999,
+        "rsi14": 43.418027,
+        "atr14": 108.19283,
+        "atr14_pct": 0.029417,
+        "vol_ratio": 0.697866,
+        "ret1d": -0.015182,
+        "gap_open": 0.004579
       }
     }
   },
@@ -274,7 +274,7 @@
       },
       "ma_long": 200,
       "silver_margin": {
-        "SI_close": 43.105,
+        "SI_close": 42.745998,
         "watch_ge": 32.0,
         "entry_ge": 35.0,
         "watch": true,

@@ -1,13 +1,12 @@
 {
-  "generated_at_utc": "2026-12-19T03:00:40Z",
+  "generated_at_utc": "2026-12-19T15:00:33Z",
   "as_of": {
     "price_date": "2026-12-18",
-    "run_time_utc": "2026-12-19 03:00:40"
+    "run_time_utc": "2026-12-19 15:00:33"
   },
   "data_warning": true,
   "warnings": [
     "FRED BAMLC0A0CM failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM), using cached values if available.",
-    "FRED DFII10 failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10), using cached values if available.",
     "FRED NFCI failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI), using cached values if available."
   ],
   "macro": {

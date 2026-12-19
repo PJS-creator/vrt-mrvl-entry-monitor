@@ -15,10 +15,10 @@
 
 # QQQ / QLD Timing Monitor
 
-- 실행시간(UTC): **2026-12-19 03:05:33**
+- 실행시간(UTC): **2026-12-19 15:05:25**
 - 데이터 기준일(일봉): **2026-12-18**
 - 데이터 기준일(주봉): **2026-12-14**
-- VXN 기준일: **2026-12-17** / source: `FRED: VXNCLS`
+- VXN 기준일: **2026-12-18** / source: `Yahoo Finance ^VXN fallback; FRED error=403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=VXNCLS`
 
 ## Verdict
 
@@ -39,7 +39,7 @@
 - 52W MA: 669.92 / gap: **1.19%**
 - 104W MA gap: **11.88%**
 - 52W MA 13W slope: **3.05%**
-- VXN: **27.11** / 5D change: -7.03
+- VXN: **23.53** / 5D change: -7.49
 
 ## Daily trigger: 실제 매수 타이밍
 
@@ -54,7 +54,7 @@
 
 ## Checks
 
-- weekly_good: **False**
+- weekly_good: **True**
 - weekly_small: **False**
 - weekly_overheated: **False**
 - weekly_panic: **False**
@@ -66,7 +66,6 @@
 ## Why
 
 - 일봉도 단기 과열 또는 고점 근처라 QLD 추격매수 부적합
-- VXN이 24 초과라 레버리지 비중 확대에는 불리
 
 ## Rule note
 
@@ -81,13 +80,12 @@
 # Daily Signal Monitor
 
 - 데이터 기준일(주가): **2026-12-18**
-- 실행시간(UTC): **2026-12-19 03:00:40**
+- 실행시간(UTC): **2026-12-19 15:00:33**
 
 ## ⚠️ DATA WARNING
 일부 데이터 수집에 실패하여 최근 사용 가능한 값(캐시 포함)을 사용했습니다.
 
 - FRED BAMLC0A0CM failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM), using cached values if available.
-- FRED DFII10 failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10), using cached values if available.
 - FRED NFCI failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI), using cached values if available.
 
 ## MacroGreen
@@ -123,11 +121,12 @@
 # NatWest Daily Entry Monitor
 
 - 데이터 기준일(주가): **2026-12-18**
-- 실행시간(UTC): **2026-12-19 03:01:27**
+- 실행시간(UTC): **2026-12-19 15:01:18**
 
 ## ⚠️ DATA WARNING
 일부 데이터 수집에 실패하여 최근 사용 가능한 값(캐시 포함)을 사용했습니다.
 
+- FRED BAMLC0A0CM failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM), using cached values if available.
 - FRED NFCI failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI), using cached values if available.
 
 ## Verdict
@@ -147,13 +146,13 @@
 - CURVE_10s5s: 35.5 bp / 4주 변화 1.14 bp
 
 ## NWG Price
-- close: 572.8
-- MA50: 606.336 / gap50: -5.53%
-- MA200: 627.916 / gap200: -8.78%
+- close: 578.8
+- MA50: 605.06 / gap50: -4.34%
+- MA200: 627.9336 / gap200: -7.82%
 
 ## Relative Strength
-- RS vs FTSE gap: -6.30% / slope_proxy: -0.003307
-- RS vs Peers gap: 3.37% / slope_proxy: 0.010348
+- RS vs FTSE gap: -5.81% / slope_proxy: -0.003365
+- RS vs Peers gap: 3.04% / slope_proxy: 0.010316
 
 ## Why not today?
 - CurveGreen=FALSE
@@ -166,23 +165,24 @@
 
 # Energy Daily Signal Monitor
 
-- 실행시간(UTC): **2026-12-19 03:02:12**
+- 실행시간(UTC): **2026-12-19 15:02:00**
 
 ## ⚠️ DATA WARNING
 
+- FRED DCOILWTICO failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO), using cached values if available.
 - FRED DCOILBRENTEU failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU), using cached values if available.
-- FRED DHHNGSP failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DHHNGSP), using cached values if available.
 - FRED OVXCLS failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=OVXCLS), using cached values if available.
-- FRED BAMLH0A0HYM2 failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2), using cached values if available.
+- FRED BAMLC0A0CM failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM), using cached values if available.
+- FRED DTWEXBGS failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS), using cached values if available.
 - FRED NFCI failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI), using cached values if available.
 - FRED VXEWZCLS failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=VXEWZCLS), using cached values if available.
 
 ## Commodity Regime
 
-- WTI ref (CL=F): 81.05 / 5D 4.99%
-- Brent ref (BZ=F): 88.23 / 5D 4.08%
-- Brent Tier: **80-90**
-- Brent-WTI spread: 7.18
+- WTI ref (CL=F): 81.25 / 5D 5.25%
+- Brent ref (BZ=F): 90.02 / 5D 6.19%
+- Brent Tier: **>=90**
+- Brent-WTI spread: 8.77
 - Gas ref (NG=F): 3.57 / 5D -10.07%
 
 ## Gates
@@ -341,12 +341,12 @@
 # Silver Miners Daily Entry Monitor (VZLA / SCZM / HYMC)
 
 - 데이터 기준일(주가): **2026-12-18**
-- 실행시간(UTC): **2026-12-19 03:03:48**
+- 실행시간(UTC): **2026-12-19 15:03:36**
 
 ## ⚠️ DATA WARNING
 일부 데이터 수집에 실패하여 최근 사용 가능한 값(캐시 포함)을 사용했습니다.
 
-- FRED DFII10 failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10), using cached values if available.
+- FRED BAMLC0A0CM failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM), using cached values if available.
 - FRED NFCI failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI), using cached values if available.
 
 ## Verdict
@@ -362,7 +362,7 @@
 ### Macro (FRED)
 - HY OAS 4주 변화: 19.0 bp / latest 3.71
 - IG OAS 4주 변화: 5.0 bp / latest 0.99
-- 10Y Real Yield 4주 변화: -7.0 bp / latest 2.81
+- 10Y Real Yield 4주 변화: -2.0 bp / latest 2.86
 - VIX: 20.38
 - NFCI: -0.433
 
@@ -391,7 +391,7 @@
 - close: 8.52 | RSI14: 58.570899 | ATR14%: 7.11%
 - MA20 gap: 8.48% | MA50 gap: 11.08% | MA200 gap: 5.86%
 - vol_ratio(Volume/Vol20): 2.280698 | gap_open: 2.44%
-- SilverMarginGate: SI=43.105 / watch>=32.0:True / entry>=35.0:True
+- SilverMarginGate: SI=42.745998 / watch>=32.0:True / entry>=35.0:True
 - RS vs SILJ gap: 20.07% / slope_proxy: 0.020391
 - Checks:
   - trend_ok: **False**
@@ -432,7 +432,7 @@
 
 # Precious Miners Daily Entry Monitor (Gold / Silver)
 
-- 실행시간(UTC): **2026-12-19 03:05:24**
+- 실행시간(UTC): **2026-12-19 15:05:15**
 - 데이터 기준일(주가): **2026-12-18**
 
 ## Verdict
@@ -452,7 +452,7 @@
 ### Macro (FRED, if available)
 
 - HY OAS: 3.71 / 4주 변화 0.19 bp-ish / 2026-12-17
-- IG OAS: 0.99 / 4주 변화 0.05 bp-ish / 2026-12-17
+- IG OAS: N/A
 - 10Y Real Yield: 2.86 / 4주 변화 -0.02 bp-ish / 2026-12-17
 - VIX: 20.38 / 4주 변화 -8.06 / 2026-12-17
 - NFCI: N/A
@@ -517,7 +517,7 @@
 - Style: **BC 고품위 M&A 콜옵션** | Static rank: 3 | Risk: Medium | Max signal: WATCH
 - close: 0.55 | RSI14: 41.94 | ATR14%: 7.53%
 - MA20/50/200 gap: -4.72% / -24.15% / -53.94%
-- 5D return: 1.85% | 20D drawdown: -14.06% | vol_ratio: 1.18
+- 5D return: 1.85% | 20D drawdown: -14.06% | vol_ratio: 1.23
 - RS vs GDXJ: gap -23.03% / slope_proxy -15.87%
 - FundamentalScore: 70 | TechnicalScore: 30 | RegimeScore: 55 | OverallScore: **53.0**
 - Checks:
@@ -537,7 +537,7 @@
 
 ### ORV.TO (Orvana Minerals)
 - Style: **고위험 턴어라운드** | Static rank: 4 | Risk: High | Max signal: WATCH
-- close: 1.13 | RSI14: 43.18 | ATR14%: 9.83%
+- close: 1.13 | RSI14: 43.18 | ATR14%: 9.80%
 - MA20/50/200 gap: -5.87% / -25.17% / -39.66%
 - 5D return: 2.73% | 20D drawdown: -15.04% | vol_ratio: 4.89
 - RS vs GDXJ: gap -24.55% / slope_proxy -13.58%

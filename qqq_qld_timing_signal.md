@@ -1,6 +1,6 @@
 # QQQ / QLD Timing Monitor
 
-- 실행시간(UTC): **2026-12-20 15:05:42**
+- 실행시간(UTC): **2026-12-20 22:40:23**
 - 데이터 기준일(일봉): **2026-12-18**
 - 데이터 기준일(주봉): **2026-12-14**
 - VXN 기준일: **2026-12-18** / source: `Yahoo Finance ^VXN fallback; FRED error=403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=VXNCLS`

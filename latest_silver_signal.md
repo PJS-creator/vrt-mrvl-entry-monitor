@@ -1,13 +1,15 @@
 # Silver Miners Daily Entry Monitor (VZLA / SCZM / HYMC)
 
 - 데이터 기준일(주가): **2026-12-18**
-- 실행시간(UTC): **2026-12-20 03:03:37**
+- 실행시간(UTC): **2026-12-20 15:03:51**
 
 ## ⚠️ DATA WARNING
 일부 데이터 수집에 실패하여 최근 사용 가능한 값(캐시 포함)을 사용했습니다.
 
+- FRED BAMLH0A0HYM2 failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2), using cached values if available.
 - FRED BAMLC0A0CM failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM), using cached values if available.
 - FRED DFII10 failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10), using cached values if available.
+- FRED VIXCLS failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS), using cached values if available.
 - FRED NFCI failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI), using cached values if available.
 
 ## Verdict
@@ -52,7 +54,7 @@
 - close: 8.52 | RSI14: 58.570899 | ATR14%: 7.11%
 - MA20 gap: 8.48% | MA50 gap: 11.08% | MA200 gap: 5.86%
 - vol_ratio(Volume/Vol20): 2.280698 | gap_open: 2.44%
-- SilverMarginGate: SI=42.745998 / watch>=32.0:True / entry>=35.0:True
+- SilverMarginGate: SI=43.139 / watch>=32.0:True / entry>=35.0:True
 - RS vs SILJ gap: 20.07% / slope_proxy: 0.020391
 - Checks:
   - trend_ok: **False**

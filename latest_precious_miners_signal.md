@@ -1,6 +1,6 @@
 # Precious Miners Daily Entry Monitor (Gold / Silver)
 
-- 실행시간(UTC): **2026-12-20 03:05:12**
+- 실행시간(UTC): **2026-12-20 15:05:32**
 - 데이터 기준일(주가): **2026-12-18**
 
 ## Verdict
@@ -19,11 +19,11 @@
 
 ### Macro (FRED, if available)
 
-- HY OAS: 3.71 / 4주 변화 0.19 bp-ish / 2026-12-17
+- HY OAS: N/A
 - IG OAS: N/A
 - 10Y Real Yield: N/A
-- VIX: 20.38 / 4주 변화 -8.06 / 2026-12-17
-- NFCI: -0.43 / 4주 변화 0.10 / 2026-12-11
+- VIX: N/A
+- NFCI: N/A
 
 ### Leadership ratios
 

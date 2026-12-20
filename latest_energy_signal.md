@@ -1,22 +1,24 @@
 # Energy Daily Signal Monitor
 
-- 실행시간(UTC): **2026-12-20 03:02:02**
+- 실행시간(UTC): **2026-12-20 15:02:17**
 
 ## ⚠️ DATA WARNING
 
 - FRED DCOILWTICO failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO), using cached values if available.
+- FRED DCOILBRENTEU failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU), using cached values if available.
 - FRED DHHNGSP failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DHHNGSP), using cached values if available.
 - FRED OVXCLS failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=OVXCLS), using cached values if available.
+- FRED VIXCLS failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS), using cached values if available.
+- FRED BAMLH0A0HYM2 failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2), using cached values if available.
 - FRED BAMLC0A0CM failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM), using cached values if available.
-- FRED NFCI failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI), using cached values if available.
 - FRED VXEWZCLS failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=VXEWZCLS), using cached values if available.
 
 ## Commodity Regime
 
-- WTI ref (CL=F): 81.25 / 5D 5.25%
-- Brent ref (BZ=F): 90.02 / 5D 6.19%
-- Brent Tier: **>=90**
-- Brent-WTI spread: 8.77
+- WTI ref (CL=F): 80.69 / 5D 4.52%
+- Brent ref (BZ=F): 87.80 / 5D 3.57%
+- Brent Tier: **80-90**
+- Brent-WTI spread: 7.11
 - Gas ref (NG=F): 3.57 / 5D -10.07%
 
 ## Gates

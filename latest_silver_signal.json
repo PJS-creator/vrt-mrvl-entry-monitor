@@ -1,13 +1,15 @@
 {
-  "generated_at_utc": "2026-12-20T03:03:37Z",
+  "generated_at_utc": "2026-12-20T15:03:51Z",
   "as_of": {
     "price_date": "2026-12-18",
-    "run_time_utc": "2026-12-20 03:03:37"
+    "run_time_utc": "2026-12-20 15:03:51"
   },
   "data_warning": true,
   "warnings": [
+    "FRED BAMLH0A0HYM2 failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2), using cached values if available.",
     "FRED BAMLC0A0CM failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM), using cached values if available.",
     "FRED DFII10 failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10), using cached values if available.",
+    "FRED VIXCLS failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS), using cached values if available.",
     "FRED NFCI failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI), using cached values if available."
   ],
   "thresholds": {
@@ -129,7 +131,7 @@
       "latest_date": "2026-12-18"
     },
     "SI=F": {
-      "close": 42.745998,
+      "close": 43.139,
       "latest_date": "2026-12-18"
     },
     "GC=F": {
@@ -173,22 +175,22 @@
     },
     "metals": {
       "SI": {
-        "close": 42.745998,
-        "ma20": 43.202999,
-        "ma50": 49.03078,
-        "ma120": 56.900683,
-        "ma200": 63.78947,
-        "gap20": -0.010578,
-        "gap50": -0.12818,
-        "gap200": -0.329889,
-        "ma50_slope20": -7.82172,
-        "ma200_slope20": -3.89784,
-        "rsi14": 42.158972,
-        "atr14": 1.728517,
-        "atr14_pct": 0.040437,
-        "vol_ratio": 0.026477,
-        "ret1d": -0.013296,
-        "gap_open": 0.027977
+        "close": 43.139,
+        "ma20": 43.222649,
+        "ma50": 49.03864,
+        "ma120": 56.903958,
+        "ma200": 63.791435,
+        "gap20": -0.001935,
+        "gap50": -0.120306,
+        "gap200": -0.323749,
+        "ma50_slope20": -7.81386,
+        "ma200_slope20": -3.895875,
+        "rsi14": 43.155405,
+        "atr14": 1.736945,
+        "atr14_pct": 0.040264,
+        "vol_ratio": 6.607418,
+        "ret1d": -0.004224,
+        "gap_open": 0.006071
       },
       "GC": {
         "close": 3677.899902,
@@ -204,7 +206,7 @@
         "rsi14": 43.418027,
         "atr14": 108.19283,
         "atr14_pct": 0.029417,
-        "vol_ratio": 0.697866,
+        "vol_ratio": 0.623664,
         "ret1d": -0.015182,
         "gap_open": 0.004579
       }
@@ -275,7 +277,7 @@
       },
       "ma_long": 200,
       "silver_margin": {
-        "SI_close": 42.745998,
+        "SI_close": 43.139,
         "watch_ge": 32.0,
         "entry_ge": 35.0,
         "watch": true,

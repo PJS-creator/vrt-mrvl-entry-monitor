@@ -1,6 +1,6 @@
 {
   "verdict": "🟡 Precious miners watch/add-on candidates: MAKO, AYA, SCZM",
-  "generated_utc": "2026-12-20 01:29:11",
+  "generated_utc": "2026-12-20 03:05:12",
   "regime": {
     "risk_green": true,
     "real_yield_headwind": false,
@@ -61,12 +61,16 @@
         "error": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10"
       },
       "VIX": {
-        "ok": false,
-        "error": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS"
+        "ok": true,
+        "date": "2026-12-17",
+        "latest": 20.38,
+        "change_approx_4w": -8.060000000000002
       },
       "NFCI": {
-        "ok": false,
-        "error": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI"
+        "ok": true,
+        "date": "2026-12-11",
+        "latest": -0.433,
+        "change_approx_4w": 0.09900000000000003
       }
     }
   },

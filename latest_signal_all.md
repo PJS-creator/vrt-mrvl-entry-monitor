@@ -15,7 +15,7 @@
 
 # QQQ / QLD Timing Monitor
 
-- 실행시간(UTC): **2026-12-19 22:40:19**
+- 실행시간(UTC): **2026-12-20 01:29:20**
 - 데이터 기준일(일봉): **2026-12-18**
 - 데이터 기준일(주봉): **2026-12-14**
 - VXN 기준일: **2026-12-18** / source: `Yahoo Finance ^VXN fallback; FRED error=403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=VXNCLS`
@@ -80,13 +80,16 @@
 # Daily Signal Monitor
 
 - 데이터 기준일(주가): **2026-12-18**
-- 실행시간(UTC): **2026-12-19 22:35:28**
+- 실행시간(UTC): **2026-12-20 01:24:35**
 
 ## ⚠️ DATA WARNING
 일부 데이터 수집에 실패하여 최근 사용 가능한 값(캐시 포함)을 사용했습니다.
 
+- FRED BAMLH0A0HYM2 failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2), using cached values if available.
 - FRED BAMLC0A0CM failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM), using cached values if available.
 - FRED DFII10 failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10), using cached values if available.
+- FRED VIXCLS failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS), using cached values if available.
+- FRED NFCI failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI), using cached values if available.
 
 ## MacroGreen
 - **MacroGreen**: **True**
@@ -121,12 +124,15 @@
 # NatWest Daily Entry Monitor
 
 - 데이터 기준일(주가): **2026-12-18**
-- 실행시간(UTC): **2026-12-19 22:36:18**
+- 실행시간(UTC): **2026-12-20 01:25:19**
 
 ## ⚠️ DATA WARNING
 일부 데이터 수집에 실패하여 최근 사용 가능한 값(캐시 포함)을 사용했습니다.
 
+- FRED BAMLH0A0HYM2 failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2), using cached values if available.
 - FRED BAMLC0A0CM failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM), using cached values if available.
+- FRED VIXCLS failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS), using cached values if available.
+- FRED NFCI failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI), using cached values if available.
 
 ## Verdict
 ⏸ No entry today
@@ -164,13 +170,19 @@
 
 # Energy Daily Signal Monitor
 
-- 실행시간(UTC): **2026-12-19 22:36:57**
+- 실행시간(UTC): **2026-12-20 01:26:03**
 
 ## ⚠️ DATA WARNING
 
+- FRED DCOILWTICO failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO), using cached values if available.
+- FRED DCOILBRENTEU failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU), using cached values if available.
 - FRED DHHNGSP failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DHHNGSP), using cached values if available.
 - FRED OVXCLS failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=OVXCLS), using cached values if available.
+- FRED VIXCLS failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS), using cached values if available.
+- FRED BAMLH0A0HYM2 failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2), using cached values if available.
+- FRED BAMLC0A0CM failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM), using cached values if available.
 - FRED DTWEXBGS failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS), using cached values if available.
+- FRED NFCI failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI), using cached values if available.
 - FRED VXEWZCLS failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=VXEWZCLS), using cached values if available.
 
 ## Commodity Regime
@@ -337,12 +349,16 @@
 # Silver Miners Daily Entry Monitor (VZLA / SCZM / HYMC)
 
 - 데이터 기준일(주가): **2026-12-18**
-- 실행시간(UTC): **2026-12-19 22:38:31**
+- 실행시간(UTC): **2026-12-20 01:27:33**
 
 ## ⚠️ DATA WARNING
 일부 데이터 수집에 실패하여 최근 사용 가능한 값(캐시 포함)을 사용했습니다.
 
 - FRED BAMLH0A0HYM2 failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2), using cached values if available.
+- FRED BAMLC0A0CM failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM), using cached values if available.
+- FRED DFII10 failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10), using cached values if available.
+- FRED VIXCLS failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS), using cached values if available.
+- FRED NFCI failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI), using cached values if available.
 
 ## Verdict
 ⏸ No entry today
@@ -427,7 +443,7 @@
 
 # Precious Miners Daily Entry Monitor (Gold / Silver)
 
-- 실행시간(UTC): **2026-12-19 22:40:07**
+- 실행시간(UTC): **2026-12-20 01:29:11**
 - 데이터 기준일(주가): **2026-12-18**
 
 ## Verdict
@@ -448,9 +464,9 @@
 
 - HY OAS: 3.71 / 4주 변화 0.19 bp-ish / 2026-12-17
 - IG OAS: N/A
-- 10Y Real Yield: 2.86 / 4주 변화 -0.02 bp-ish / 2026-12-17
-- VIX: 20.38 / 4주 변화 -8.06 / 2026-12-17
-- NFCI: -0.43 / 4주 변화 0.10 / 2026-12-11
+- 10Y Real Yield: N/A
+- VIX: N/A
+- NFCI: N/A
 
 ### Leadership ratios
 

@@ -1,12 +1,11 @@
 {
-  "generated_at_utc": "2026-12-21T03:01:20Z",
+  "generated_at_utc": "2026-12-21T15:01:40Z",
   "as_of": {
-    "price_date": "2026-12-18",
-    "run_time_utc": "2026-12-21 03:01:20"
+    "price_date": "2026-12-21",
+    "run_time_utc": "2026-12-21 15:01:40"
   },
   "data_warning": true,
   "warnings": [
-    "FRED BAMLH0A0HYM2 failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2), using cached values if available.",
     "FRED BAMLC0A0CM failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM), using cached values if available.",
     "FRED NFCI failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI), using cached values if available."
   ],
@@ -22,9 +21,9 @@
       "latest_date": "2026-12-17"
     },
     "VIXCLS": {
-      "latest": 20.38,
-      "change_4w": -8.06,
-      "latest_date": "2026-12-17"
+      "latest": 17.39,
+      "change_4w": -18.5,
+      "latest_date": "2026-12-18"
     },
     "NFCI": {
       "latest": -0.433,
@@ -36,22 +35,22 @@
     "IUDBEDR": {
       "latest": 4.0,
       "change_4w": 0.0,
-      "latest_date": "2026-12-17"
+      "latest_date": "2026-12-18"
     },
     "IUDSOIA": {
-      "latest": 3.9867,
-      "change_4w": 0.27,
-      "latest_date": "2026-12-16"
+      "latest": 3.9875,
+      "change_4w": 0.34,
+      "latest_date": "2026-12-17"
     },
     "IUDMNPY": {
-      "latest": 4.9287,
-      "change_4w": -33.93,
-      "latest_date": "2026-12-16"
+      "latest": 5.0,
+      "change_4w": -28.85,
+      "latest_date": "2026-12-17"
     },
     "IUDSNPY": {
-      "latest": 4.5737,
-      "change_4w": -35.07,
-      "latest_date": "2026-12-16"
+      "latest": 4.6351,
+      "change_4w": -30.56,
+      "latest_date": "2026-12-17"
     },
     "LPMVTVX": {
       "latest": 54419.0,
@@ -65,52 +64,52 @@
     }
   },
   "derived": {
-    "TERM_SPREAD_10Y_POLICY_bp": 92.87,
-    "TERM_SPREAD_10Y_POLICY_4w_change_bp": -33.93,
-    "CURVE_10s5s_bp": 35.5,
-    "CURVE_10s5s_4w_change_bp": 1.14
+    "TERM_SPREAD_10Y_POLICY_bp": 100.0,
+    "TERM_SPREAD_10Y_POLICY_4w_change_bp": -28.85,
+    "CURVE_10s5s_bp": 36.49,
+    "CURVE_10s5s_4w_change_bp": 1.71
   },
   "prices": {
     "NWG.L": {
-      "close": 578.8,
-      "latest_date": "2026-12-18"
+      "close": 578.6,
+      "latest_date": "2026-12-21"
     },
     "^FTSE": {
-      "close": 10684.7998,
-      "latest_date": "2026-12-18"
+      "close": 10697.1602,
+      "latest_date": "2026-12-21"
     },
     "LLOY.L": {
-      "close": 91.82,
-      "latest_date": "2026-12-18"
+      "close": 91.78,
+      "latest_date": "2026-12-21"
     },
     "BARC.L": {
-      "close": 401.0,
-      "latest_date": "2026-12-18"
+      "close": 402.15,
+      "latest_date": "2026-12-21"
     },
     "HSBA.L": {
-      "close": 1192.0,
-      "latest_date": "2026-12-18"
+      "close": 1189.0,
+      "latest_date": "2026-12-21"
     }
   },
   "signals": {
     "NWG": {
-      "close": 578.8,
-      "ma50": 605.06,
-      "ma200": 627.9336,
-      "gap50": -0.043401,
-      "gap200": -0.078247
+      "close": 578.6,
+      "ma50": 603.56,
+      "ma200": 627.9493,
+      "gap50": -0.041355,
+      "gap200": -0.078588
     },
     "RS_FTSE": {
-      "ratio": 0.05417,
-      "ma60": 0.057511,
-      "gap": -0.058093,
-      "ma60_slope_proxy": -0.003365
+      "ratio": 0.054089,
+      "ma60": 0.057337,
+      "gap": -0.056639,
+      "ma60_slope_proxy": -0.003434
     },
     "RS_PEERS": {
-      "ratio": 1.030615,
-      "ma60": 1.000176,
-      "gap": 0.030434,
-      "ma60_slope_proxy": 0.010316
+      "ratio": 1.031415,
+      "ma60": 1.000833,
+      "gap": 0.030556,
+      "ma60_slope_proxy": 0.010304
     }
   },
   "checks": {

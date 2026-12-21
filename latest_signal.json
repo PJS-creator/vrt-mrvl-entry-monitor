@@ -1,14 +1,12 @@
 {
-  "generated_at_utc": "2026-12-21T03:00:37Z",
+  "generated_at_utc": "2026-12-21T15:00:52Z",
   "as_of": {
-    "price_date": "2026-12-18",
-    "run_time_utc": "2026-12-21 03:00:37"
+    "price_date": "2026-12-21",
+    "run_time_utc": "2026-12-21 15:00:52"
   },
   "data_warning": true,
   "warnings": [
-    "FRED BAMLH0A0HYM2 failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2), using cached values if available.",
     "FRED BAMLC0A0CM failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM), using cached values if available.",
-    "FRED DFII10 failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10), using cached values if available.",
     "FRED NFCI failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI), using cached values if available."
   ],
   "macro": {
@@ -28,9 +26,9 @@
       "latest_date": "2026-12-17"
     },
     "VIXCLS": {
-      "latest": 20.38,
-      "change_4w_bp": -806.0,
-      "latest_date": "2026-12-17"
+      "latest": 17.39,
+      "change_4w_bp": -1850.0,
+      "latest_date": "2026-12-18"
     },
     "NFCI": {
       "latest": -0.433,
@@ -48,42 +46,42 @@
   },
   "prices": {
     "VRT": {
-      "close": 191.81,
-      "latest_date": "2026-12-18"
+      "close": 194.99,
+      "latest_date": "2026-12-21"
     },
     "MRVL": {
-      "close": 175.2,
-      "latest_date": "2026-12-18"
+      "close": 170.9352,
+      "latest_date": "2026-12-21"
     },
     "SRVR": {
-      "close": 28.35,
-      "latest_date": "2026-12-18"
+      "close": 28.53,
+      "latest_date": "2026-12-21"
     },
     "SMH": {
-      "close": 470.61,
-      "latest_date": "2026-12-18"
+      "close": 459.6413,
+      "latest_date": "2026-12-21"
     },
     "NVDA": {
-      "close": 141.22,
-      "latest_date": "2026-12-18"
+      "close": 141.305,
+      "latest_date": "2026-12-21"
     },
     "AVGO": {
-      "close": 391.05,
-      "latest_date": "2026-12-18"
+      "close": 393.75,
+      "latest_date": "2026-12-21"
     }
   },
   "signals": {
     "VRT": {
-      "ratio": 6.765785,
-      "ma60": 7.455887,
-      "gap": -0.092558,
+      "ratio": 6.83456,
+      "ma60": 7.424296,
+      "gap": -0.079433,
       "entry": true
     },
     "MRVL": {
-      "ratio": 0.372283,
-      "ma60": 0.376082,
-      "gap": -0.010101,
-      "ma60_slope_proxy": -0.022427,
+      "ratio": 0.371888,
+      "ma60": 0.375084,
+      "gap": -0.00852,
+      "ma60_slope_proxy": -0.021498,
       "entry": false
     }
   },

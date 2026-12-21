@@ -1,13 +1,7 @@
 # NatWest Daily Entry Monitor
 
 - 데이터 기준일(주가): **2026-12-21**
-- 실행시간(UTC): **2026-12-21 15:01:40**
-
-## ⚠️ DATA WARNING
-일부 데이터 수집에 실패하여 최근 사용 가능한 값(캐시 포함)을 사용했습니다.
-
-- FRED BAMLC0A0CM failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM), using cached values if available.
-- FRED NFCI failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI), using cached values if available.
+- 실행시간(UTC): **2026-12-21 22:35:32**
 
 ## Verdict
 ⏸ No entry today
@@ -26,13 +20,13 @@
 - CURVE_10s5s: 36.49 bp / 4주 변화 1.71 bp
 
 ## NWG Price
-- close: 578.6
-- MA50: 603.56 / gap50: -4.14%
-- MA200: 627.9493 / gap200: -7.86%
+- close: 585.6
+- MA50: 603.7 / gap50: -3.00%
+- MA200: 627.9843 / gap200: -6.75%
 
 ## Relative Strength
-- RS vs FTSE gap: -5.66% / slope_proxy: -0.003434
-- RS vs Peers gap: 3.06% / slope_proxy: 0.010304
+- RS vs FTSE gap: -5.03% / slope_proxy: -0.003428
+- RS vs Peers gap: 3.64% / slope_proxy: 0.010404
 
 ## Why not today?
 - CurveGreen=FALSE

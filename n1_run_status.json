@@ -1,8 +1,8 @@
 {
-  "attempted_at": "2026-12-21T15:05:48.039905+00:00",
+  "attempted_at": "2026-12-21T22:36:04.846064+00:00",
   "status": "BLOCKED",
   "data_missing": true,
-  "reason": "HTTPError",
+  "reason": "UNPROCESSED_SESSIONS_REQUIRE_EXPLICIT_RECOVERY",
   "execution_target": null,
   "checkpoint_preserved": true,
   "previous_signal_date": "2026-12-17",

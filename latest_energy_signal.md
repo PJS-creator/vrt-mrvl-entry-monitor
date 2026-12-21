@@ -1,21 +1,14 @@
 # Energy Daily Signal Monitor
 
-- 실행시간(UTC): **2026-12-21 15:02:21**
-
-## ⚠️ DATA WARNING
-
-- FRED OVXCLS failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=OVXCLS), using cached values if available.
-- FRED BAMLC0A0CM failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM), using cached values if available.
-- FRED NFCI failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI), using cached values if available.
-- FRED VXEWZCLS failed (403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=VXEWZCLS), using cached values if available.
+- 실행시간(UTC): **2026-12-21 22:35:39**
 
 ## Commodity Regime
 
-- WTI ref (CL=F): 81.58 / 5D 5.24%
-- Brent ref (BZ=F): 88.53 / 5D 4.42%
+- WTI ref (CL=F): 81.81 / 5D 5.53%
+- Brent ref (BZ=F): 88.73 / 5D 4.66%
 - Brent Tier: **80-90**
-- Brent-WTI spread: 6.95
-- Gas ref (NG=F): 3.48 / 5D -11.65%
+- Brent-WTI spread: 6.92
+- Gas ref (NG=F): 3.48 / 5D -11.55%
 
 ## Gates
 
@@ -33,24 +26,24 @@
 
 ### Trend
 
-- close: 50.58
-- MA20 / MA60 / MA200: 52.44 / 56.78 / 56.72
-- gap20 / gap60: -3.55% / -10.92%
-- 5D return: 2.95%
+- close: 50.98
+- MA20 / MA60 / MA200: 52.46 / 56.78 / 56.72
+- gap20 / gap60: -2.82% / -10.22%
+- 5D return: 3.77%
 - 20D high/low: 55.79 / 47.85
 
 ### Relative Strength
 
-- ratio: 0.839745
-- ratio_MA60: 0.891329
-- ratio_gap: -5.79%
-- ratio_slope_proxy(20d): -0.023361
+- ratio: 0.841949
+- ratio_MA60: 0.891366
+- ratio_gap: -5.54%
+- ratio_slope_proxy(20d): -0.023325
 
 ### Volume (if available)
 
-- volume: 668558.00
-- volume_MA20: 8666972.90
-- volume_ratio: 0.08
+- volume: 7533162.00
+- volume_MA20: 9010203.10
+- volume_ratio: 0.84
 
 ### Checks
 
@@ -66,24 +59,24 @@
 
 ### Trend
 
-- close: 16.17
-- MA20 / MA60 / MA200: 15.92 / 19.41 / 18.60
-- gap20 / gap60: 1.59% / -16.71%
-- 5D return: 4.87%
+- close: 16.41
+- MA20 / MA60 / MA200: 15.93 / 19.42 / 18.60
+- gap20 / gap60: 3.01% / -15.49%
+- 5D return: 6.42%
 - 20D high/low: 16.45 / 15.14
 
 ### Relative Strength
 
-- ratio: 0.542480
-- ratio_MA60: 0.576647
-- ratio_gap: -5.93%
-- ratio_slope_proxy(20d): -0.006930
+- ratio: 0.544640
+- ratio_MA60: 0.576683
+- ratio_gap: -5.56%
+- ratio_slope_proxy(20d): -0.006894
 
 ### Volume (if available)
 
-- volume: 1842143.00
-- volume_MA20: 20411192.15
-- volume_ratio: 0.09
+- volume: 13802937.00
+- volume_MA20: 21009231.85
+- volume_ratio: 0.66
 
 ### Checks
 
@@ -100,24 +93,24 @@
 
 ### Trend
 
-- close: 4.94
+- close: 4.93
 - MA20 / MA60 / MA200: 4.80 / 5.34 / 5.76
-- gap20 / gap60: 2.92% / -7.41%
-- 5D return: 15.16%
+- gap20 / gap60: 2.71% / -7.61%
+- 5D return: 14.92%
 - 20D high/low: 5.21 / 4.29
 
 ### Relative Strength
 
-- ratio: 0.014321
-- ratio_MA60: 0.014437
-- ratio_gap: -0.80%
-- ratio_slope_proxy(20d): 0.000000
+- ratio: 0.014282
+- ratio_MA60: 0.014436
+- ratio_gap: -1.07%
+- ratio_slope_proxy(20d): -0.000000
 
 ### Volume (if available)
 
-- volume: 3152957.00
-- volume_MA20: 72181642.85
-- volume_ratio: 0.04
+- volume: 39819091.00
+- volume_MA20: 74014949.55
+- volume_ratio: 0.54
 
 ### Checks
 
@@ -126,7 +119,7 @@
 - OIH_TREND_UP: **False**
 - RIG_BREAKOUT: **False**
 - RIG_VOLUME_CONFIRM: **False**
-- RIG_RELATIVE_OK: **True**
+- RIG_RELATIVE_OK: **False**
 
 ## VG
 
@@ -134,29 +127,29 @@
 
 ### Trend
 
-- close: 11.21
+- close: 11.17
 - MA20 / MA60 / MA200: 11.53 / 12.43 / 13.00
-- gap20 / gap60: -2.74% / -9.80%
-- 5D return: 6.91%
+- gap20 / gap60: -3.12% / -10.15%
+- 5D return: 6.48%
 - 20D high/low: 12.99 / 10.15
 
 ### Relative Strength
 
-- ratio: 0.035946
-- ratio_MA60: 0.042026
-- ratio_gap: -14.47%
-- ratio_slope_proxy(20d): -0.004889
+- ratio: 0.035429
+- ratio_MA60: 0.042017
+- ratio_gap: -15.68%
+- ratio_slope_proxy(20d): -0.004898
 
 ### Volume (if available)
 
-- volume: 844068.00
-- volume_MA20: 12247868.40
-- volume_ratio: 0.07
+- volume: 16086416.00
+- volume_MA20: 13009985.80
+- volume_ratio: 1.24
 
 ### Checks
 
 - RISK_OK_STRICT: **True**
-- LNG_PEER_TREND_UP: **False**
+- LNG_PEER_TREND_UP: **True**
 - VG_TREND_UP: **False**
 - VG_RELATIVE_TURN_UP: **False**
 - VG_NOT_EXTENDED: **True**

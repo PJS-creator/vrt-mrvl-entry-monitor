@@ -1,21 +1,21 @@
 {
-  "generated_at_utc": "2026-12-22T15:00:47Z",
+  "generated_at_utc": "2026-12-22T22:35:52Z",
   "as_of": {
     "price_date": "2026-12-22",
-    "run_time_utc": "2026-12-22 15:00:47"
+    "run_time_utc": "2026-12-22 22:35:52"
   },
   "data_warning": false,
   "warnings": [],
   "fred": {
     "BAMLH0A0HYM2": {
-      "latest": 3.65,
-      "change_4w": -11.0,
-      "latest_date": "2026-12-18"
+      "latest": 3.57,
+      "change_4w": -6.0,
+      "latest_date": "2026-12-21"
     },
     "BAMLC0A0CM": {
-      "latest": 0.97,
+      "latest": 0.96,
       "change_4w": -1.0,
-      "latest_date": "2026-12-18"
+      "latest_date": "2026-12-21"
     },
     "VIXCLS": {
       "latest": 17.0,
@@ -68,45 +68,45 @@
   },
   "prices": {
     "NWG.L": {
-      "close": 589.2,
+      "close": 589.8,
       "latest_date": "2026-12-22"
     },
     "^FTSE": {
-      "close": 10795.1504,
+      "close": 10802.3203,
       "latest_date": "2026-12-22"
     },
     "LLOY.L": {
-      "close": 92.96,
+      "close": 92.98,
       "latest_date": "2026-12-22"
     },
     "BARC.L": {
-      "close": 403.3,
+      "close": 403.45,
       "latest_date": "2026-12-22"
     },
     "HSBA.L": {
-      "close": 1198.6,
+      "close": 1201.0,
       "latest_date": "2026-12-22"
     }
   },
   "signals": {
     "NWG": {
-      "close": 589.2,
-      "ma50": 602.14,
-      "ma200": 627.9789,
-      "gap50": -0.02149,
-      "gap200": -0.061752
+      "close": 589.8,
+      "ma50": 602.152,
+      "ma200": 627.9819,
+      "gap50": -0.020513,
+      "gap200": -0.060801
     },
     "RS_FTSE": {
-      "ratio": 0.05458,
-      "ma60": 0.057174,
-      "gap": -0.045375,
+      "ratio": 0.054599,
+      "ma60": 0.057175,
+      "gap": -0.045043,
       "ma60_slope_proxy": -0.003469
     },
     "RS_PEERS": {
-      "ratio": 1.042918,
-      "ma60": 1.001748,
-      "gap": 0.041098,
-      "ma60_slope_proxy": 0.010462
+      "ratio": 1.042399,
+      "ma60": 1.001739,
+      "gap": 0.040589,
+      "ma60_slope_proxy": 0.010453
     }
   },
   "checks": {

@@ -1,7 +1,7 @@
 # Silver Miners Daily Entry Monitor (VZLA / SCZM / HYMC)
 
 - 데이터 기준일(주가): **2026-12-22**
-- 실행시간(UTC): **2026-12-22 15:01:00**
+- 실행시간(UTC): **2026-12-22 22:36:30**
 
 ## Verdict
 ⏸ No entry today
@@ -14,21 +14,21 @@
 - JuniorGoldLeadership(GDXJ/GLD): **False**
 
 ### Macro (FRED)
-- HY OAS 4주 변화: -11.0 bp / latest 3.65
-- IG OAS 4주 변화: -1.0 bp / latest 0.97
-- 10Y Real Yield 4주 변화: 7.0 bp / latest 2.84
+- HY OAS 4주 변화: -6.0 bp / latest 3.57
+- IG OAS 4주 변화: -1.0 bp / latest 0.96
+- 10Y Real Yield 4주 변화: 8.0 bp / latest 2.87
 - VIX: 17.0
 - NFCI: -0.433
 
 ### Leadership ratios
-- SILJ/SLV gap: 9.54% / slope_proxy: 0.010119
-- GDXJ/GLD gap: 0.33% / slope_proxy: -0.010704
+- SILJ/SLV gap: 8.50% / slope_proxy: 0.010027
+- GDXJ/GLD gap: 0.09% / slope_proxy: -0.010715
 
 ## VZLA (Vizsla Silver)
-- close: 3.295 | RSI14: 55.578956 | ATR14%: 5.59%
-- MA20 gap: 4.91% | MA50 gap: 4.98% | MA200 gap: -4.30%
-- vol_ratio(Volume/Vol20): 0.076514 | gap_open: 1.53%
-- RS vs SILJ gap: 13.29% / slope_proxy: 0.004849
+- close: 3.22 | RSI14: 52.680811 | ATR14%: 5.85%
+- MA20 gap: 2.65% | MA50 gap: 2.64% | MA200 gap: -6.46%
+- vol_ratio(Volume/Vol20): 0.652368 | gap_open: 1.53%
+- RS vs SILJ gap: 11.54% / slope_proxy: 0.004808
 - Checks:
   - trend_ok: **False**
   - rs_ok: **True**
@@ -42,11 +42,11 @@
 - Trend(MA200/MA50)=FALSE
 
 ## SCZM (Santacruz Silver)
-- close: 8.265 | RSI14: 55.271622 | ATR14%: 6.92%
-- MA20 gap: 2.94% | MA50 gap: 8.17% | MA200 gap: 2.92%
-- vol_ratio(Volume/Vol20): 0.093891 | gap_open: 2.18%
-- SilverMarginGate: SI=41.685001 / watch>=32.0:True / entry>=35.0:True
-- RS vs SILJ gap: 16.50% / slope_proxy: 0.021207
+- close: 8.17 | RSI14: 54.065065 | ATR14%: 7.02%
+- MA20 gap: 1.81% | MA50 gap: 6.96% | MA200 gap: 1.74%
+- vol_ratio(Volume/Vol20): 0.783397 | gap_open: 2.18%
+- SilverMarginGate: SI=41.759998 / watch>=32.0:True / entry>=35.0:True
+- RS vs SILJ gap: 15.99% / slope_proxy: 0.021178
 - Checks:
   - trend_ok: **False**
   - rs_ok: **True**
@@ -61,11 +61,11 @@
 - Trigger(Pullback/Breakout)=FALSE
 
 ## HYMC (Hycroft Mining)
-- close: 16.07 | RSI14: 45.37202 | ATR14%: 7.79%
-- MA20 gap: -4.47% | MA50 gap: -3.62% | MA200 gap: -36.84%
-- vol_ratio(Volume/Vol20): 0.092093 | gap_open: 2.58%
-- RS vs SILJ gap: 4.44% / slope_proxy: 0.02268
-- RS vs GDXJ gap: 2.09% / slope_proxy: 0.001209
+- close: 16.139999 | RSI14: 45.714649 | ATR14%: 7.97%
+- MA20 gap: -4.08% | MA50 gap: -3.21% | MA200 gap: -36.57%
+- vol_ratio(Volume/Vol20): 0.703527 | gap_open: 2.58%
+- RS vs SILJ gap: 5.62% / slope_proxy: 0.022827
+- RS vs GDXJ gap: 2.97% / slope_proxy: 0.001234
 - Checks:
   - trend_ok: **False**
   - rs_ok: **True**

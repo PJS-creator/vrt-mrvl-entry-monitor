@@ -1,6 +1,6 @@
 # QQQ / QLD Timing Monitor
 
-- 실행시간(UTC): **2026-12-22 15:01:13**
+- 실행시간(UTC): **2026-12-22 22:37:04**
 - 데이터 기준일(일봉): **2026-12-22**
 - 데이터 기준일(주봉): **2026-12-21**
 - VXN 기준일: **2026-12-21** / source: `FRED: VXNCLS`
@@ -19,23 +19,23 @@
 
 ## Weekly gate: 큰 환경
 
-- QQQ close: 677.99
-- Weekly RSI14: **49.52**
-- 52W MA: 669.85 / gap: **1.21%**
-- 104W MA gap: **11.80%**
-- 52W MA 13W slope: **2.76%**
+- QQQ close: 669.19
+- Weekly RSI14: **47.96**
+- 52W MA: 669.68 / gap: **-0.07%**
+- 104W MA gap: **10.37%**
+- 52W MA 13W slope: **2.74%**
 - VXN: **22.70** / 5D change: -9.02
 
 ## Daily trigger: 실제 매수 타이밍
 
-- QQQ close: 666.51
-- Daily RSI14: **52.46**
-- 20D gap: **2.29%**
-- 50D gap: **-1.10%**
-- 200D gap: **-2.82%**
-- MACD hist: 5.3369 / change: -0.1612
-- ATR14%: **2.51%**
-- 20D high drawdown: **-1.69%**
+- QQQ close: 669.19
+- Daily RSI14: **53.36**
+- 20D gap: **2.68%**
+- 50D gap: **-0.71%**
+- 200D gap: **-2.43%**
+- MACD hist: 5.5079 / change: 0.0098
+- ATR14%: **2.53%**
+- 20D high drawdown: **-1.30%**
 
 ## Checks
 
@@ -46,7 +46,7 @@
 - daily_a: **False**
 - daily_b: **False**
 - daily_overheated: **False**
-- rebound_after_panic: **False**
+- rebound_after_panic: **True**
 
 ## Why
 

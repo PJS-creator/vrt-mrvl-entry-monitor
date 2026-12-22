@@ -15,7 +15,7 @@
 
 # QQQ / QLD Timing Monitor
 
-- 실행시간(UTC): **2026-12-22 03:01:33**
+- 실행시간(UTC): **2026-12-22 03:29:57**
 - 데이터 기준일(일봉): **2026-12-21**
 - 데이터 기준일(주봉): **2026-12-21**
 - VXN 기준일: **2026-12-18** / source: `FRED: VXNCLS`
@@ -80,7 +80,7 @@
 # Daily Signal Monitor
 
 - 데이터 기준일(주가): **2026-12-21**
-- 실행시간(UTC): **2026-12-22 03:00:43**
+- 실행시간(UTC): **2026-12-22 03:29:32**
 
 ## MacroGreen
 - **MacroGreen**: **True**
@@ -115,12 +115,7 @@
 # NatWest Daily Entry Monitor
 
 - 데이터 기준일(주가): **2026-12-21**
-- 실행시간(UTC): **2026-12-22 03:00:45**
-
-## ⚠️ DATA WARNING
-일부 데이터 수집에 실패하여 최근 사용 가능한 값(캐시 포함)을 사용했습니다.
-
-- BoE LPMVQJW failed (HTTPSConnectionPool(host='www.bankofengland.co.uk', port=443): Read timed out. (read timeout=20)), using cached values if available.
+- 실행시간(UTC): **2026-12-22 03:29:34**
 
 ## Verdict
 ⏸ No entry today
@@ -158,15 +153,15 @@
 
 # Energy Daily Signal Monitor
 
-- 실행시간(UTC): **2026-12-22 03:01:14**
+- 실행시간(UTC): **2026-12-22 03:29:41**
 
 ## Commodity Regime
 
-- WTI ref (CL=F): 81.60 / 5D 5.26%
-- Brent ref (BZ=F): 88.57 / 5D 4.47%
+- WTI ref (CL=F): 81.46 / 5D 5.08%
+- Brent ref (BZ=F): 88.39 / 5D 4.26%
 - Brent Tier: **80-90**
-- Brent-WTI spread: 6.97
-- Gas ref (NG=F): 3.51 / 5D -10.81%
+- Brent-WTI spread: 6.93
+- Gas ref (NG=F): 3.53 / 5D -10.48%
 
 ## Gates
 
@@ -324,7 +319,7 @@
 # Silver Miners Daily Entry Monitor (VZLA / SCZM / HYMC)
 
 - 데이터 기준일(주가): **2026-12-21**
-- 실행시간(UTC): **2026-12-22 03:01:19**
+- 실행시간(UTC): **2026-12-22 03:29:45**
 
 ## Verdict
 ⏸ No entry today
@@ -369,7 +364,7 @@
 - close: 8.26 | RSI14: 55.218602 | ATR14%: 7.12%
 - MA20 gap: 3.78% | MA50 gap: 7.93% | MA200 gap: 2.74%
 - vol_ratio(Volume/Vol20): 0.748789 | gap_open: 0.47%
-- SilverMarginGate: SI=42.110001 / watch>=32.0:True / entry>=35.0:True
+- SilverMarginGate: SI=42.174999 / watch>=32.0:True / entry>=35.0:True
 - RS vs SILJ gap: 16.03% / slope_proxy: 0.020952
 - Checks:
   - trend_ok: **False**
@@ -410,7 +405,7 @@
 
 # Precious Miners Daily Entry Monitor (Gold / Silver)
 
-- 실행시간(UTC): **2026-12-22 03:01:31**
+- 실행시간(UTC): **2026-12-22 03:29:56**
 - 데이터 기준일(주가): **2026-12-21**
 
 ## Verdict
@@ -495,7 +490,7 @@
 - Style: **BC 고품위 M&A 콜옵션** | Static rank: 3 | Risk: Medium | Max signal: WATCH
 - close: 0.55 | RSI14: 41.94 | ATR14%: 7.66%
 - MA20/50/200 gap: -4.31% / -23.15% / -53.71%
-- 5D return: 1.85% | 20D drawdown: -14.06% | vol_ratio: 0.23
+- 5D return: 1.85% | 20D drawdown: -14.06% | vol_ratio: 0.24
 - RS vs GDXJ: gap -22.31% / slope_proxy -14.65%
 - FundamentalScore: 70 | TechnicalScore: 15 | RegimeScore: 55 | OverallScore: **47.8**
 - Checks:

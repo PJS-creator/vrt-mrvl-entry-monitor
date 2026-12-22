@@ -1,6 +1,6 @@
 # Precious Miners Daily Entry Monitor (Gold / Silver)
 
-- 실행시간(UTC): **2026-12-22 03:01:31**
+- 실행시간(UTC): **2026-12-22 03:29:56**
 - 데이터 기준일(주가): **2026-12-21**
 
 ## Verdict
@@ -85,7 +85,7 @@
 - Style: **BC 고품위 M&A 콜옵션** | Static rank: 3 | Risk: Medium | Max signal: WATCH
 - close: 0.55 | RSI14: 41.94 | ATR14%: 7.66%
 - MA20/50/200 gap: -4.31% / -23.15% / -53.71%
-- 5D return: 1.85% | 20D drawdown: -14.06% | vol_ratio: 0.23
+- 5D return: 1.85% | 20D drawdown: -14.06% | vol_ratio: 0.24
 - RS vs GDXJ: gap -22.31% / slope_proxy -14.65%
 - FundamentalScore: 70 | TechnicalScore: 15 | RegimeScore: 55 | OverallScore: **47.8**
 - Checks:

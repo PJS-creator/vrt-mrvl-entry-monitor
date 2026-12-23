@@ -1,26 +1,26 @@
 {
-  "generated_at_utc": "2026-12-23T15:00:59Z",
+  "generated_at_utc": "2026-12-23T22:35:34Z",
   "as_of": {
     "price_date": "2026-12-23",
-    "run_time_utc": "2026-12-23 15:00:59"
+    "run_time_utc": "2026-12-23 22:35:34"
   },
   "data_warning": false,
   "warnings": [],
   "macro": {
     "BAMLH0A0HYM2": {
-      "latest": 3.57,
-      "change_4w_bp": -6.0,
-      "latest_date": "2026-12-21"
+      "latest": 3.58,
+      "change_4w_bp": -14.0,
+      "latest_date": "2026-12-22"
     },
     "BAMLC0A0CM": {
-      "latest": 0.96,
+      "latest": 0.97,
       "change_4w_bp": -1.0,
-      "latest_date": "2026-12-21"
+      "latest_date": "2026-12-22"
     },
     "DFII10": {
-      "latest": 2.87,
-      "change_4w_bp": 8.0,
-      "latest_date": "2026-12-21"
+      "latest": 2.86,
+      "change_4w_bp": 7.0,
+      "latest_date": "2026-12-22"
     },
     "VIXCLS": {
       "latest": 17.35,
@@ -43,42 +43,42 @@
   },
   "prices": {
     "VRT": {
-      "close": 181.19,
+      "close": 186.97,
       "latest_date": "2026-12-23"
     },
     "MRVL": {
-      "close": 160.69,
+      "close": 164.58,
       "latest_date": "2026-12-23"
     },
     "SRVR": {
-      "close": 28.495,
+      "close": 28.55,
       "latest_date": "2026-12-23"
     },
     "SMH": {
-      "close": 443.95,
+      "close": 451.68,
       "latest_date": "2026-12-23"
     },
     "NVDA": {
-      "close": 136.19,
+      "close": 140.81,
       "latest_date": "2026-12-23"
     },
     "AVGO": {
-      "close": 396.7291,
+      "close": 399.65,
       "latest_date": "2026-12-23"
     }
   },
   "signals": {
     "VRT": {
-      "ratio": 6.358659,
-      "ma60": 7.389281,
-      "gap": -0.139475,
+      "ratio": 6.548862,
+      "ma60": 7.392451,
+      "gap": -0.114115,
       "entry": true
     },
     "MRVL": {
-      "ratio": 0.361955,
-      "ma60": 0.375137,
-      "gap": -0.035138,
-      "ma60_slope_proxy": -0.021207,
+      "ratio": 0.364373,
+      "ma60": 0.375177,
+      "gap": -0.028797,
+      "ma60_slope_proxy": -0.021167,
       "entry": false
     }
   },

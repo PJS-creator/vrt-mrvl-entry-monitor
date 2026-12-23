@@ -1,29 +1,29 @@
 # Daily Signal Monitor
 
 - 데이터 기준일(주가): **2026-12-23**
-- 실행시간(UTC): **2026-12-23 15:00:59**
+- 실행시간(UTC): **2026-12-23 22:35:34**
 
 ## MacroGreen
 - **MacroGreen**: **True**
 
 ### 핵심 수치
-- HY OAS (BAMLH0A0HYM2): 3.57 / 4주 변화 -6.0 bp
-- IG OAS (BAMLC0A0CM): 0.96 / 4주 변화 -1.0 bp
-- 10Y Real Yield (DFII10): 2.87 / 4주 변화 8.0 bp
+- HY OAS (BAMLH0A0HYM2): 3.58 / 4주 변화 -14.0 bp
+- IG OAS (BAMLC0A0CM): 0.97 / 4주 변화 -1.0 bp
+- 10Y Real Yield (DFII10): 2.86 / 4주 변화 7.0 bp
 - VIX (VIXCLS): 17.35
 - NFCI: -0.438
 
 ## VRT 신규진입 룰
-- ratio (VRT/SRVR): 6.358659
-- MA60: 7.389281
-- gap: -13.95%
+- ratio (VRT/SRVR): 6.548862
+- MA60: 7.392451
+- gap: -11.41%
 - **VRT_ENTRY**: **True**
 
 ## MRVL 신규진입 룰 (확인형)
-- ratio (MRVL/SMH): 0.361955
-- MA60: 0.375137
-- gap: -3.51%
-- MA60_slope_proxy: -0.021207
+- ratio (MRVL/SMH): 0.364373
+- MA60: 0.375177
+- gap: -2.88%
+- MA60_slope_proxy: -0.021167
 - **MRVL_ENTRY**: **False**
 
 ## Verdict

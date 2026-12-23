@@ -1,7 +1,7 @@
 # QQQ / QLD Timing Monitor
 
-- 실행시간(UTC): **2026-12-22 22:37:04**
-- 데이터 기준일(일봉): **2026-12-22**
+- 실행시간(UTC): **2026-12-23 02:55:11**
+- 데이터 기준일(일봉): **2026-12-21**
 - 데이터 기준일(주봉): **2026-12-21**
 - VXN 기준일: **2026-12-21** / source: `FRED: VXNCLS`
 
@@ -13,9 +13,9 @@
 ## Recommended monthly buy amount
 
 - 월 적립 예산: **2,000,000원**
-- TIGER 미국나스닥100 (133690) / QQQ 역할: **1,500,000원** (75%)
+- TIGER 미국나스닥100 (133690) / QQQ 역할: **1,000,000원** (50%)
 - TIGER 미국나스닥100레버리지(합성) (418660) / QLD 역할: **0원** (0%)
-- 대기자금: **500,000원** (25%)
+- 대기자금: **1,000,000원** (50%)
 
 ## Weekly gate: 큰 환경
 
@@ -28,14 +28,14 @@
 
 ## Daily trigger: 실제 매수 타이밍
 
-- QQQ close: 669.19
-- Daily RSI14: **53.36**
-- 20D gap: **2.68%**
-- 50D gap: **-0.71%**
-- 200D gap: **-2.43%**
-- MACD hist: 5.5079 / change: 0.0098
-- ATR14%: **2.53%**
-- 20D high drawdown: **-1.30%**
+- QQQ close: 677.99
+- Daily RSI14: **56.52**
+- 20D gap: **4.19%**
+- 50D gap: **0.37%**
+- 200D gap: **-1.10%**
+- MACD hist: 5.4980 / change: 1.2442
+- ATR14%: **2.52%**
+- 20D high drawdown: **0.00%**
 
 ## Checks
 
@@ -45,12 +45,12 @@
 - weekly_panic: **False**
 - daily_a: **False**
 - daily_b: **False**
-- daily_overheated: **False**
+- daily_overheated: **True**
 - rebound_after_panic: **True**
 
 ## Why
 
-- 주봉과 일봉 조건이 과열/공포를 크게 보이지 않음
+- 일봉도 단기 과열 또는 고점 근처라 QLD 추격매수 부적합
 
 ## Rule note
 

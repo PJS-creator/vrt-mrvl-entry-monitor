@@ -1,10 +1,10 @@
 # Precious Miners Daily Entry Monitor (Gold / Silver)
 
-- 실행시간(UTC): **2026-12-24 03:02:20**
-- 데이터 기준일(주가): **2026-12-23**
+- 실행시간(UTC): **2026-12-24 15:02:32**
+- 데이터 기준일(주가): **2026-12-24**
 
 ## Verdict
-**🟡 Precious miners watch/add-on candidates: MAKO, AYA, SCZM**
+**🟡 Precious miners watch/add-on candidates: MAKO, SCZM**
 
 ## Regime / 공통 게이트
 
@@ -22,16 +22,16 @@
 - HY OAS: 3.58 / 4주 변화 -0.14 bp-ish / 2026-12-22
 - IG OAS: 0.97 / 4주 변화 -0.01 bp-ish / 2026-12-22
 - 10Y Real Yield: 2.86 / 4주 변화 0.07 bp-ish / 2026-12-22
-- VIX: 17.35 / 4주 변화 -9.01 / 2026-12-22
+- VIX: 15.68 / 4주 변화 -12.61 / 2026-12-23
 - NFCI: -0.44 / 4주 변화 0.10 / 2026-12-18
 
 ### Leadership ratios
 
-- GDX/GLD: gap 2.11% / slope_proxy 3.24%
-- GDXJ/GLD: gap 1.32% / slope_proxy 6.22%
-- SILJ/SLV: gap 8.50% / slope_proxy 8.20%
-- Gold breadth proxy: above50 23.08%, above200 23.08%, count 13
-- Silver breadth proxy: above50 23.08%, above200 15.38%, count 13
+- GDX/GLD: gap 2.50% / slope_proxy -1.22%
+- GDXJ/GLD: gap 1.90% / slope_proxy 0.77%
+- SILJ/SLV: gap 8.43% / slope_proxy 2.31%
+- Gold breadth proxy: above50 30.77%, above200 23.08%, count 13
+- Silver breadth proxy: above50 30.77%, above200 15.38%, count 13
 
 ---
 
@@ -39,10 +39,10 @@
 
 ### MAKO (Mako Mining)
 - Style: **생산+성장 핵심 알파** | Static rank: 1 | Risk: Medium-High | Max signal: ENTRY
-- close: 7.63 | RSI14: 61.36 | ATR14%: 4.35%
-- MA20/50/200 gap: 3.70% / -0.05% / -5.50%
-- 5D return: 3.67% | 20D drawdown: -2.18% | vol_ratio: 0.83
-- RS vs GDXJ: gap 5.23% / slope_proxy 3.74%
+- close: 7.82 | RSI14: 59.04 | ATR14%: 4.07%
+- MA20/50/200 gap: 4.66% / 2.98% / -3.17%
+- 5D return: 2.62% | 20D drawdown: 0.00% | vol_ratio: 0.02
+- RS vs GDXJ: gap 4.95% / slope_proxy 9.96%
 - FundamentalScore: 88 | TechnicalScore: 40 | RegimeScore: 55 | OverallScore: **64.6**
 - Checks:
   - sector_ok: **False**
@@ -61,10 +61,10 @@
 
 ### JAG.TO (Jaguar Mining)
 - Style: **저평가 FCF/램프업 후보** | Static rank: 2 | Risk: Medium | Max signal: ENTRY
-- close: 3.81 | RSI14: 40.00 | ATR14%: 4.89%
-- MA20/50/200 gap: -1.01% / -17.23% / -37.93%
-- 5D return: 4.96% | 20D drawdown: -7.07% | vol_ratio: 0.48
-- RS vs GDXJ: gap -18.27% / slope_proxy 1.87%
+- close: 3.83 | RSI14: 41.38 | ATR14%: 4.61%
+- MA20/50/200 gap: -0.74% / -15.85% / -37.34%
+- 5D return: 0.26% | 20D drawdown: -6.59% | vol_ratio: 0.04
+- RS vs GDXJ: gap -18.12% / slope_proxy -3.47%
 - FundamentalScore: 82 | TechnicalScore: 15 | RegimeScore: 55 | OverallScore: **53.1**
 - Checks:
   - sector_ok: **False**
@@ -83,11 +83,11 @@
 
 ### TSK.TO (Talisker Resources)
 - Style: **BC 고품위 M&A 콜옵션** | Static rank: 3 | Risk: Medium | Max signal: WATCH
-- close: 0.58 | RSI14: 46.67 | ATR14%: 7.14%
-- MA20/50/200 gap: 0.91% / -17.18% / -50.70%
-- 5D return: 13.73% | 20D drawdown: -9.38% | vol_ratio: 1.02
-- RS vs GDXJ: gap -17.41% / slope_proxy -8.53%
-- FundamentalScore: 70 | TechnicalScore: 30 | RegimeScore: 55 | OverallScore: **53.0**
+- close: 0.56 | RSI14: 40.00 | ATR14%: 7.21%
+- MA20/50/200 gap: -1.97% / -19.16% / -52.17%
+- 5D return: 5.66% | 20D drawdown: -12.50% | vol_ratio: 0.05
+- RS vs GDXJ: gap -20.47% / slope_proxy -12.89%
+- FundamentalScore: 70 | TechnicalScore: 15 | RegimeScore: 55 | OverallScore: **47.8**
 - Checks:
   - sector_ok: **False**
   - breadth_ok: **False**
@@ -105,10 +105,10 @@
 
 ### ORV.TO (Orvana Minerals)
 - Style: **고위험 턴어라운드** | Static rank: 4 | Risk: High | Max signal: WATCH
-- close: 1.12 | RSI14: 31.82 | ATR14%: 9.31%
-- MA20/50/200 gap: -4.52% / -22.69% / -39.79%
-- 5D return: 3.70% | 20D drawdown: -12.50% | vol_ratio: 0.64
-- RS vs GDXJ: gap -23.83% / slope_proxy -21.64%
+- close: 1.13 | RSI14: 34.09 | ATR14%: 8.82%
+- MA20/50/200 gap: -3.25% / -20.97% / -39.10%
+- 5D return: -0.88% | 20D drawdown: -11.72% | vol_ratio: 0.10
+- RS vs GDXJ: gap -23.33% / slope_proxy -9.27%
 - FundamentalScore: 55 | TechnicalScore: 15 | RegimeScore: 55 | OverallScore: **41.0**
 - Checks:
   - sector_ok: **False**
@@ -129,56 +129,34 @@
 
 ## Silver miners
 
-### AYA (Aya Gold & Silver)
-- Style: **품질형 은광 코어** | Static rank: 1 | Risk: Medium | Max signal: ENTRY
-- close: 22.43 | RSI14: 42.93 | ATR14%: 5.02%
-- MA20/50/200 gap: -0.41% / -3.18% / 3.65%
-- 5D return: 2.23% | 20D drawdown: -7.66% | vol_ratio: 0.54
-- RS vs SILJ: gap 3.12% / slope_proxy 6.63%
-- FundamentalScore: 86 | TechnicalScore: 85 | RegimeScore: 55 | OverallScore: **79.5**
-- Checks:
-  - sector_ok: **False**
-  - breadth_ok: **False**
-  - strategic_ok: **True**
-  - trend_ok: **True**
-  - rs_ok: **True**
-  - pullback: **True**
-  - breakout: **False**
-  - not_extended: **True**
-  - entry_candidate: **True**
-  - entry_confirmed: **False**
-- Thesis: Zgounder 생산/현금흐름, 5Moz+ 규모, 모로코 관할권. 프리미엄 밸류 주의.
-- Watch: Zgounder cash cost, Boumadine PEA/FS, 밸류에이션 과열.
-- Why not today: SilverUptrend=FALSE, SectorBreadthProxy=FALSE
-
 ### SCZM (Santacruz Silver)
 - Style: **공격형 은 가격 레버리지** | Static rank: 3 | Risk: High | Max signal: ENTRY
-- close: 8.17 | RSI14: 45.92 | ATR14%: 6.55%
-- MA20/50/200 gap: 1.81% / 6.96% / 1.74%
-- 5D return: 12.23% | 20D drawdown: -5.44% | vol_ratio: 0.80
-- RS vs SILJ: gap 15.99% / slope_proxy 8.52%
-- FundamentalScore: 74 | TechnicalScore: 85 | RegimeScore: 55 | OverallScore: **74.0**
+- close: 8.81 | RSI14: 54.88 | ATR14%: 5.77%
+- MA20/50/200 gap: 7.83% / 15.11% / 10.01%
+- 5D return: 13.30% | 20D drawdown: 0.00% | vol_ratio: 0.09
+- RS vs SILJ: gap 20.55% / slope_proxy 5.48%
+- FundamentalScore: 74 | TechnicalScore: 65 | RegimeScore: 55 | OverallScore: **67.1**
 - Checks:
   - sector_ok: **False**
   - breadth_ok: **False**
   - strategic_ok: **True**
   - trend_ok: **True**
   - rs_ok: **True**
-  - pullback: **True**
+  - pullback: **False**
   - breakout: **False**
   - not_extended: **True**
   - entry_candidate: **True**
   - entry_confirmed: **False**
 - Thesis: 볼리비아/멕시코 생산 + 은/아연/납 복합 레버리지. 변동성 큼.
 - Watch: Bolivar 회복, Zimapan 문제, Bolivia 사회/정치 리스크.
-- Why not today: SilverUptrend=FALSE, SectorBreadthProxy=FALSE
+- Why not today: SilverUptrend=FALSE, SectorBreadthProxy=FALSE, Trigger(Pullback/Breakout)=FALSE
 
 ### VZLA (Vizsla Silver)
 - Style: **최고 명목 업사이드 / 보안 리스크** | Static rank: 7 | Risk: Very High | Max signal: WATCH
-- close: 3.22 | RSI14: 50.83 | ATR14%: 5.51%
-- MA20/50/200 gap: 2.65% / 2.64% / -6.46%
-- 5D return: 3.87% | 20D drawdown: -3.01% | vol_ratio: 0.68
-- RS vs SILJ: gap 11.54% / slope_proxy 8.91%
+- close: 3.36 | RSI14: 51.44 | ATR14%: 5.16%
+- MA20/50/200 gap: 5.05% / 6.84% / -2.32%
+- 5D return: 3.23% | 20D drawdown: 0.00% | vol_ratio: 0.07
+- RS vs SILJ: gap 12.38% / slope_proxy 8.53%
 - FundamentalScore: 72 | TechnicalScore: 40 | RegimeScore: 55 | OverallScore: **57.4**
 - Checks:
   - sector_ok: **False**
@@ -197,10 +175,10 @@
 
 ### EXK (Endeavour Silver)
 - Style: **밸류/베타 균형형 은광** | Static rank: 2 | Risk: Medium | Max signal: ENTRY
-- close: 8.48 | RSI14: 67.00 | ATR14%: 5.48%
-- MA20/50/200 gap: 15.46% / 14.15% / -3.93%
-- 5D return: 8.86% | 20D drawdown: -3.31% | vol_ratio: 0.62
-- RS vs SILJ: gap 22.58% / slope_proxy 31.76%
+- close: 8.53 | RSI14: 68.09 | ATR14%: 5.33%
+- MA20/50/200 gap: 14.28% / 14.60% / -3.22%
+- 5D return: 3.27% | 20D drawdown: -2.74% | vol_ratio: 0.05
+- RS vs SILJ: gap 20.29% / slope_proxy 24.51%
 - FundamentalScore: 82 | TechnicalScore: 25 | RegimeScore: 55 | OverallScore: **56.6**
 - Checks:
   - sector_ok: **False**
@@ -217,13 +195,13 @@
 - Watch: Terronera 램프업, AISC, 멕시코/페루 운영 리스크.
 - Why not today: SilverUptrend=FALSE, SectorBreadthProxy=FALSE, PriceTrend=FALSE, Trigger(Pullback/Breakout)=FALSE, Overextended=TRUE
 
-### USAS (Americas Gold and Silver)
-- Style: **고품위 북미/antimony 옵션** | Static rank: 5 | Risk: Medium-High | Max signal: ENTRY
-- close: 2.19 | RSI14: 46.36 | ATR14%: 7.27%
-- MA20/50/200 gap: 5.95% / -15.21% / -52.59%
-- 5D return: 20.33% | 20D drawdown: -4.37% | vol_ratio: 1.20
-- RS vs SILJ: gap -20.15% / slope_proxy -2.31%
-- FundamentalScore: 68 | TechnicalScore: 30 | RegimeScore: 55 | OverallScore: **52.1**
+### AYA (Aya Gold & Silver)
+- Style: **품질형 은광 코어** | Static rank: 1 | Risk: Medium | Max signal: ENTRY
+- close: 22.70 | RSI14: 46.49 | ATR14%: 4.68%
+- MA20/50/200 gap: 0.16% / -1.79% / 4.78%
+- 5D return: 0.58% | 20D drawdown: -6.55% | vol_ratio: 0.04
+- RS vs SILJ: gap 2.99% / slope_proxy -0.34%
+- FundamentalScore: 86 | TechnicalScore: 15 | RegimeScore: 55 | OverallScore: **55.0**
 - Checks:
   - sector_ok: **False**
   - breadth_ok: **False**
@@ -235,16 +213,16 @@
   - not_extended: **True**
   - entry_candidate: **False**
   - entry_confirmed: **False**
-- Thesis: Galena/Crescent 고품위 + 미국 전략광물 프리미엄. 5Moz 규모는 아직 미달.
-- Watch: AISC $30~35, capex, Idaho 생산 확대.
+- Thesis: Zgounder 생산/현금흐름, 5Moz+ 규모, 모로코 관할권. 프리미엄 밸류 주의.
+- Watch: Zgounder cash cost, Boumadine PEA/FS, 밸류에이션 과열.
 - Why not today: SilverUptrend=FALSE, SectorBreadthProxy=FALSE, PriceTrend=FALSE, RelativeStrength(vs SILJ)=FALSE, Trigger(Pullback/Breakout)=FALSE
 
 ### HL (Hecla Mining)
 - Style: **방어형 은광 코어** | Static rank: 4 | Risk: Low-Medium | Max signal: ENTRY
-- close: 11.74 | RSI14: 33.33 | ATR14%: 4.21%
-- MA20/50/200 gap: -3.45% / -10.37% / -28.84%
-- 5D return: 3.35% | 20D drawdown: -11.60% | vol_ratio: 0.67
-- RS vs SILJ: gap -7.14% / slope_proxy -4.51%
+- close: 11.77 | RSI14: 31.65 | ATR14%: 4.02%
+- MA20/50/200 gap: -3.43% / -9.75% / -28.48%
+- 5D return: 2.04% | 20D drawdown: -11.41% | vol_ratio: 0.03
+- RS vs SILJ: gap -6.88% / slope_proxy -2.66%
 - FundamentalScore: 78 | TechnicalScore: 15 | RegimeScore: 55 | OverallScore: **51.4**
 - Checks:
   - sector_ok: **False**
@@ -261,12 +239,34 @@
 - Watch: 은 가격 대비 상대강도, 비용 인플레이션.
 - Why not today: SilverUptrend=FALSE, SectorBreadthProxy=FALSE, PriceTrend=FALSE, RelativeStrength(vs SILJ)=FALSE, Trigger(Pullback/Breakout)=FALSE
 
+### USAS (Americas Gold and Silver)
+- Style: **고품위 북미/antimony 옵션** | Static rank: 5 | Risk: Medium-High | Max signal: ENTRY
+- close: 2.17 | RSI14: 44.75 | ATR14%: 7.01%
+- MA20/50/200 gap: 4.55% / -14.78% / -52.59%
+- 5D return: 7.14% | 20D drawdown: -5.02% | vol_ratio: 0.06
+- RS vs SILJ: gap -15.97% / slope_proxy -2.20%
+- FundamentalScore: 68 | TechnicalScore: 15 | RegimeScore: 55 | OverallScore: **46.9**
+- Checks:
+  - sector_ok: **False**
+  - breadth_ok: **False**
+  - strategic_ok: **True**
+  - trend_ok: **False**
+  - rs_ok: **False**
+  - pullback: **False**
+  - breakout: **False**
+  - not_extended: **True**
+  - entry_candidate: **False**
+  - entry_confirmed: **False**
+- Thesis: Galena/Crescent 고품위 + 미국 전략광물 프리미엄. 5Moz 규모는 아직 미달.
+- Watch: AISC $30~35, capex, Idaho 생산 확대.
+- Why not today: SilverUptrend=FALSE, SectorBreadthProxy=FALSE, PriceTrend=FALSE, RelativeStrength(vs SILJ)=FALSE, Trigger(Pullback/Breakout)=FALSE
+
 ### HYMC (Hycroft Mining)
 - Style: **네바다 대형 자원 옵션** | Static rank: 8 | Risk: Very High | Max signal: WATCH
-- close: 16.14 | RSI14: 44.82 | ATR14%: 7.38%
-- MA20/50/200 gap: -4.08% / -3.21% / -36.57%
-- 5D return: -9.48% | 20D drawdown: -13.74% | vol_ratio: 0.70
-- RS vs SILJ: gap 5.62% / slope_proxy 14.11%
+- close: 17.57 | RSI14: 48.74 | ATR14%: 6.51%
+- MA20/50/200 gap: 1.93% / 5.25% / -30.22%
+- 5D return: 0.17% | 20D drawdown: -6.09% | vol_ratio: 0.06
+- RS vs SILJ: gap 11.07% / slope_proxy 11.72%
 - FundamentalScore: 42 | TechnicalScore: 40 | RegimeScore: 55 | OverallScore: **43.9**
 - Checks:
   - sector_ok: **False**
@@ -285,10 +285,10 @@
 
 ### ASM (Avino Silver & Gold)
 - Style: **재무 안정형 소형 은광** | Static rank: 6 | Risk: Medium | Max signal: ENTRY
-- close: 3.99 | RSI14: 44.59 | ATR14%: 5.73%
-- MA20/50/200 gap: 0.99% / -6.89% / -32.94%
-- 5D return: 8.42% | 20D drawdown: -5.45% | vol_ratio: 0.74
-- RS vs SILJ: gap -4.99% / slope_proxy 0.16%
+- close: 4.01 | RSI14: 44.94 | ATR14%: 5.49%
+- MA20/50/200 gap: 1.08% / -6.04% / -32.39%
+- 5D return: 1.26% | 20D drawdown: -4.98% | vol_ratio: 0.10
+- RS vs SILJ: gap -2.88% / slope_proxy -2.16%
 - FundamentalScore: 60 | TechnicalScore: 15 | RegimeScore: 55 | OverallScore: **43.2**
 - Checks:
   - sector_ok: **False**

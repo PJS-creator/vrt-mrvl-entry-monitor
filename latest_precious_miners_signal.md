@@ -1,6 +1,6 @@
 # Precious Miners Daily Entry Monitor (Gold / Silver)
 
-- 실행시간(UTC): **2026-12-24 02:56:00**
+- 실행시간(UTC): **2026-12-24 03:02:20**
 - 데이터 기준일(주가): **2026-12-23**
 
 ## Verdict
@@ -63,7 +63,7 @@
 - Style: **저평가 FCF/램프업 후보** | Static rank: 2 | Risk: Medium | Max signal: ENTRY
 - close: 3.81 | RSI14: 40.00 | ATR14%: 4.89%
 - MA20/50/200 gap: -1.01% / -17.23% / -37.93%
-- 5D return: 4.96% | 20D drawdown: -7.07% | vol_ratio: 0.53
+- 5D return: 4.96% | 20D drawdown: -7.07% | vol_ratio: 0.48
 - RS vs GDXJ: gap -18.27% / slope_proxy 1.87%
 - FundamentalScore: 82 | TechnicalScore: 15 | RegimeScore: 55 | OverallScore: **53.1**
 - Checks:

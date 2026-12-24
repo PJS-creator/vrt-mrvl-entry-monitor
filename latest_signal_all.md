@@ -15,7 +15,7 @@
 
 # QQQ / QLD Timing Monitor
 
-- 실행시간(UTC): **2026-12-24 02:56:02**
+- 실행시간(UTC): **2026-12-24 03:02:22**
 - 데이터 기준일(일봉): **2026-12-23**
 - 데이터 기준일(주봉): **2026-12-21**
 - VXN 기준일: **2026-12-22** / source: `FRED: VXNCLS`
@@ -80,7 +80,7 @@
 # Daily Signal Monitor
 
 - 데이터 기준일(주가): **2026-12-23**
-- 실행시간(UTC): **2026-12-24 02:54:39**
+- 실행시간(UTC): **2026-12-24 03:00:50**
 
 ## MacroGreen
 - **MacroGreen**: **True**
@@ -115,7 +115,12 @@
 # NatWest Daily Entry Monitor
 
 - 데이터 기준일(주가): **2026-12-23**
-- 실행시간(UTC): **2026-12-24 02:54:50**
+- 실행시간(UTC): **2026-12-24 03:01:03**
+
+## ⚠️ DATA WARNING
+일부 데이터 수집에 실패하여 최근 사용 가능한 값(캐시 포함)을 사용했습니다.
+
+- BoE LPMVTVX failed (HTTPSConnectionPool(host='www.bankofengland.co.uk', port=443): Read timed out. (read timeout=20)), using cached values if available.
 
 ## Verdict
 ⏸ No entry today
@@ -153,15 +158,15 @@
 
 # Energy Daily Signal Monitor
 
-- 실행시간(UTC): **2026-12-24 02:55:06**
+- 실행시간(UTC): **2026-12-24 03:01:34**
 
 ## Commodity Regime
 
-- WTI ref (CL=F): 81.15 / 5D 3.59%
-- Brent ref (BZ=F): 88.18 / 5D 2.32%
+- WTI ref (CL=F): 81.12 / 5D 3.55%
+- Brent ref (BZ=F): 88.15 / 5D 2.29%
 - Brent Tier: **80-90**
 - Brent-WTI spread: 7.03
-- Gas ref (NG=F): 3.15 / 5D -19.25%
+- Gas ref (NG=F): 3.15 / 5D -19.19%
 
 ## Gates
 
@@ -319,7 +324,7 @@
 # Silver Miners Daily Entry Monitor (VZLA / SCZM / HYMC)
 
 - 데이터 기준일(주가): **2026-12-23**
-- 실행시간(UTC): **2026-12-24 02:55:29**
+- 실행시간(UTC): **2026-12-24 03:01:58**
 
 ## Verdict
 ⏸ No entry today
@@ -363,7 +368,7 @@
 - close: 8.17 | RSI14: 54.065065 | ATR14%: 7.02%
 - MA20 gap: 1.81% | MA50 gap: 6.96% | MA200 gap: 1.74%
 - vol_ratio(Volume/Vol20): 0.795847 | gap_open: 2.18%
-- SilverMarginGate: SI=42.255001 / watch>=32.0:True / entry>=35.0:True
+- SilverMarginGate: SI=42.5 / watch>=32.0:True / entry>=35.0:True
 - RS vs SILJ gap: 15.99% / slope_proxy: 0.021178
 - Checks:
   - trend_ok: **False**
@@ -404,7 +409,7 @@
 
 # Precious Miners Daily Entry Monitor (Gold / Silver)
 
-- 실행시간(UTC): **2026-12-24 02:56:00**
+- 실행시간(UTC): **2026-12-24 03:02:20**
 - 데이터 기준일(주가): **2026-12-23**
 
 ## Verdict
@@ -467,7 +472,7 @@
 - Style: **저평가 FCF/램프업 후보** | Static rank: 2 | Risk: Medium | Max signal: ENTRY
 - close: 3.81 | RSI14: 40.00 | ATR14%: 4.89%
 - MA20/50/200 gap: -1.01% / -17.23% / -37.93%
-- 5D return: 4.96% | 20D drawdown: -7.07% | vol_ratio: 0.53
+- 5D return: 4.96% | 20D drawdown: -7.07% | vol_ratio: 0.48
 - RS vs GDXJ: gap -18.27% / slope_proxy 1.87%
 - FundamentalScore: 82 | TechnicalScore: 15 | RegimeScore: 55 | OverallScore: **53.1**
 - Checks:

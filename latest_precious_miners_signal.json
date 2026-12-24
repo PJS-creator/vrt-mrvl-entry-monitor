@@ -1,6 +1,6 @@
 {
   "verdict": "🟡 Precious miners watch/add-on candidates: MAKO, AYA, SCZM",
-  "generated_utc": "2026-12-24 02:56:00",
+  "generated_utc": "2026-12-24 03:02:20",
   "regime": {
     "risk_green": true,
     "real_yield_headwind": false,
@@ -175,9 +175,9 @@
         "high20": 4.099999904632568,
         "low20": 3.5999999046325684,
         "drawdown20": -7.073169965817749,
-        "volume": 68950.0,
-        "volume_ma20": 129037.5,
-        "volume_ratio": 0.5343407924053085,
+        "volume": 61950.0,
+        "volume_ma20": 128687.5,
+        "volume_ratio": 0.4813987372510928,
         "slope20": 0.04670325081758242,
         "slope60": -0.4603399470737767
       },

@@ -1,11 +1,13 @@
 {
-  "generated_at_utc": "2026-12-24T02:54:50Z",
+  "generated_at_utc": "2026-12-24T03:01:03Z",
   "as_of": {
     "price_date": "2026-12-23",
-    "run_time_utc": "2026-12-24 02:54:50"
+    "run_time_utc": "2026-12-24 03:01:03"
   },
-  "data_warning": false,
-  "warnings": [],
+  "data_warning": true,
+  "warnings": [
+    "BoE LPMVTVX failed (HTTPSConnectionPool(host='www.bankofengland.co.uk', port=443): Read timed out. (read timeout=20)), using cached values if available."
+  ],
   "fred": {
     "BAMLH0A0HYM2": {
       "latest": 3.58,

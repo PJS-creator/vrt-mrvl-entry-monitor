@@ -1,23 +1,21 @@
 {
-  "generated_at_utc": "2026-12-24T15:00:56Z",
+  "generated_at_utc": "2026-12-24T22:35:53Z",
   "as_of": {
     "price_date": "2026-12-24",
-    "run_time_utc": "2026-12-24 15:00:56"
+    "run_time_utc": "2026-12-24 22:35:53"
   },
-  "data_warning": true,
-  "warnings": [
-    "BoE IUDBEDR failed (HTTPSConnectionPool(host='www.bankofengland.co.uk', port=443): Read timed out. (read timeout=20)), using cached values if available."
-  ],
+  "data_warning": false,
+  "warnings": [],
   "fred": {
     "BAMLH0A0HYM2": {
-      "latest": 3.58,
-      "change_4w": -14.0,
-      "latest_date": "2026-12-22"
+      "latest": 3.55,
+      "change_4w": -22.0,
+      "latest_date": "2026-12-23"
     },
     "BAMLC0A0CM": {
-      "latest": 0.97,
-      "change_4w": -1.0,
-      "latest_date": "2026-12-22"
+      "latest": 0.96,
+      "change_4w": -3.0,
+      "latest_date": "2026-12-23"
     },
     "VIXCLS": {
       "latest": 15.68,
@@ -34,7 +32,7 @@
     "IUDBEDR": {
       "latest": 4.0,
       "change_4w": 0.0,
-      "latest_date": "2026-12-22"
+      "latest_date": "2026-12-23"
     },
     "IUDSOIA": {
       "latest": 3.9848,
@@ -63,8 +61,8 @@
     }
   },
   "derived": {
-    "TERM_SPREAD_10Y_POLICY_bp": null,
-    "TERM_SPREAD_10Y_POLICY_4w_change_bp": null,
+    "TERM_SPREAD_10Y_POLICY_bp": 100.0,
+    "TERM_SPREAD_10Y_POLICY_4w_change_bp": -28.85,
     "CURVE_10s5s_bp": 36.49,
     "CURVE_10s5s_4w_change_bp": 1.71
   },
@@ -74,7 +72,7 @@
       "latest_date": "2026-12-24"
     },
     "^FTSE": {
-      "close": 10946.3203,
+      "close": 10938.0,
       "latest_date": "2026-12-24"
     },
     "LLOY.L": {
@@ -99,10 +97,10 @@
       "gap200": -0.048009
     },
     "RS_FTSE": {
-      "ratio": 0.05463,
-      "ma60": 0.056875,
-      "gap": -0.039471,
-      "ma60_slope_proxy": -0.003478
+      "ratio": 0.054672,
+      "ma60": 0.056876,
+      "gap": -0.038753,
+      "ma60_slope_proxy": -0.003477
     },
     "RS_PEERS": {
       "ratio": 1.034012,

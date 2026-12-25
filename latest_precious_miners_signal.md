@@ -1,6 +1,6 @@
 # Precious Miners Daily Entry Monitor (Gold / Silver)
 
-- 실행시간(UTC): **2026-12-24 22:36:58**
+- 실행시간(UTC): **2026-12-25 02:46:11**
 - 데이터 기준일(주가): **2026-12-24**
 
 ## Verdict
@@ -131,7 +131,7 @@
 
 ### SCZM (Santacruz Silver)
 - Style: **공격형 은 가격 레버리지** | Static rank: 3 | Risk: High | Max signal: ENTRY
-- close: 8.79 | RSI14: 54.59 | ATR14%: 5.80%
+- close: 8.79 | RSI14: 54.59 | ATR14%: 5.81%
 - MA20/50/200 gap: 7.54% / 14.80% / 9.70%
 - 5D return: 12.98% | 20D drawdown: 0.00% | vol_ratio: 0.70
 - RS vs SILJ: gap 20.82% / slope_proxy 5.72%
@@ -175,7 +175,7 @@
 
 ### EXK (Endeavour Silver)
 - Style: **밸류/베타 균형형 은광** | Static rank: 2 | Risk: Medium | Max signal: ENTRY
-- close: 8.50 | RSI14: 67.85 | ATR14%: 5.35%
+- close: 8.50 | RSI14: 67.85 | ATR14%: 5.36%
 - MA20/50/200 gap: 13.90% / 14.21% / -3.56%
 - 5D return: 2.91% | 20D drawdown: -3.08% | vol_ratio: 0.39
 - RS vs SILJ: gap 20.48% / slope_proxy 24.71%
@@ -219,7 +219,7 @@
 
 ### HL (Hecla Mining)
 - Style: **방어형 은광 코어** | Static rank: 4 | Risk: Low-Medium | Max signal: ENTRY
-- close: 11.69 | RSI14: 30.68 | ATR14%: 4.07%
+- close: 11.69 | RSI14: 30.68 | ATR14%: 4.08%
 - MA20/50/200 gap: -4.02% / -10.31% / -28.94%
 - 5D return: 1.39% | 20D drawdown: -11.97% | vol_ratio: 0.23
 - RS vs SILJ: gap -7.00% / slope_proxy -2.78%
@@ -241,7 +241,7 @@
 
 ### USAS (Americas Gold and Silver)
 - Style: **고품위 북미/antimony 옵션** | Static rank: 5 | Risk: Medium-High | Max signal: ENTRY
-- close: 2.17 | RSI14: 44.55 | ATR14%: 7.13%
+- close: 2.17 | RSI14: 44.55 | ATR14%: 7.14%
 - MA20/50/200 gap: 4.33% / -14.98% / -52.70%
 - 5D return: 6.90% | 20D drawdown: -5.24% | vol_ratio: 0.48
 - RS vs SILJ: gap -15.74% / slope_proxy -1.92%

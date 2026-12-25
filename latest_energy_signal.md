@@ -1,6 +1,6 @@
 # Energy Daily Signal Monitor
 
-- 실행시간(UTC): **2026-12-24 22:36:08**
+- 실행시간(UTC): **2026-12-25 02:45:27**
 
 ## Commodity Regime
 
@@ -18,7 +18,7 @@
 - **WTI_TREND_UP**: **False**
 - **BRENT_TREND_UP**: **False**
 - **OIL_TREND_UP**: **False**
-- **BRAZIL_RISK_OK**: **False**
+- **BRAZIL_RISK_OK**: **True**
 
 ## OXY
 
@@ -41,8 +41,8 @@
 
 ### Volume (if available)
 
-- volume: 2742658.00
-- volume_MA20: 8288557.90
+- volume: 2742700.00
+- volume_MA20: 8288560.00
 - volume_ratio: 0.33
 
 ### Checks
@@ -74,15 +74,15 @@
 
 ### Volume (if available)
 
-- volume: 4613352.00
-- volume_MA20: 18673062.60
+- volume: 4613400.00
+- volume_MA20: 18673065.00
 - volume_ratio: 0.25
 
 ### Checks
 
 - RISK_OK_SOFT: **True**
 - BRENT_TREND_UP: **False**
-- BRAZIL_RISK_OK: **False**
+- BRAZIL_RISK_OK: **True**
 - PBR_TREND_OK: **False**
 - PBR_PULLBACK_OK: **False**
 - PBR_RELATIVE_OK: **False**
@@ -108,8 +108,8 @@
 
 ### Volume (if available)
 
-- volume: 9563934.00
-- volume_MA20: 68175581.70
+- volume: 9563900.00
+- volume_MA20: 68175580.00
 - volume_ratio: 0.14
 
 ### Checks
@@ -142,8 +142,8 @@
 
 ### Volume (if available)
 
-- volume: 3972234.00
-- volume_MA20: 13197446.70
+- volume: 3972200.00
+- volume_MA20: 13197445.00
 - volume_ratio: 0.30
 
 ### Checks

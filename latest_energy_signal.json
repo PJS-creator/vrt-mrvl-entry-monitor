@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-25T15:01:14Z",
+  "generated_at_utc": "2026-12-25T22:36:10Z",
   "as_of": {
-    "run_time_utc": "2026-12-25 15:01:14"
+    "run_time_utc": "2026-12-25 22:36:10"
   },
   "data_warning": false,
   "warnings": [],
@@ -142,7 +142,7 @@
       "volume": 27997500.0
     },
     "BRL=X": {
-      "close": 5.6474,
+      "close": 5.6436,
       "latest_date": "2026-12-25",
       "volume": 0.0
     },

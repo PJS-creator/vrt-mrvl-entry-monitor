@@ -1,7 +1,7 @@
 # Silver Miners Daily Entry Monitor (VZLA / SCZM / HYMC)
 
 - 데이터 기준일(주가): **2026-12-24**
-- 실행시간(UTC): **2026-12-25 15:01:42**
+- 실행시간(UTC): **2026-12-25 22:36:37**
 
 ## Verdict
 ⏸ No entry today

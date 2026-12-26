@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-25T22:36:10Z",
+  "generated_at_utc": "2026-12-26T02:37:19Z",
   "as_of": {
-    "run_time_utc": "2026-12-25 22:36:10"
+    "run_time_utc": "2026-12-26 02:37:19"
   },
   "data_warning": false,
   "warnings": [],
@@ -93,7 +93,7 @@
     "WTI_TREND_UP": false,
     "BRENT_TREND_UP": false,
     "OIL_TREND_UP": false,
-    "BRAZIL_RISK_OK": true
+    "BRAZIL_RISK_OK": false
   },
   "prices": {
     "PBR": {
@@ -142,8 +142,8 @@
       "volume": 27997500.0
     },
     "BRL=X": {
-      "close": 5.6436,
-      "latest_date": "2026-12-25",
+      "close": 5.6452,
+      "latest_date": "2026-12-24",
       "volume": 0.0
     },
     "CL=F": {
@@ -221,7 +221,7 @@
       "checks": {
         "RISK_OK_SOFT": true,
         "BRENT_TREND_UP": false,
-        "BRAZIL_RISK_OK": true,
+        "BRAZIL_RISK_OK": false,
         "PBR_TREND_OK": false,
         "PBR_PULLBACK_OK": false,
         "PBR_RELATIVE_OK": false

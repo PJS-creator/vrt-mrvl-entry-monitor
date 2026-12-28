@@ -1,26 +1,26 @@
 {
-  "generated_at_utc": "2026-12-28T15:00:45Z",
+  "generated_at_utc": "2026-12-28T22:35:37Z",
   "as_of": {
     "price_date": "2026-12-28",
-    "run_time_utc": "2026-12-28 15:00:45"
+    "run_time_utc": "2026-12-28 22:35:37"
   },
   "data_warning": false,
   "warnings": [],
   "macro": {
     "BAMLH0A0HYM2": {
-      "latest": 3.55,
-      "change_4w_bp": -22.0,
-      "latest_date": "2026-12-23"
+      "latest": 3.53,
+      "change_4w_bp": -24.0,
+      "latest_date": "2026-12-24"
     },
     "BAMLC0A0CM": {
       "latest": 0.96,
       "change_4w_bp": -3.0,
-      "latest_date": "2026-12-23"
+      "latest_date": "2026-12-24"
     },
     "DFII10": {
-      "latest": 2.86,
-      "change_4w_bp": 7.0,
-      "latest_date": "2026-12-22"
+      "latest": 2.87,
+      "change_4w_bp": 14.0,
+      "latest_date": "2026-12-24"
     },
     "VIXCLS": {
       "latest": 14.82,
@@ -43,42 +43,42 @@
   },
   "prices": {
     "VRT": {
-      "close": 185.8901,
+      "close": 187.58,
       "latest_date": "2026-12-28"
     },
     "MRVL": {
-      "close": 158.8535,
+      "close": 161.91,
       "latest_date": "2026-12-28"
     },
     "SRVR": {
-      "close": 28.61,
+      "close": 28.7,
       "latest_date": "2026-12-28"
     },
     "SMH": {
-      "close": 444.12,
+      "close": 451.88,
       "latest_date": "2026-12-28"
     },
     "NVDA": {
-      "close": 139.42,
+      "close": 141.85,
       "latest_date": "2026-12-28"
     },
     "AVGO": {
-      "close": 396.57,
+      "close": 404.12,
       "latest_date": "2026-12-28"
     }
   },
   "signals": {
     "VRT": {
-      "ratio": 6.497382,
-      "ma60": 7.283646,
-      "gap": -0.107949,
+      "ratio": 6.535888,
+      "ma60": 7.284287,
+      "gap": -0.102742,
       "entry": true
     },
     "MRVL": {
-      "ratio": 0.357681,
-      "ma60": 0.371425,
-      "gap": -0.037002,
-      "ma60_slope_proxy": -0.02152,
+      "ratio": 0.358303,
+      "ma60": 0.371435,
+      "gap": -0.035356,
+      "ma60_slope_proxy": -0.02151,
       "entry": false
     }
   },

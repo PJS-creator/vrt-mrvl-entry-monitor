@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-28T03:01:06Z",
+  "generated_at_utc": "2026-12-28T15:01:03Z",
   "as_of": {
     "price_date": "2026-12-24",
-    "run_time_utc": "2026-12-28 03:01:06"
+    "run_time_utc": "2026-12-28 15:01:03"
   },
   "data_warning": false,
   "warnings": [],
@@ -18,9 +18,9 @@
       "latest_date": "2026-12-23"
     },
     "VIXCLS": {
-      "latest": 15.68,
-      "change_4w": -12.61,
-      "latest_date": "2026-12-23"
+      "latest": 14.82,
+      "change_4w": -11.98,
+      "latest_date": "2026-12-24"
     },
     "NFCI": {
       "latest": -0.438,

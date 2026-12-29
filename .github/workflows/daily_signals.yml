@@ -14,6 +14,7 @@ on:
 
 permissions:
   contents: write
+  actions: read
   issues: write
 
 concurrency:
@@ -21,8 +22,32 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  run-signals:
+  deduplicate:
     runs-on: ubuntu-latest
+    timeout-minutes: 2
+    outputs:
+      reuse: ${{ steps.receipt.outputs.reuse }}
+    steps:
+      - name: Avoid overlapping morning dispatch and schedule
+        id: receipt
+        if: inputs.n1_repair_from == ''
+        uses: actions/github-script@v8
+        with:
+          script: |
+            const {data} = await github.rest.actions.listWorkflowRuns({
+              ...context.repo, workflow_id:'daily_signals.yml', per_page:6
+            });
+            const prior = data.workflow_runs.find(r=>r.id!==context.runId && r.head_branch===context.ref.slice(11) &&
+              r.conclusion==='success' && Date.now()-Date.parse(r.created_at)<45*60000);
+            if (!prior) return;
+            const jobs = await github.rest.actions.listJobsForWorkflowRun({...context.repo,run_id:prior.id});
+            if(jobs.data.jobs.some(j=>j.conclusion==='success' && j.steps.some(s=>s.name==='Verify durable output' && s.conclusion==='success')))
+              core.setOutput('reuse','yes');
+  run-signals:
+    needs: deduplicate
+    if: needs.deduplicate.outputs.reuse != 'yes'
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -90,6 +115,7 @@ jobs:
         continue-on-error: true
         run: |
           python n1_validate_outputs.py
+          python verify_decision.py . n1
 
       - name: Mark rejected N1 output
         if: steps.n1_contract.outcome == 'failure'
@@ -140,7 +166,7 @@ jobs:
             latest_signal_all.md
           )
           if [ "$N1_VALID" = "true" ]; then
-            FILES+=(n1_latest_signal.json n1_latest_signal.md n1_latest_state_snapshot.json n1_liquidity_p_lineage.csv)
+            FILES+=(verified-evidence n1_latest_signal.json n1_latest_signal.md n1_latest_state_snapshot.json n1_liquidity_p_lineage.csv)
           fi
           if [ -f n1_run_status.json ]; then
             FILES+=(n1_run_status.json)
@@ -162,6 +188,12 @@ jobs:
             # A conflict must fail visibly and be regenerated from the new HEAD.
             git push origin "HEAD:${BRANCH}"
           fi
+
+      - name: Verify durable output
+        if: steps.n1.outcome == 'success' && steps.n1_contract.outcome == 'success'
+        run: |
+          git fetch origin "$GITHUB_REF_NAME"
+          git diff --quiet HEAD FETCH_HEAD -- n1_latest_signal.json n1_run_status.json n1_latest_state_snapshot.json verified-evidence/ latest_signal_all.md
 
       - name: Create Issue for today's report (always)
         if: always()
@@ -241,11 +273,23 @@ jobs:
               ``
             ].join('\n');
 
-            try {
-              await github.rest.issues.create({ owner, repo, title, body, assignees: [assignee] });
-            } catch (e) {
-              await github.rest.issues.create({ owner, repo, title, body });
+            const recent=await github.rest.issues.listForRepo({owner,repo,state:'all',per_page:50});
+            const prior=recent.data.find(i=>i.title===title&&!i.pull_request&&i.user?.login==='github-actions[bot]');
+            let issue;
+            if(prior){
+              if(workflowStatus!=='success' && prior.body?.includes('Workflow status: **success**'))
+                return core.warning('Preserving the last verified issue after a failed retry');
+              issue=await github.rest.issues.update({owner,repo,issue_number:prior.number,body});
+            }else{
+              try {
+                issue=await github.rest.issues.create({ owner, repo, title, body, assignees:[assignee] });
+              }catch(e){
+                if(e.status!==422) throw e;
+                issue=await github.rest.issues.create({owner,repo,title,body});
+              }
             }
+            const read=await github.rest.issues.get({owner,repo,issue_number:issue.data.number});
+            if(read.data.body?.trim()!==body.trim()) core.setFailed('Report readback mismatch');
 
       - name: Fail visibly when N1 was not validated
         if: always() && (steps.n1.outcome != 'success' || steps.n1_contract.outcome != 'success')

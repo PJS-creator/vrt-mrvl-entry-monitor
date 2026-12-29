@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-29T15:02:12.826392+00:00",
-  "validation_class": "B_WARN_NO_NEW_SESSION",
-  "signal_date": "2026-12-28",
-  "execution_date": "2026-12-29",
-  "new_completed_us_session": false,
+  "generated_at": "2026-12-29T22:37:15.967437+00:00",
+  "validation_class": "B_WARN",
+  "signal_date": "2026-12-29",
+  "execution_date": "2026-12-30",
+  "new_completed_us_session": true,
   "price_source_id": "tiingo",
-  "qqq_adjusted_close": 678.67,
-  "sma20": 657.561660562695,
-  "sma50": 670.804620469098,
-  "sma200": 687.0654544710014,
-  "wilder_rsi14": 55.983797976058234,
+  "qqq_adjusted_close": 674.72,
+  "sma20": 658.4473930653451,
+  "sma50": 670.127710056808,
+  "sma200": 687.4855584512005,
+  "wilder_rsi14": 54.31501274241353,
   "trend200_state": "DOWN",
   "recovery_state": true,
   "liquidity_p_raw_source_week": "2026-12-18",
@@ -17,7 +17,7 @@
   "liquidity_p_applied": 53.84615384615385,
   "liquidity_state": "MIXED",
   "comparison1_raw_state": "YELLOW",
-  "comparison1_raw_streak": 3,
+  "comparison1_raw_streak": 4,
   "comparison1_confirmed_state": "YELLOW",
   "comparison1_confirmed_target": "QLD",
   "comparison3_target": "TQQQ",
@@ -32,22 +32,16 @@
   "post_n1_execution_target": "TQQQ",
   "execution_target": "TQQQ",
   "entry_filter": "NA_NO_NEW_CASH_EVENT",
-  "action": "HOLD_PREVIOUS_VALIDATED_TARGET",
+  "action": "SHADOW_TARGET_UPDATE",
   "reason_codes": [
-    "NO_NEW_COMPLETED_US_SESSION"
+    "NEW_COMPLETED_US_SESSION"
   ],
   "data_missing": false,
   "warnings": [
-    "RECOVERY_CURRENT_PRICE_VINTAGE",
-    "RECOVERY_ALFRED_DAILY_VINTAGES"
+    "CBOE_FALLBACK:^VIX:STALE_OR_SHORT_PRICES:^VIX:2026-12-29",
+    "TIINGO_FALLBACK:^VIX:HTTPError"
   ],
   "rules_sha256": "9d014221412879e2c0c54ef2b8adb6c69d1da61e440fbc867e95055c70c35a0f",
-  "input_sha256": "ea2d919180d06731aee21230e63c9783ec31c35e1fbff1a280138f71bba7511a",
-  "state_sha256": "53a220138f9ae2dc7fcbf6cb8f6eb549c6a40fa7b5f32621614129baaf0100a7",
-  "recovery": {
-    "checkpoint_commit": "059cdce471eddac503445f10a45f85c48914fe56",
-    "from_signal_date": "2026-12-17",
-    "sessions": 6,
-    "price_vintage": "CURRENT_ADJUSTED_HISTORY"
-  }
+  "input_sha256": "78ea570f49e1e859dcb9165827cb39992aaa3bf48297de9eb205a3d03f5255bb",
+  "state_sha256": "62436ae7d9211971ec2de7bb455826340ddad23b5c7b90aceb8b0e0de090094d"
 }

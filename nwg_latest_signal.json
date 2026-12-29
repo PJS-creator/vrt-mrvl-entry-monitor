@@ -1,21 +1,21 @@
 {
-  "generated_at_utc": "2026-12-29T15:01:05Z",
+  "generated_at_utc": "2026-12-29T22:36:07Z",
   "as_of": {
     "price_date": "2026-12-29",
-    "run_time_utc": "2026-12-29 15:01:05"
+    "run_time_utc": "2026-12-29 22:36:07"
   },
   "data_warning": false,
   "warnings": [],
   "fred": {
     "BAMLH0A0HYM2": {
-      "latest": 3.53,
-      "change_4w": -24.0,
-      "latest_date": "2026-12-24"
+      "latest": 3.52,
+      "change_4w": -8.0,
+      "latest_date": "2026-12-28"
     },
     "BAMLC0A0CM": {
       "latest": 0.96,
-      "change_4w": -3.0,
-      "latest_date": "2026-12-24"
+      "change_4w": 0.0,
+      "latest_date": "2026-12-28"
     },
     "VIXCLS": {
       "latest": 15.43,
@@ -68,45 +68,45 @@
   },
   "prices": {
     "NWG.L": {
-      "close": 599.4,
+      "close": 602.2,
       "latest_date": "2026-12-29"
     },
     "^FTSE": {
-      "close": 10932.8301,
+      "close": 10945.4697,
       "latest_date": "2026-12-29"
     },
     "LLOY.L": {
-      "close": 94.66,
+      "close": 95.1,
       "latest_date": "2026-12-29"
     },
     "BARC.L": {
-      "close": 408.95,
+      "close": 410.35,
       "latest_date": "2026-12-29"
     },
     "HSBA.L": {
-      "close": 1220.6,
+      "close": 1215.4,
       "latest_date": "2026-12-29"
     }
   },
   "signals": {
     "NWG": {
-      "close": 599.4,
-      "ma50": 597.868,
-      "ma200": 628.3298,
-      "gap50": 0.002562,
-      "gap200": -0.046042
+      "close": 602.2,
+      "ma50": 597.924,
+      "ma200": 628.3438,
+      "gap50": 0.007151,
+      "gap200": -0.041607
     },
     "RS_FTSE": {
-      "ratio": 0.054826,
-      "ma60": 0.056734,
-      "gap": -0.033632,
-      "ma60_slope_proxy": -0.003477
+      "ratio": 0.055018,
+      "ma60": 0.056737,
+      "gap": -0.030293,
+      "ma60_slope_proxy": -0.003474
     },
     "RS_PEERS": {
-      "ratio": 1.042912,
-      "ma60": 1.003904,
-      "gap": 0.038857,
-      "ma60_slope_proxy": 0.010012
+      "ratio": 1.04983,
+      "ma60": 1.004019,
+      "gap": 0.045628,
+      "ma60_slope_proxy": 0.010128
     }
   },
   "checks": {

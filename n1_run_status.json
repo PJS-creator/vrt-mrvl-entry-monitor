@@ -1,9 +1,9 @@
 {
-  "attempted_at": "2026-12-29T15:02:12.826392+00:00",
+  "attempted_at": "2026-12-29T22:37:15.967437+00:00",
   "status": "VALIDATED",
   "data_missing": false,
-  "signal_date": "2026-12-28",
+  "signal_date": "2026-12-29",
   "execution_target": "TQQQ",
-  "signal_sha256": "b80f53069b13b0c762cd5f7d0f586bd53b7be4b2bf15fb80c999d23ed81d3539",
-  "state_sha256": "53a220138f9ae2dc7fcbf6cb8f6eb549c6a40fa7b5f32621614129baaf0100a7"
+  "signal_sha256": "afe89f3742b0134b888809cd2f628cf7f2a92eaf3f7585d9a432b414ba394fbe",
+  "state_sha256": "62436ae7d9211971ec2de7bb455826340ddad23b5c7b90aceb8b0e0de090094d"
 }

@@ -21,7 +21,9 @@ def test_daily_workflow_retains_schedule_and_requires_explicit_repair():
     assert workflow["on"]["workflow_dispatch"]["inputs"]["n1_repair_from"]["default"] == ""
     command = steps["Generate validated N1 signal"]["run"]
     assert '--repair-from "$N1_REPAIR_FROM"' in command
-    assert steps["Validate N1 output contract"]["run"].strip() == "python n1_validate_outputs.py"
+    assert steps["Validate N1 output contract"]["run"].strip().splitlines() == [
+        "python n1_validate_outputs.py", "python verify_decision.py . n1"]
+    assert "git diff --quiet" in steps["Verify durable output"]["run"]
     assert steps["Fail visibly when N1 was not validated"]["if"].startswith("always()")
     assert "exit 1" in steps["Fail visibly when N1 was not validated"]["run"]
     assert "OUTPUT_CONTRACT_REJECTED" in steps["Mark rejected N1 output"]["run"]
@@ -31,7 +33,7 @@ def test_commit_does_not_publish_failed_n1_or_rebase_stale_state():
     _, steps = workflow_steps()
     command = steps["Commit and push if changed"]["run"]
     assert 'if [ "$N1_VALID" = "true" ]; then' in command
-    assert "FILES+=(n1_latest_signal.json" in command
+    assert "FILES+=(verified-evidence n1_latest_signal.json" in command
     assert "pull --rebase" not in command
     assert 'git push origin "HEAD:${BRANCH}"' in command
 

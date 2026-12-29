@@ -13,7 +13,14 @@ const fakeRequire = (name) => {
 };
 const context = { repo: { owner: 'test-owner', repo: 'test-repo' }, actor: 'test-owner', runId: 1 };
 const processStub = { env: { N1_VALID: String(input.valid), JOB_STATUS: 'success', GITHUB_SERVER_URL: 'https://github.test' } };
-const github = { rest: { issues: { create: async (data) => { issue = data; } } } };
+const github = { rest: { issues: {
+  listForRepo: async () => ({data:[]}),
+  create: async (data) => { issue = data; return {data:{number:1}}; },
+  get: async ({issue_number}) => {
+    if(issue_number!==1 || !issue) throw new Error("Missing persisted issue");
+    return {data:issue};
+  }
+} } };
 render(fakeRequire, context, processStub, github).then(() => {
   process.stdout.write(JSON.stringify(issue));
 }).catch((error) => {

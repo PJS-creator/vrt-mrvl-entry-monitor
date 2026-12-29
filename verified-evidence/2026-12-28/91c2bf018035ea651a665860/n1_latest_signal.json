@@ -1,0 +1,53 @@
+{
+  "generated_at": "2026-12-29T15:02:12.826392+00:00",
+  "validation_class": "B_WARN_NO_NEW_SESSION",
+  "signal_date": "2026-12-28",
+  "execution_date": "2026-12-29",
+  "new_completed_us_session": false,
+  "price_source_id": "tiingo",
+  "qqq_adjusted_close": 678.67,
+  "sma20": 657.561660562695,
+  "sma50": 670.804620469098,
+  "sma200": 687.0654544710014,
+  "wilder_rsi14": 55.983797976058234,
+  "trend200_state": "DOWN",
+  "recovery_state": true,
+  "liquidity_p_raw_source_week": "2026-12-18",
+  "liquidity_p_applied_row_week": "2026-12-25",
+  "liquidity_p_applied": 53.84615384615385,
+  "liquidity_state": "MIXED",
+  "comparison1_raw_state": "YELLOW",
+  "comparison1_raw_streak": 3,
+  "comparison1_confirmed_state": "YELLOW",
+  "comparison1_confirmed_target": "QLD",
+  "comparison3_target": "TQQQ",
+  "red_router_active": false,
+  "router_asset": null,
+  "router_entry_date": null,
+  "final_regime": "MIXED",
+  "active_engine": "COMPARISON3",
+  "base_execution_target": "TQQQ",
+  "n1_overlay_active": false,
+  "n1_overlay_reason_code": null,
+  "post_n1_execution_target": "TQQQ",
+  "execution_target": "TQQQ",
+  "entry_filter": "NA_NO_NEW_CASH_EVENT",
+  "action": "HOLD_PREVIOUS_VALIDATED_TARGET",
+  "reason_codes": [
+    "NO_NEW_COMPLETED_US_SESSION"
+  ],
+  "data_missing": false,
+  "warnings": [
+    "RECOVERY_CURRENT_PRICE_VINTAGE",
+    "RECOVERY_ALFRED_DAILY_VINTAGES"
+  ],
+  "rules_sha256": "9d014221412879e2c0c54ef2b8adb6c69d1da61e440fbc867e95055c70c35a0f",
+  "input_sha256": "ea2d919180d06731aee21230e63c9783ec31c35e1fbff1a280138f71bba7511a",
+  "state_sha256": "53a220138f9ae2dc7fcbf6cb8f6eb549c6a40fa7b5f32621614129baaf0100a7",
+  "recovery": {
+    "checkpoint_commit": "059cdce471eddac503445f10a45f85c48914fe56",
+    "from_signal_date": "2026-12-17",
+    "sessions": 6,
+    "price_vintage": "CURRENT_ADJUSTED_HISTORY"
+  }
+}

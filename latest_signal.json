@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-29T12:16:21Z",
+  "generated_at_utc": "2026-12-29T15:00:56Z",
   "as_of": {
-    "price_date": "2026-12-28",
-    "run_time_utc": "2026-12-29 12:16:21"
+    "price_date": "2026-12-29",
+    "run_time_utc": "2026-12-29 15:00:56"
   },
   "data_warning": false,
   "warnings": [],
@@ -23,9 +23,9 @@
       "latest_date": "2026-12-24"
     },
     "VIXCLS": {
-      "latest": 14.82,
-      "change_4w_bp": -1198.0,
-      "latest_date": "2026-12-24"
+      "latest": 15.43,
+      "change_4w_bp": -642.0,
+      "latest_date": "2026-12-28"
     },
     "NFCI": {
       "latest": -0.438,
@@ -43,42 +43,42 @@
   },
   "prices": {
     "VRT": {
-      "close": 187.58,
-      "latest_date": "2026-12-28"
+      "close": 186.14,
+      "latest_date": "2026-12-29"
     },
     "MRVL": {
-      "close": 161.91,
-      "latest_date": "2026-12-28"
+      "close": 160.2,
+      "latest_date": "2026-12-29"
     },
     "SRVR": {
-      "close": 28.7,
-      "latest_date": "2026-12-28"
+      "close": 28.88,
+      "latest_date": "2026-12-29"
     },
     "SMH": {
-      "close": 451.88,
-      "latest_date": "2026-12-28"
+      "close": 447.965,
+      "latest_date": "2026-12-29"
     },
     "NVDA": {
-      "close": 141.85,
-      "latest_date": "2026-12-28"
+      "close": 141.375,
+      "latest_date": "2026-12-29"
     },
     "AVGO": {
-      "close": 404.12,
-      "latest_date": "2026-12-28"
+      "close": 403.28,
+      "latest_date": "2026-12-29"
     }
   },
   "signals": {
     "VRT": {
-      "ratio": 6.535888,
-      "ma60": 7.284287,
-      "gap": -0.102742,
+      "ratio": 6.445291,
+      "ma60": 7.243168,
+      "gap": -0.110156,
       "entry": true
     },
     "MRVL": {
-      "ratio": 0.358303,
-      "ma60": 0.371435,
-      "gap": -0.035356,
-      "ma60_slope_proxy": -0.02151,
+      "ratio": 0.357617,
+      "ma60": 0.370182,
+      "gap": -0.033941,
+      "ma60_slope_proxy": -0.021841,
       "entry": false
     }
   },

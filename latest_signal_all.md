@@ -15,7 +15,7 @@
 
 # QQQ / QLD Timing Monitor
 
-- 실행시간(UTC): **2026-12-29 04:24:50**
+- 실행시간(UTC): **2026-12-29 10:12:04**
 - 데이터 기준일(일봉): **2026-12-28**
 - 데이터 기준일(주봉): **2026-12-28**
 - VXN 기준일: **2026-12-24** / source: `FRED: VXNCLS`
@@ -80,7 +80,7 @@
 # Daily Signal Monitor
 
 - 데이터 기준일(주가): **2026-12-28**
-- 실행시간(UTC): **2026-12-29 04:23:37**
+- 실행시간(UTC): **2026-12-29 10:10:39**
 
 ## MacroGreen
 - **MacroGreen**: **True**
@@ -114,8 +114,8 @@
 
 # NatWest Daily Entry Monitor
 
-- 데이터 기준일(주가): **2026-12-24**
-- 실행시간(UTC): **2026-12-29 04:23:46**
+- 데이터 기준일(주가): **2026-12-29**
+- 실행시간(UTC): **2026-12-29 10:10:52**
 
 ## Verdict
 ⏸ No entry today
@@ -134,13 +134,13 @@
 - CURVE_10s5s: 36.49 bp / 4주 변화 1.71 bp
 
 ## NWG Price
-- close: 598.0
-- MA50: 599.2 / gap50: -0.20%
-- MA200: 628.1572 / gap200: -4.80%
+- close: 601.0
+- MA50: 597.9 / gap50: 0.52%
+- MA200: 628.3378 / gap200: -4.35%
 
 ## Relative Strength
-- RS vs FTSE gap: -3.88% / slope_proxy: -0.003477
-- RS vs Peers gap: 3.07% / slope_proxy: 0.010187
+- RS vs FTSE gap: -3.22% / slope_proxy: -0.003476
+- RS vs Peers gap: 3.67% / slope_proxy: 0.009975
 
 ## Why not today?
 - CurveGreen=FALSE
@@ -153,15 +153,15 @@
 
 # Energy Daily Signal Monitor
 
-- 실행시간(UTC): **2026-12-29 04:24:00**
+- 실행시간(UTC): **2026-12-29 10:11:09**
 
 ## Commodity Regime
 
-- WTI ref (CL=F): 80.97 / 5D -0.34%
-- Brent ref (BZ=F): 89.08 / 5D -1.04%
+- WTI ref (CL=F): 80.85 / 5D -1.33%
+- Brent ref (BZ=F): 88.80 / 5D -2.00%
 - Brent Tier: **80-90**
-- Brent-WTI spread: 8.11
-- Gas ref (NG=F): 2.73 / 5D -23.52%
+- Brent-WTI spread: 7.95
+- Gas ref (NG=F): 2.77 / 5D -20.92%
 
 ## Gates
 
@@ -318,8 +318,8 @@
 
 # Silver Miners Daily Entry Monitor (VZLA / SCZM / HYMC)
 
-- 데이터 기준일(주가): **2026-12-28**
-- 실행시간(UTC): **2026-12-29 04:24:22**
+- 데이터 기준일(주가): **2026-12-29**
+- 실행시간(UTC): **2026-12-29 10:11:31**
 
 ## Verdict
 ⏸ No entry today
@@ -363,7 +363,7 @@
 - close: 8.55 | RSI14: 56.96218 | ATR14%: 6.33%
 - MA20 gap: 4.49% | MA50 gap: 11.59% | MA200 gap: 6.79%
 - vol_ratio(Volume/Vol20): 0.435887 | gap_open: 3.30%
-- SilverMarginGate: SI=42.709999 / watch>=32.0:True / entry>=35.0:True
+- SilverMarginGate: SI=42.875 / watch>=32.0:True / entry>=35.0:True
 - RS vs SILJ gap: 18.54% / slope_proxy: 0.021932
 - Checks:
   - trend_ok: **False**
@@ -404,7 +404,7 @@
 
 # Precious Miners Daily Entry Monitor (Gold / Silver)
 
-- 실행시간(UTC): **2026-12-29 04:24:48**
+- 실행시간(UTC): **2026-12-29 10:12:00**
 - 데이터 기준일(주가): **2026-12-28**
 
 ## Verdict

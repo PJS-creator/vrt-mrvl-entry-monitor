@@ -1,6 +1,6 @@
 # Precious Miners Daily Entry Monitor (Gold / Silver)
 
-- 실행시간(UTC): **2026-12-28 22:37:05**
+- 실행시간(UTC): **2026-12-29 03:02:08**
 - 데이터 기준일(주가): **2026-12-28**
 
 ## Verdict
@@ -41,7 +41,7 @@
 - Style: **생산+성장 핵심 알파** | Static rank: 1 | Risk: Medium-High | Max signal: ENTRY
 - close: 7.75 | RSI14: 51.27 | ATR14%: 4.04%
 - MA20/50/200 gap: 3.25% / 2.38% / -4.08%
-- 5D return: 3.20% | 20D drawdown: -1.15% | vol_ratio: 0.48
+- 5D return: 3.20% | 20D drawdown: -1.15% | vol_ratio: 0.75
 - RS vs GDXJ: gap 6.59% / slope_proxy 9.73%
 - FundamentalScore: 88 | TechnicalScore: 40 | RegimeScore: 55 | OverallScore: **64.6**
 - Checks:
@@ -177,7 +177,7 @@
 - Style: **공격형 은 가격 레버리지** | Static rank: 3 | Risk: High | Max signal: ENTRY
 - close: 8.55 | RSI14: 51.21 | ATR14%: 6.05%
 - MA20/50/200 gap: 4.49% / 11.59% / 6.79%
-- 5D return: 0.35% | 20D drawdown: -2.73% | vol_ratio: 0.43
+- 5D return: 0.35% | 20D drawdown: -2.73% | vol_ratio: 0.44
 - RS vs SILJ: gap 18.54% / slope_proxy 0.31%
 - FundamentalScore: 74 | TechnicalScore: 40 | RegimeScore: 55 | OverallScore: **58.3**
 - Checks:
@@ -221,7 +221,7 @@
 - Style: **방어형 은광 코어** | Static rank: 4 | Risk: Low-Medium | Max signal: ENTRY
 - close: 11.59 | RSI14: 27.30 | ATR14%: 4.02%
 - MA20/50/200 gap: -4.63% / -10.54% / -29.35%
-- 5D return: -0.94% | 20D drawdown: -12.73% | vol_ratio: 0.52
+- 5D return: -0.94% | 20D drawdown: -12.73% | vol_ratio: 0.53
 - RS vs SILJ: gap -6.41% / slope_proxy -4.33%
 - FundamentalScore: 78 | TechnicalScore: 15 | RegimeScore: 55 | OverallScore: **51.4**
 - Checks:
@@ -241,9 +241,9 @@
 
 ### USAS (Americas Gold and Silver)
 - Style: **고품위 북미/antimony 옵션** | Static rank: 5 | Risk: Medium-High | Max signal: ENTRY
-- close: 2.15 | RSI14: 47.57 | ATR14%: 7.13%
+- close: 2.15 | RSI14: 47.57 | ATR14%: 7.14%
 - MA20/50/200 gap: 3.56% / -14.61% / -52.84%
-- 5D return: 5.91% | 20D drawdown: -6.11% | vol_ratio: 0.55
+- 5D return: 5.91% | 20D drawdown: -6.11% | vol_ratio: 0.56
 - RS vs SILJ: gap -14.73% / slope_proxy -1.83%
 - FundamentalScore: 68 | TechnicalScore: 15 | RegimeScore: 55 | OverallScore: **46.9**
 - Checks:

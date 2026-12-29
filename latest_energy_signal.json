@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-29T03:01:10Z",
+  "generated_at_utc": "2026-12-29T04:24:00Z",
   "as_of": {
-    "run_time_utc": "2026-12-29 03:01:10"
+    "run_time_utc": "2026-12-29 04:24:00"
   },
   "data_warning": false,
   "warnings": [],
@@ -70,19 +70,19 @@
   "commodity_refs": {
     "WTI": {
       "source": "CL=F",
-      "close": 80.79,
-      "ret5d": -0.005662
+      "close": 80.97,
+      "ret5d": -0.003446
     },
     "Brent": {
       "source": "BZ=F",
-      "close": 88.9,
-      "ret5d": -0.012442,
+      "close": 89.08,
+      "ret5d": -0.010442,
       "tier": "80-90"
     },
     "HenryHub_or_NG": {
       "source": "NG=F",
-      "close": 2.75,
-      "ret5d": -0.229908
+      "close": 2.731,
+      "ret5d": -0.235228
     },
     "Brent_WTI_spread": 8.11
   },
@@ -147,19 +147,19 @@
       "volume": 0.0
     },
     "CL=F": {
-      "close": 80.79,
+      "close": 80.97,
       "latest_date": "2026-12-28",
-      "volume": 7509.0
+      "volume": 9522.0
     },
     "BZ=F": {
-      "close": 88.9,
+      "close": 89.08,
       "latest_date": "2026-12-28",
-      "volume": 1216.0
+      "volume": 1423.0
     },
     "NG=F": {
-      "close": 2.75,
+      "close": 2.731,
       "latest_date": "2026-12-28",
-      "volume": 2846.0
+      "volume": 5269.0
     }
   },
   "signals": {

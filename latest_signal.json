@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-29T22:35:55Z",
+  "generated_at_utc": "2026-12-30T02:58:56Z",
   "as_of": {
     "price_date": "2026-12-29",
-    "run_time_utc": "2026-12-29 22:35:55"
+    "run_time_utc": "2026-12-30 02:58:56"
   },
   "data_warning": false,
   "warnings": [],
@@ -76,9 +76,9 @@
     },
     "MRVL": {
       "ratio": 0.35948,
-      "ma60": 0.370213,
-      "gap": -0.02899,
-      "ma60_slope_proxy": -0.02181,
+      "ma60": 0.37035,
+      "gap": -0.029349,
+      "ma60_slope_proxy": -0.021821,
       "entry": false
     }
   },

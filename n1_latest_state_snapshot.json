@@ -1,5 +1,5 @@
 {
-  "signal_date": "2026-12-29",
+  "signal_date": "2026-12-30",
   "trend200_state": "DOWN",
   "recovery_state": true,
   "liquidity_state": "MIXED",
@@ -7,7 +7,7 @@
   "comparison1_candidate_state": null,
   "comparison1_candidate_count": 0,
   "comparison1_last_raw_state": "YELLOW",
-  "comparison1_raw_streak": 4,
+  "comparison1_raw_streak": 5,
   "comparison3_target": "TQQQ",
   "router_latch_active": false,
   "router_asset": null,

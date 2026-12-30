@@ -1,0 +1,9 @@
+{
+  "attempted_at": "2026-12-30T22:37:27.168241+00:00",
+  "status": "VALIDATED",
+  "data_missing": false,
+  "signal_date": "2026-12-30",
+  "execution_target": "TQQQ",
+  "signal_sha256": "94d93229b790b1c9269cc3bc75f477660d489deafe063cd5426f0f031d4622ef",
+  "state_sha256": "d5ef6163913978a549dc509cd1c4cd97f18e6d66d7a4cea62a662fcb624f63aa"
+}

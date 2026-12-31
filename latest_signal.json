@@ -1,26 +1,26 @@
 {
-  "generated_at_utc": "2026-12-31T15:00:50Z",
+  "generated_at_utc": "2026-12-31T22:35:31Z",
   "as_of": {
     "price_date": "2026-12-31",
-    "run_time_utc": "2026-12-31 15:00:50"
+    "run_time_utc": "2026-12-31 22:35:31"
   },
   "data_warning": false,
   "warnings": [],
   "macro": {
     "BAMLH0A0HYM2": {
-      "latest": 3.51,
-      "change_4w_bp": 0.0,
-      "latest_date": "2026-12-29"
+      "latest": 3.56,
+      "change_4w_bp": 8.0,
+      "latest_date": "2026-12-30"
     },
     "BAMLC0A0CM": {
       "latest": 0.96,
-      "change_4w_bp": 1.0,
-      "latest_date": "2026-12-29"
+      "change_4w_bp": 2.0,
+      "latest_date": "2026-12-30"
     },
     "DFII10": {
-      "latest": 2.89,
-      "change_4w_bp": 1.0,
-      "latest_date": "2026-12-29"
+      "latest": 2.9,
+      "change_4w_bp": -1.0,
+      "latest_date": "2026-12-30"
     },
     "VIXCLS": {
       "latest": 16.82,
@@ -43,42 +43,42 @@
   },
   "prices": {
     "VRT": {
-      "close": 177.99,
+      "close": 176.13,
       "latest_date": "2026-12-31"
     },
     "MRVL": {
-      "close": 156.41,
+      "close": 155.54,
       "latest_date": "2026-12-31"
     },
     "SRVR": {
-      "close": 27.9,
+      "close": 27.72,
       "latest_date": "2026-12-31"
     },
     "SMH": {
-      "close": 434.96,
+      "close": 431.04,
       "latest_date": "2026-12-31"
     },
     "NVDA": {
-      "close": 136.36,
+      "close": 134.85,
       "latest_date": "2026-12-31"
     },
     "AVGO": {
-      "close": 390.775,
+      "close": 386.85,
       "latest_date": "2026-12-31"
     }
   },
   "signals": {
     "VRT": {
-      "ratio": 6.37957,
-      "ma60": 7.163134,
-      "gap": -0.109388,
+      "ratio": 6.353896,
+      "ma60": 7.162706,
+      "gap": -0.11292,
       "entry": true
     },
     "MRVL": {
-      "ratio": 0.359596,
-      "ma60": 0.36763,
-      "gap": -0.021852,
-      "ma60_slope_proxy": -0.022534,
+      "ratio": 0.360848,
+      "ma60": 0.367651,
+      "gap": -0.018502,
+      "ma60_slope_proxy": -0.022513,
       "entry": false
     }
   },

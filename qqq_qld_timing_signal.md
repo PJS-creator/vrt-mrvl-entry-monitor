@@ -1,41 +1,41 @@
 # QQQ / QLD Timing Monitor
 
-- 실행시간(UTC): **2026-12-31 03:02:22**
-- 데이터 기준일(일봉): **2026-12-30**
+- 실행시간(UTC): **2026-12-31 15:02:15**
+- 데이터 기준일(일봉): **2026-12-31**
 - 데이터 기준일(주봉): **2026-12-28**
-- VXN 기준일: **2026-12-29** / source: `FRED: VXNCLS`
+- VXN 기준일: **2026-12-30** / source: `FRED: VXNCLS`
 
 ## Verdict
 
-**✅ QLD/TIGER 레버리지 매수 허용**
-- Regime: **A: QLD 본격 허용**
+**⏸ QLD/TIGER 레버리지 대기**
+- Regime: **G: 중립, QQQ 중심**
 
 ## Recommended monthly buy amount
 
 - 월 적립 예산: **2,000,000원**
-- TIGER 미국나스닥100 (133690) / QQQ 역할: **1,200,000원** (60%)
-- TIGER 미국나스닥100레버리지(합성) (418660) / QLD 역할: **800,000원** (40%)
-- 대기자금: **0원** (0%)
+- TIGER 미국나스닥100 (133690) / QQQ 역할: **1,500,000원** (75%)
+- TIGER 미국나스닥100레버리지(합성) (418660) / QLD 역할: **0원** (0%)
+- 대기자금: **500,000원** (25%)
 
 ## Weekly gate: 큰 환경
 
-- QQQ close: 669.63
-- Weekly RSI14: **47.95**
-- 52W MA: 671.05 / gap: **-0.21%**
-- 104W MA gap: **10.15%**
-- 52W MA 13W slope: **2.50%**
-- VXN: **21.71** / 5D change: -0.99
+- QQQ close: 666.33
+- Weekly RSI14: **47.37**
+- 52W MA: 670.99 / gap: **-0.69%**
+- 104W MA gap: **9.61%**
+- 52W MA 13W slope: **2.49%**
+- VXN: **23.05** / 5D change: -0.67
 
 ## Daily trigger: 실제 매수 타이밍
 
-- QQQ close: 669.63
-- Daily RSI14: **52.16**
-- 20D gap: **1.69%**
-- 50D gap: **0.07%**
-- 200D gap: **-2.65%**
-- MACD hist: 3.9364 / change: -1.0158
-- ATR14%: **2.16%**
-- 20D high drawdown: **-1.65%**
+- QQQ close: 666.29
+- Daily RSI14: **50.73**
+- 20D gap: **1.18%**
+- 50D gap: **-0.28%**
+- 200D gap: **-3.18%**
+- MACD hist: 2.8874 / change: -1.0489
+- ATR14%: **2.08%**
+- 20D high drawdown: **-2.14%**
 
 ## Checks
 
@@ -43,7 +43,7 @@
 - weekly_small: **False**
 - weekly_overheated: **False**
 - weekly_panic: **False**
-- daily_a: **True**
+- daily_a: **False**
 - daily_b: **False**
 - daily_overheated: **False**
 - rebound_after_panic: **False**

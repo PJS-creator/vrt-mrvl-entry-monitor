@@ -1,6 +1,6 @@
 # Precious Miners Daily Entry Monitor (Gold / Silver)
 
-- 실행시간(UTC): **2026-12-30 22:37:23**
+- 실행시간(UTC): **2026-12-31 03:02:19**
 - 데이터 기준일(주가): **2026-12-30**
 
 ## Verdict
@@ -41,7 +41,7 @@
 - Style: **생산+성장 핵심 알파** | Static rank: 1 | Risk: Medium-High | Max signal: ENTRY
 - close: 7.38 | RSI14: 37.65 | ATR14%: 4.14%
 - MA20/50/200 gap: -2.02% / -1.69% / -8.72%
-- 5D return: -3.28% | 20D drawdown: -5.87% | vol_ratio: 0.57
+- 5D return: -3.28% | 20D drawdown: -5.87% | vol_ratio: 0.60
 - RS vs GDXJ: gap 6.01% / slope_proxy 10.00%
 - FundamentalScore: 88 | TechnicalScore: 40 | RegimeScore: 30 | OverallScore: **59.6**
 - Checks:
@@ -131,9 +131,9 @@
 
 ### AYA (Aya Gold & Silver)
 - Style: **품질형 은광 코어** | Static rank: 1 | Risk: Medium | Max signal: ENTRY
-- close: 20.77 | RSI14: 26.66 | ATR14%: 4.88%
+- close: 20.77 | RSI14: 26.66 | ATR14%: 4.89%
 - MA20/50/200 gap: -7.66% / -8.93% / -4.47%
-- 5D return: -5.68% | 20D drawdown: -14.49% | vol_ratio: 0.62
+- 5D return: -5.68% | 20D drawdown: -14.49% | vol_ratio: 0.69
 - RS vs SILJ: gap 3.51% / slope_proxy 2.36%
 - FundamentalScore: 86 | TechnicalScore: 40 | RegimeScore: 30 | OverallScore: **58.7**
 - Checks:
@@ -153,9 +153,9 @@
 
 ### EXK (Endeavour Silver)
 - Style: **밸류/베타 균형형 은광** | Static rank: 2 | Risk: Medium | Max signal: ENTRY
-- close: 7.91 | RSI14: 56.05 | ATR14%: 5.57%
+- close: 7.91 | RSI14: 56.05 | ATR14%: 5.56%
 - MA20/50/200 gap: 3.31% / 6.38% / -9.92%
-- 5D return: -5.50% | 20D drawdown: -9.81% | vol_ratio: 0.67
+- 5D return: -5.50% | 20D drawdown: -9.81% | vol_ratio: 0.70
 - RS vs SILJ: gap 21.30% / slope_proxy 28.08%
 - FundamentalScore: 82 | TechnicalScore: 40 | RegimeScore: 30 | OverallScore: **56.9**
 - Checks:
@@ -177,7 +177,7 @@
 - Style: **공격형 은 가격 레버리지** | Static rank: 3 | Risk: High | Max signal: ENTRY
 - close: 8.08 | RSI14: 44.84 | ATR14%: 6.36%
 - MA20/50/200 gap: -0.70% / 5.57% / 1.04%
-- 5D return: -1.10% | 20D drawdown: -8.08% | vol_ratio: 0.53
+- 5D return: -1.10% | 20D drawdown: -8.08% | vol_ratio: 0.54
 - RS vs SILJ: gap 20.21% / slope_proxy 6.71%
 - FundamentalScore: 74 | TechnicalScore: 40 | RegimeScore: 30 | OverallScore: **53.3**
 - Checks:
@@ -199,7 +199,7 @@
 - Style: **최고 명목 업사이드 / 보안 리스크** | Static rank: 7 | Risk: Very High | Max signal: WATCH
 - close: 2.98 | RSI14: 39.20 | ATR14%: 5.59%
 - MA20/50/200 gap: -6.50% / -4.76% / -13.00%
-- 5D return: -7.45% | 20D drawdown: -10.51% | vol_ratio: 0.82
+- 5D return: -7.45% | 20D drawdown: -10.51% | vol_ratio: 0.83
 - RS vs SILJ: gap 9.25% / slope_proxy 4.05%
 - FundamentalScore: 72 | TechnicalScore: 40 | RegimeScore: 30 | OverallScore: **52.4**
 - Checks:
@@ -221,7 +221,7 @@
 - Style: **방어형 은광 코어** | Static rank: 4 | Risk: Low-Medium | Max signal: ENTRY
 - close: 11.03 | RSI14: 18.31 | ATR14%: 3.98%
 - MA20/50/200 gap: -8.32% / -13.79% / -32.41%
-- 5D return: -3.58% | 20D drawdown: -16.94% | vol_ratio: 0.82
+- 5D return: -3.58% | 20D drawdown: -16.94% | vol_ratio: 0.83
 - RS vs SILJ: gap -3.24% / slope_proxy -1.96%
 - FundamentalScore: 78 | TechnicalScore: 15 | RegimeScore: 30 | OverallScore: **46.4**
 - Checks:
@@ -241,9 +241,9 @@
 
 ### USAS (Americas Gold and Silver)
 - Style: **고품위 북미/antimony 옵션** | Static rank: 5 | Risk: Medium-High | Max signal: ENTRY
-- close: 2.01 | RSI14: 43.00 | ATR14%: 7.16%
+- close: 2.01 | RSI14: 43.00 | ATR14%: 7.18%
 - MA20/50/200 gap: -2.31% / -17.91% / -55.38%
-- 5D return: -1.47% | 20D drawdown: -12.23% | vol_ratio: 0.93
+- 5D return: -1.47% | 20D drawdown: -12.23% | vol_ratio: 0.96
 - RS vs SILJ: gap -12.25% / slope_proxy 0.71%
 - FundamentalScore: 68 | TechnicalScore: 15 | RegimeScore: 30 | OverallScore: **41.9**
 - Checks:
@@ -287,7 +287,7 @@
 - Style: **재무 안정형 소형 은광** | Static rank: 6 | Risk: Medium | Max signal: ENTRY
 - close: 3.73 | RSI14: 34.39 | ATR14%: 5.48%
 - MA20/50/200 gap: -5.15% / -10.81% / -36.58%
-- 5D return: -2.36% | 20D drawdown: -11.61% | vol_ratio: 0.84
+- 5D return: -2.36% | 20D drawdown: -11.61% | vol_ratio: 0.86
 - RS vs SILJ: gap -0.07% / slope_proxy 3.41%
 - FundamentalScore: 60 | TechnicalScore: 15 | RegimeScore: 30 | OverallScore: **38.2**
 - Checks:

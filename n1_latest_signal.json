@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-30T22:37:27.168241+00:00",
-  "validation_class": "B_WARN",
+  "generated_at": "2026-12-31T03:02:22.661814+00:00",
+  "validation_class": "B_WARN_NO_NEW_SESSION",
   "signal_date": "2026-12-30",
   "execution_date": "2026-12-31",
-  "new_completed_us_session": true,
+  "new_completed_us_session": false,
   "price_source_id": "tiingo",
   "qqq_adjusted_close": 669.63,
   "sma20": 658.486656909605,
@@ -32,9 +32,9 @@
   "post_n1_execution_target": "TQQQ",
   "execution_target": "TQQQ",
   "entry_filter": "NA_NO_NEW_CASH_EVENT",
-  "action": "SHADOW_TARGET_UPDATE",
+  "action": "HOLD_PREVIOUS_VALIDATED_TARGET",
   "reason_codes": [
-    "NEW_COMPLETED_US_SESSION"
+    "NO_NEW_COMPLETED_US_SESSION"
   ],
   "data_missing": false,
   "warnings": [

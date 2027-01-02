@@ -1,0 +1,11 @@
+{
+  "digests": {
+    "n1_latest_signal.json": "74497bf04ba9c637fde446abd8f5d3ec11f50d25c8ffe4f6e96ffc6ede543573",
+    "n1_latest_signal.md": "f3225ae11301d51f0e3168d446e62ab3e406bab21fca9781793b1776720ffcbd",
+    "n1_latest_state_snapshot.json": "3f4edb423ac06bbcc963d8184fde912e65a200ba3afed8eaf40b8b21f38776b0",
+    "n1_liquidity_p_lineage.csv": "1061b533a104c67f71efd4a8e80092986a8438e3b0c5a66917026a7a4b340f89",
+    "n1_run_status.json": "3670f449d2ae3eba3be96605b4870fc8a06c9251c1457d33fe6acf3dc3d70334"
+  },
+  "family": "n1",
+  "session": "2026-12-31"
+}
